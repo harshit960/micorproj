@@ -12,7 +12,6 @@ export interface TopicItem {
   day: number
   week: number
   weekTheme: string
-  dateLabel: string
   done: boolean
 }
 
@@ -145,12 +144,12 @@ export function TopicList({ items, trackName }: { items: TopicItem[]; trackName:
                       )}
                       <div className="task-meta">
                         <Link href={`/day/${it.day}`} className="tnum">
-                          Day {it.day}, {it.dateLabel}
+                          Day {it.day}
                         </Link>
                         {t.difficulty && <span className={`diff-${t.difficulty}`}>{t.difficulty}</span>}
                         {t.kind === 'video' ? (
                           <span>
-                            {t.channel}, {t.duration}
+                            {t.channel}{t.duration && ` · ${t.duration}`} · {fmtMin(t.mins)} planned
                           </span>
                         ) : (
                           <span className="tnum">{fmtMin(t.mins)}</span>

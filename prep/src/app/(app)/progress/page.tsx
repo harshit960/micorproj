@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { DAYS, TOTAL_DAYS, TRACKS, plan } from '@/lib/plan'
-import { getSettings, clock, getAllDays, computeStats, getActivityDates, streakFrom, longestStreak, dateForDay } from '@/lib/store'
+import { getSchedule, computeStats, getActivityDates, streakFrom, longestStreak } from '@/lib/store'
 import { cols } from '@/lib/db'
 import { fetchLeetCode } from '@/lib/leetcode'
 import { fmtDate, fmtMinutes } from '@/lib/time'
@@ -14,11 +14,9 @@ export const metadata: Metadata = { title: 'Progress' }
 const level = (f: number) => (f <= 0 ? 0 : f < 0.34 ? 1 : f < 0.67 ? 2 : f < 1 ? 3 : 4)
 
 export default async function ProgressPage() {
-  const s = await getSettings()
-  const c = clock(s)
+  const { s, c, days } = await getSchedule()
   const col = await cols()
-  const [days, dates, revisit, lc] = await Promise.all([
-    getAllDays(),
+  const [dates, revisit, lc] = await Promise.all([
     getActivityDates(),
     col.revisit.find({}).sort({ addedAt: -1 }).toArray(),
     fetchLeetCode(s.leetcode),
@@ -31,7 +29,7 @@ export default async function ProgressPage() {
     )
   }
   const snaps = await col.snaps.find({}).sort({ _id: 1 }).toArray()
-  const stats = computeStats(days, c.todayN, c.started)
+  const stats = computeStats(days)
   const streak = streakFrom(dates, c.today)
   const base = plan.baseline.leetcode
 
@@ -40,7 +38,7 @@ export default async function ProgressPage() {
     const f = stats.dayFractions[d.n - 1]
     return {
       n: d.n,
-      label: fmtDate(dateForDay(s.startDate, d.n)),
+      label: `Week ${d.week}`,
       level: level(f),
       done: Math.round(f * req),
       req,

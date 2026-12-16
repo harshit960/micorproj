@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { plan, WEEKS, WEEKDAYS, getDay, TRACKS, DAYS, type Track } from '@/lib/plan'
-import { getSettings, clock, getAllDays, computeStats, dateForDay } from '@/lib/store'
+import { plan, WEEKS, getDay, TRACKS, DAYS, type Track } from '@/lib/plan'
+import { getSchedule, computeStats } from '@/lib/store'
 import { fmtDate } from '@/lib/time'
 import { TopicList, type TopicItem } from '@/components/TopicList'
 
@@ -14,10 +14,8 @@ const TOPICS = TRACKS.filter((t) => t.id !== 'review' && t.id !== 'contest')
 export default async function PlanPage(props: PageProps<'/plan'>) {
   const sp = await props.searchParams
   const topic = TOPICS.find((t) => t.id === sp.topic)
-  const s = await getSettings()
-  const c = clock(s)
-  const days = await getAllDays()
-  const stats = computeStats(days, c.todayN, c.started)
+  const { s, c, days } = await getSchedule()
+  const stats = computeStats(days)
   const currentWeek = getDay(c.todayN)!.week
 
   const chips = (
@@ -43,7 +41,6 @@ export default async function PlanPage(props: PageProps<'/plan'>) {
           day: d.n,
           week: d.week,
           weekTheme: WEEKS[d.week - 1].theme,
-          dateLabel: fmtDate(dateForDay(s.startDate, d.n), { day: 'numeric', month: 'short' }),
           done: set.has(t.id),
         }))
     })
@@ -63,8 +60,8 @@ export default async function PlanPage(props: PageProps<'/plan'>) {
     <>
       <h1 className="display">Plan</h1>
       <p className="lede">
-        26 weeks from {fmtDate(s.startDate, { day: 'numeric', month: 'long', year: 'numeric' })}. Weekdays take about two
-        hours; Saturdays are deep dives and Sundays are a hands-on lab. Or study by topic:
+        26 study weeks starting {fmtDate(s.startDate)}. Finish the required tasks to advance the next morning.
+        Budget about 17 hours per study week, including practice. Prioritize startups hiring remotely in India, then Gurugram and Noida. Keep Bengaluru as a fallback.
       </p>
       {chips}
 
@@ -106,7 +103,7 @@ export default async function PlanPage(props: PageProps<'/plan'>) {
                           <li key={d.n} className={d.n === c.todayN && c.started ? 'is-today' : ''}>
                             <Link href={`/day/${d.n}`}>
                               <span className="day-when">
-                                {WEEKDAYS[d.dow]} {fmtDate(dateForDay(s.startDate, d.n), { day: 'numeric', month: 'short' })}
+                                Day {d.n}
                               </span>
                               <span className="day-title">{d.title}</span>
                               <span className="muted tnum small">

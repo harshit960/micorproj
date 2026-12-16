@@ -1,26 +1,22 @@
 import Link from 'next/link'
 import { getDay, phaseOf, TOTAL_DAYS, TOTAL_WEEKS, WEEKS } from '@/lib/plan'
-import { getSettings, clock, getAllDays, computeStats, dateForDay } from '@/lib/store'
+import { getSchedule, computeStats } from '@/lib/store'
 import { cols } from '@/lib/db'
 import { fmtDate } from '@/lib/time'
-import { shiftPlan } from '@/app/actions'
 import { BlockStrip } from './BlockStrip'
 import { DayTasks } from './DayTasks'
 import { DayLog } from './DayLog'
 
 export async function DayView({ n, isToday }: { n: number; isToday: boolean }) {
   const day = getDay(n)!
-  const s = await getSettings()
-  const c = clock(s)
+  const { s, c, days } = await getSchedule()
   const c2 = await cols()
-  const [days, revisit, materials] = await Promise.all([
-    getAllDays(),
+  const [revisit, materials] = await Promise.all([
     c2.revisit.find({}).project<{ _id: string }>({ _id: 1 }).toArray(),
     c2.materials.find({ day: n }).sort({ createdAt: -1 }).toArray(),
   ])
-  const stats = computeStats(days, c.todayN, c.started)
+  const stats = computeStats(days)
   const doc = days.get(n)
-  const date = dateForDay(s.startDate, n)
   const week = WEEKS[day.week - 1]
   const phase = phaseOf(day.week)
   const currentWeek = getDay(c.todayN)!.week
@@ -31,7 +27,7 @@ export async function DayView({ n, isToday }: { n: number; isToday: boolean }) {
 
       <header className="dayhead">
         <h1 className="display tnum">Day {n}</h1>
-        <div className="date">{n === c.todayN && c.started && !c.finished ? 'Today' : fmtDate(date)}</div>
+        <div className="date">{n === c.todayN && c.started && !c.finished ? 'Today' : `Week ${day.week}`}</div>
         <p className="lede">
           Week {day.week} of {TOTAL_WEEKS}, {phase.name.toLowerCase()} phase. {week.theme}.
         </p>
@@ -50,13 +46,12 @@ export async function DayView({ n, isToday }: { n: number; isToday: boolean }) {
           <span>All 26 weeks are behind you. Keep two problems a day and the weekly contest going while you interview.</span>
         </div>
       )}
-      {isToday && c.started && !c.finished && stats.behind >= 4 && (
-        <form className="banner" action={shiftPlan.bind(null, 1)}>
-          <span>
-            {stats.behind} earlier days are less than half done. Catch up, or push the plan back a week.
-          </span>
-          <button className="btn ghost">Push back a week</button>
-        </form>
+      {isToday && c.started && !c.finished && (
+        <p className="hint">
+          {stats.dayFractions[n - 1] === 1
+            ? 'Required tasks done. Today advances tomorrow. You can start ahead from Plan.'
+            : 'Today stays here until you finish every required task. Optional tasks can wait.'}
+        </p>
       )}
 
       <DayTasks

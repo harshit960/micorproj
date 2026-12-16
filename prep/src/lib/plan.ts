@@ -66,5 +66,3 @@ export const TRACKS: { id: Track; name: string; short: string }[] = [
   { id: 'review', name: 'Review', short: 'Review' },
 ]
 export const trackName = (t: Track) => TRACKS.find((x) => x.id === t)?.short ?? t
-
-export const WEEKDAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']

@@ -1,7 +1,7 @@
 import { DayView } from '@/components/DayView'
-import { getSettings, clock } from '@/lib/store'
+import { getSchedule } from '@/lib/store'
 
 export default async function TodayPage() {
-  const c = clock(await getSettings())
+  const { c } = await getSchedule()
   return <DayView n={c.todayN} isToday />
 }

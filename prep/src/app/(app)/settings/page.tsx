@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { getSettings, clock } from '@/lib/store'
+import { getSchedule } from '@/lib/store'
 import { authEnabled } from '@/lib/auth'
 import { vapidPublicKey } from '@/lib/push'
 import { shiftPlan, signOut } from '@/app/actions'
@@ -12,8 +12,7 @@ import { ThemeSetting } from '@/components/ThemeToggle'
 export const metadata: Metadata = { title: 'Settings' }
 
 export default async function SettingsPage() {
-  const s = await getSettings()
-  const c = clock(s)
+  const { s, c } = await getSchedule()
   return (
     <>
       <h1 className="display">Settings</h1>

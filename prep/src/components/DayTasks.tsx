@@ -143,7 +143,7 @@ export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number;
                     {t.difficulty && <span className={`diff-${t.difficulty}`}>{t.difficulty}</span>}
                     {t.kind === 'video' && t.channel && (
                       <span>
-                        {t.channel}, {t.duration}
+                        {t.channel}{t.duration && ` · ${t.duration}`} · {fmtMin(t.mins)} planned
                       </span>
                     )}
                     {t.kind !== 'video' && <span className="tnum">{fmtMin(t.mins)}</span>}
@@ -152,7 +152,7 @@ export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number;
                   {t.note && <p className="task-note">{t.note}</p>}
                   {t.extra && (
                     <a className="extra-link" href={t.extra} target="_blank" rel="noreferrer">
-                      {/youtube\.com|youtu\.be/.test(t.extra) ? 'Also watch' : 'Also read'}: {new URL(t.extra).hostname.replace(/^www\./, '')}
+                      {/youtube\.com|youtu\.be/.test(t.extra) ? 'Also watch' : 'Optional reference'}: {new URL(t.extra).hostname.replace(/^www\./, '')}
                     </a>
                   )}
                 </div>

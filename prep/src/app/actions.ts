@@ -37,7 +37,8 @@ export async function signOut() {
 export async function toggleTask(n: number, taskId: string, done: boolean) {
   await requireAuth()
   const day = getDay(n)
-  if (!day || !day.tasks.some((t) => t.id === taskId)) throw new Error('Unknown task')
+  const task = day?.tasks.find((t) => t.id === taskId)
+  if (!day || !task) throw new Error('Unknown task')
   const c = await cols()
   const res = await c.days.findOneAndUpdate(
     { _id: n },
@@ -46,7 +47,11 @@ export async function toggleTask(n: number, taskId: string, done: boolean) {
   )
   const set = new Set(res?.done ?? [])
   const complete = required(day).every((t) => set.has(t.id))
-  await c.days.updateOne({ _id: n }, complete ? { $set: { completedAt: new Date() } } : { $unset: { completedAt: '' } })
+  if (!complete) {
+    await c.days.updateOne({ _id: n }, { $unset: { completedAt: '' } })
+  } else if (!task.optional) {
+    await c.days.updateOne({ _id: n, completedAt: { $exists: false } }, { $set: { completedAt: new Date() } })
+  }
   if (done) await bumpActivity((await getSettings()).tz)
   revalidatePath('/', 'layout')
   return { done: [...set], complete }

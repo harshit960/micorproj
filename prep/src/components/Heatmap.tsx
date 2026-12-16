@@ -5,7 +5,7 @@ import { useState } from 'react'
 
 export interface Cell { n: number; label: string; level: number; done: number; req: number; today: boolean }
 
-const ROWS = ['Mon', '', 'Wed', '', 'Fri', '', 'Sun']
+const ROWS = ['D1', '', 'D3', '', 'D5', '', 'D7']
 
 export function Heatmap({ cells }: { cells: Cell[] }) {
   const [active, setActive] = useState<Cell | null>(null)

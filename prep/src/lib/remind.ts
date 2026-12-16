@@ -1,26 +1,26 @@
 import 'server-only'
 import { cols } from './db'
-import { getSettings, clock, getDayDoc, getActivityDates, streakFrom } from './store'
+import { getSettings, getSchedule, getActivityDates, streakFrom } from './store'
 import { getDay, required } from './plan'
-import { hourIn, fmtMinutes } from './time'
+import { hourIn, fmtMinutes, todayIn } from './time'
 import { pushAll, type PushPayload } from './push'
 import { fetchLeetCode } from './leetcode'
 
 export type Slot = 'morning' | 'evening'
 
 export async function buildMessage(slot: Slot): Promise<PushPayload | null> {
-  const s = await getSettings()
-  const c = clock(s)
+  const { c, days } = await getSchedule()
   if (c.rawN === 0 && slot === 'evening') {
     return { title: 'Your plan starts tomorrow', body: getDay(1)!.title + '. Open the app tonight to see day 1.', url: '/', tag: 'b26-evening' }
   }
   if (!c.started || c.finished) return null
   const day = getDay(c.todayN)!
   const req = required(day)
-  const doc = await getDayDoc(day.n)
+  const doc = days.get(day.n)
   const done = new Set(doc?.done ?? [])
   const left = req.filter((t) => !done.has(t.id))
 
+  if (!left.length) return null
   if (slot === 'morning') {
     const mins = left.reduce((a, t) => a + t.mins, 0)
     const problems = left.filter((t) => t.kind === 'problem').map((t) => t.title)
@@ -29,7 +29,6 @@ export async function buildMessage(slot: Slot): Promise<PushPayload | null> {
     return { title: `Day ${day.n}: ${day.title}`, body, url: '/', tag: 'b26-morning' }
   }
 
-  if (!left.length) return null
   const streak = streakFrom(await getActivityDates(), c.today)
   const body =
     streak.length >= 2 && !streak.activeToday
@@ -44,10 +43,10 @@ export async function buildMessage(slot: Slot): Promise<PushPayload | null> {
  */
 export async function runReminders(now = new Date()) {
   const s = await getSettings()
-  const c = clock(s, now)
+  const today = todayIn(s.tz, now)
   const hour = hourIn(s.tz, now)
   const col = await cols()
-  const results: Record<string, unknown> = { today: c.today, hour }
+  const results: Record<string, unknown> = { today, hour }
 
   for (const slot of ['morning', 'evening'] as Slot[]) {
     const at = s.reminders[slot]
@@ -56,7 +55,7 @@ export async function runReminders(now = new Date()) {
       results[slot] = 'not due'
       continue
     }
-    const key = `${c.today}:${slot}`
+    const key = `${today}:${slot}`
     const claimed = await col.sent.updateOne({ _id: key }, { $setOnInsert: { at: now } }, { upsert: true })
     if (!claimed.upsertedCount) {
       results[slot] = 'already sent'
@@ -67,7 +66,7 @@ export async function runReminders(now = new Date()) {
   }
 
   // One LeetCode snapshot per day for the progress chart.
-  const snapId = c.today
+  const snapId = today
   if (!(await col.snaps.findOne({ _id: snapId }))) {
     const lc = await fetchLeetCode(s.leetcode)
     if (lc) {

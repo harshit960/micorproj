@@ -1,19 +1,19 @@
 {
- "version": 3,
+ "version": 4,
  "phases": [
   {
    "id": "base",
    "name": "Base",
    "from": 1,
    "to": 6,
-   "summary": "Close the DSA gaps (heaps, graphs, union-find, tries). Linux, networking, Docker and core AWS. Database and OS fundamentals."
+   "summary": "Close the DSA gaps (heaps, graphs, union-find, tries). Linux, networking, Docker and core AWS. Database and OS fundamentals. Build a remote India, Gurugram and Noida shortlist in week one."
   },
   {
    "id": "build",
    "name": "Build",
    "from": 7,
    "to": 13,
-   "summary": "Dynamic programming. System design fundamentals. Kubernetes, Terraform, CI/CD and observability on one service you keep building."
+   "summary": "Dynamic programming. System design fundamentals. Kubernetes, Terraform, CI/CD and observability on one service you keep building. Apply with the working service from week eight."
   },
   {
    "id": "peak",
@@ -27,7 +27,7 @@
    "name": "Race",
    "from": 21,
    "to": 26,
-   "summary": "Mocks, take-home dry runs, demos, revision, referrals, applications."
+   "summary": "Timed mocks, take-home assignments and demos. Prioritize remote startups hiring in India, then Gurugram and Noida."
   }
  ],
  "weeks": [
@@ -40,19 +40,19 @@
      "n": 1,
      "week": 1,
      "dow": 0,
-     "title": "Processes vs threads",
+     "title": "Processes, threads and context switches",
      "tasks": [
       {
        "kind": "video",
        "track": "dsa",
-       "title": "Heaps, heapsort, and priority queues - Inside code",
-       "url": "https://www.youtube.com/watch?v=pLIajuc31qk",
-       "mins": 20,
-       "videoId": "pLIajuc31qk",
-       "videoTitle": "Heaps, heapsort, and priority queues - Inside code",
-       "channel": "Inside code",
-       "duration": "19:01",
-       "id": "d1-v-pLIajuc31qk"
+       "title": "Heaps and heap sort",
+       "url": "https://www.youtube.com/watch?v=B7hVxCmfPtM",
+       "mins": 65,
+       "videoId": "B7hVxCmfPtM",
+       "videoTitle": "Heaps and heap sort",
+       "channel": "MIT OpenCourseWare · 6.006",
+       "id": "d1-v-pLIajuc31qk",
+       "note": "Trace bottom-up heap construction. Explain why building the heap takes linear time, then implement top-k with a bounded heap."
       },
       {
        "kind": "problem",
@@ -88,14 +88,14 @@
       {
        "kind": "video",
        "track": "cs",
-       "title": "Processes vs threads",
-       "url": "https://www.youtube.com/watch?v=4rLW7zg21gI",
-       "mins": 5,
-       "videoId": "4rLW7zg21gI",
-       "videoTitle": "FANG Interview Question | Process vs Thread",
-       "channel": "ByteByteGo",
-       "duration": "3:51",
-       "id": "d1-v-4rLW7zg21gI"
+       "title": "Processes, threads and context switches",
+       "url": "https://www.youtube.com/watch?v=vsgrTHY5tkg",
+       "mins": 90,
+       "videoId": "vsgrTHY5tkg",
+       "videoTitle": "Processes, threads and context switches",
+       "channel": "MIT · 6.S081",
+       "id": "d1-v-4rLW7zg21gI",
+       "note": "Draw the state saved in a thread switch. Mark which memory two threads share and what changes across processes."
       }
      ]
     },
@@ -162,12 +162,13 @@
        "track": "dsa",
        "title": "Find Median from Data Stream - Heap & Priority Queue - Leetcode 295",
        "url": "https://www.youtube.com/watch?v=itmhHWaHupI",
-       "mins": 25,
+       "mins": 45,
        "videoId": "itmhHWaHupI",
        "videoTitle": "Find Median from Data Stream - Heap & Priority Queue - Leetcode 295",
        "channel": "NeetCode",
        "duration": "23:35",
-       "id": "d3-v-itmhHWaHupI"
+       "id": "d3-v-itmhHWaHupI",
+       "note": "Balance two heaps after each insertion in [5, 1, 5, 9]. State the ordering invariant and report both even and odd medians."
       },
       {
        "kind": "problem",
@@ -259,7 +260,7 @@
        "track": "fde",
        "title": "What forward deployed engineers actually do",
        "url": "https://www.youtube.com/watch?v=YbeJxi0Ju1A",
-       "mins": 15,
+       "mins": 35,
        "videoId": "YbeJxi0Ju1A",
        "videoTitle": "What is a Forward Deployed Engineer (FDE)?",
        "channel": "Caleb Curry",
@@ -314,7 +315,7 @@
      "n": 6,
      "week": 1,
      "dow": 5,
-     "title": "Baseline and targets",
+     "title": "Build a remote and NCR shortlist",
      "tasks": [
       {
        "kind": "problem",
@@ -351,9 +352,9 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Baseline and targets",
-       "mins": 45,
-       "note": "List 25 targets in three buckets: backend/platform roles at product companies, unicorns, and FDE roles at AI companies. Note each loop. Write the 3 resume bullets you want to be true by May.",
+       "title": "Build a remote and NCR shortlist",
+       "mins": 60,
+       "note": "Start a tracker with 15 startups hiring remotely in India, five Gurugram companies and five Noida companies. Verify each role on the careers page. Record India eligibility, overlap with IST, office days and one backend, platform or FDE skill gap. Keep Bengaluru as a fallback.",
        "id": "d6-baseline-and-targets"
       },
       {
@@ -399,7 +400,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d7-weekly-contest"
       }
      ]
@@ -415,19 +416,19 @@
      "n": 8,
      "week": 2,
      "dow": 0,
-     "title": "Deadlocks: conditions and prevention",
+     "title": "Multiprocessors, locking and deadlock",
      "tasks": [
       {
        "kind": "video",
        "track": "dsa",
-       "title": "G-5. Breadth-First Search (BFS) | C++ and Java | Traversal Technique in Graphs",
-       "url": "https://www.youtube.com/watch?v=-tgVpUgsQ5k",
-       "mins": 20,
-       "videoId": "-tgVpUgsQ5k",
-       "videoTitle": "G-5. Breadth-First Search (BFS) | C++ and Java | Traversal Technique in Graphs",
-       "channel": "take U forward",
-       "duration": "19:39",
-       "id": "d8-v--tgVpUgsQ5k"
+       "title": "Breadth-first search",
+       "url": "https://www.youtube.com/watch?v=s-CYnVz-uh4",
+       "mins": 65,
+       "videoId": "s-CYnVz-uh4",
+       "videoTitle": "Breadth-first search",
+       "channel": "MIT OpenCourseWare · 6.006",
+       "id": "d8-v--tgVpUgsQ5k",
+       "note": "Trace a grid by layers. Explain why marking visited on enqueue matters before solving both grid problems."
       },
       {
        "kind": "problem",
@@ -464,14 +465,14 @@
       {
        "kind": "video",
        "track": "cs",
-       "title": "Deadlocks: conditions and prevention",
-       "url": "https://www.youtube.com/watch?v=rWFH6PLOIEI",
-       "mins": 10,
-       "videoId": "rWFH6PLOIEI",
-       "videoTitle": "L-4.1: DEADLOCK concept | Example | Necessary condition | Operating System",
-       "channel": "Gate Smashers",
-       "duration": "12:21",
-       "id": "d8-v-rWFH6PLOIEI"
+       "title": "Multiprocessors, locking and deadlock",
+       "url": "https://www.youtube.com/watch?v=NGXu3vN7yAk",
+       "mins": 90,
+       "videoId": "NGXu3vN7yAk",
+       "videoTitle": "Multiprocessors, locking and deadlock",
+       "channel": "MIT · 6.S081",
+       "id": "d8-v-rWFH6PLOIEI",
+       "note": "Trace two workers acquiring locks in opposite orders. Show how one shared lock order prevents the cycle."
       }
      ]
     },
@@ -518,7 +519,7 @@
        "track": "lld",
        "title": "Strategy pattern",
        "url": "https://www.youtube.com/watch?v=v9ejT8FO-7I",
-       "mins": 35,
+       "mins": 40,
        "videoId": "v9ejT8FO-7I",
        "videoTitle": "Strategy Pattern – Design Patterns (ep 1)",
        "channel": "Christopher Okhravi",
@@ -539,12 +540,13 @@
        "track": "dsa",
        "title": "Rotting Oranges - Leetcode 994 - Python",
        "url": "https://www.youtube.com/watch?v=y704fEOx0s0",
-       "mins": 10,
+       "mins": 35,
        "videoId": "y704fEOx0s0",
        "videoTitle": "Rotting Oranges - Leetcode 994 - Python",
        "channel": "NeetCode",
        "duration": "12:19",
-       "id": "d10-v-y704fEOx0s0"
+       "id": "d10-v-y704fEOx0s0",
+       "note": "Seed the queue with every rotten orange. Trace one minute per layer and test a fresh orange that can never be reached."
       },
       {
        "kind": "problem",
@@ -597,7 +599,7 @@
      "n": 11,
      "week": 2,
      "dow": 3,
-     "title": "Paging and virtual memory",
+     "title": "Virtual memory and page tables",
      "tasks": [
       {
        "kind": "problem",
@@ -634,14 +636,14 @@
       {
        "kind": "video",
        "track": "cs",
-       "title": "Paging and virtual memory",
-       "url": "https://www.youtube.com/watch?v=fGP6VHxqkIM",
-       "mins": 10,
-       "videoId": "fGP6VHxqkIM",
-       "videoTitle": "Virtual Memory Explained (including Paging)",
-       "channel": "BitLemon",
-       "duration": "7:54",
-       "id": "d11-v-fGP6VHxqkIM"
+       "title": "Virtual memory and page tables",
+       "url": "https://www.youtube.com/watch?v=f1Hpjty3TT8",
+       "mins": 90,
+       "videoId": "f1Hpjty3TT8",
+       "videoTitle": "Virtual memory and page tables",
+       "channel": "MIT · 6.S081",
+       "id": "d11-v-fGP6VHxqkIM",
+       "note": "Walk one virtual address through a three-level table. Explain what happens if the final entry is invalid."
       }
      ]
     },
@@ -728,13 +730,14 @@
        "track": "backend",
        "title": "Python concurrency: threads, processes, asyncio",
        "url": "https://www.youtube.com/watch?v=0vFgKr5bjWI",
-       "mins": 15,
+       "mins": 40,
        "videoId": "0vFgKr5bjWI",
        "videoTitle": "Asynchronous vs Multithreading and Multiprocessing Programming (The Main Difference)",
        "channel": "Hussein Nasser",
        "duration": "15:33",
        "extra": "https://docs.python.org/3/library/asyncio.html",
-       "id": "d13-v-0vFgKr5bjWI"
+       "id": "d13-v-0vFgKr5bjWI",
+       "note": "Choose threads, processes or asyncio for an HTTP fan-out and for a CPU-heavy transform. Explain what changes under the GIL."
       },
       {
        "kind": "contest",
@@ -779,7 +782,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d14-weekly-contest"
       }
      ]
@@ -795,19 +798,19 @@
      "n": 15,
      "week": 3,
      "dow": 0,
-     "title": "Database indexing and B+ trees",
+     "title": "Database indexes and B+ trees",
      "tasks": [
       {
        "kind": "video",
        "track": "dsa",
-       "title": "G-22. Kahn's Algorithm | Topological Sort Algorithm | BFS",
-       "url": "https://www.youtube.com/watch?v=73sneFXuTEg",
-       "mins": 15,
-       "videoId": "73sneFXuTEg",
-       "videoTitle": "G-22. Kahn's Algorithm | Topological Sort Algorithm | BFS",
-       "channel": "take U forward",
-       "duration": "13:50",
-       "id": "d15-v-73sneFXuTEg"
+       "title": "DFS and topological sorting",
+       "url": "https://www.youtube.com/watch?v=AfSk24UTFS8",
+       "mins": 65,
+       "videoId": "AfSk24UTFS8",
+       "videoTitle": "DFS and topological sorting",
+       "channel": "MIT OpenCourseWare · 6.006",
+       "id": "d15-v-73sneFXuTEg",
+       "note": "Use finishing times to order courses. Add a back edge, detect the cycle and compare with an indegree queue."
       },
       {
        "kind": "problem",
@@ -844,15 +847,14 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Database indexing and B+ trees",
-       "url": "https://www.youtube.com/watch?v=UzHl2VzyZS4",
-       "mins": 30,
-       "videoId": "UzHl2VzyZS4",
-       "videoTitle": "B-tree vs B+ tree in Database Systems",
-       "channel": "Hussein Nasser",
-       "duration": "31:50",
-       "extra": "https://use-the-index-luke.com/",
-       "id": "d15-v-UzHl2VzyZS4"
+       "title": "Database indexes and B+ trees",
+       "url": "https://www.youtube.com/watch?v=5gXn5fLkbM0",
+       "mins": 95,
+       "videoId": "5gXn5fLkbM0",
+       "videoTitle": "Database indexes and B+ trees",
+       "channel": "CMU Database Group · 15-445",
+       "id": "d15-v-UzHl2VzyZS4",
+       "note": "Draw a leaf split, then trace a range scan. Pick a composite index for a customer order history query."
       }
      ]
     },
@@ -914,14 +916,14 @@
      "n": 17,
      "week": 3,
      "dow": 2,
-     "title": "Transactions, ACID, isolation levels",
+     "title": "Transactions and concurrency control",
      "tasks": [
       {
        "kind": "video",
        "track": "dsa",
        "title": "G-46. Disjoint Set | Union by Rank | Union by Size | Path Compression",
        "url": "https://www.youtube.com/watch?v=aBxjDBC4M1U",
-       "mins": 40,
+       "mins": 45,
        "videoId": "aBxjDBC4M1U",
        "videoTitle": "G-46. Disjoint Set | Union by Rank | Union by Size | Path Compression",
        "channel": "take U forward",
@@ -963,14 +965,14 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Transactions, ACID, isolation levels",
-       "url": "https://www.youtube.com/watch?v=pomxJOFVcQs",
-       "mins": 45,
-       "videoId": "pomxJOFVcQs",
-       "videoTitle": "Relational Database ACID Transactions (Explained by Example)",
-       "channel": "Hussein Nasser",
-       "duration": "42:43",
-       "id": "d17-v-pomxJOFVcQs"
+       "title": "Transactions and concurrency control",
+       "url": "https://www.youtube.com/watch?v=NJyisAkDJYI",
+       "mins": 95,
+       "videoId": "NJyisAkDJYI",
+       "videoTitle": "Transactions and concurrency control",
+       "channel": "CMU Database Group · 15-445",
+       "id": "d17-v-pomxJOFVcQs",
+       "note": "Interleave two seat bookings. Draw the conflict graph and explain which history is serializable."
       }
      ]
     },
@@ -1017,12 +1019,13 @@
        "track": "infra",
        "title": "IP addresses, subnets and CIDR",
        "url": "https://www.youtube.com/watch?v=hbdT_Q9DM8w",
-       "mins": 10,
+       "mins": 35,
        "videoId": "hbdT_Q9DM8w",
        "videoTitle": "Subnetting Explained: Networking Basics",
        "channel": "WhiteboardDoodles",
        "duration": "11:37",
-       "id": "d18-v-hbdT_Q9DM8w"
+       "id": "d18-v-hbdT_Q9DM8w",
+       "note": "Split a /24 into four equal networks. Label their first and last addresses and explain the difference between total and usable addresses."
       }
      ]
     },
@@ -1160,7 +1163,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d21-weekly-contest"
       }
      ]
@@ -1181,14 +1184,14 @@
       {
        "kind": "video",
        "track": "dsa",
-       "title": "3.6 Dijkstra Algorithm - Single Source Shortest Path - Greedy Method",
-       "url": "https://www.youtube.com/watch?v=XB4MIexjvY0",
-       "mins": 20,
-       "videoId": "XB4MIexjvY0",
-       "videoTitle": "3.6 Dijkstra Algorithm - Single Source Shortest Path - Greedy Method",
-       "channel": "Abdul Bari",
-       "duration": "18:35",
-       "id": "d22-v-XB4MIexjvY0"
+       "title": "Dijkstra and shortest paths",
+       "url": "https://www.youtube.com/watch?v=2E7MmKv0Y24",
+       "mins": 65,
+       "videoId": "2E7MmKv0Y24",
+       "videoTitle": "Dijkstra and shortest paths",
+       "channel": "MIT OpenCourseWare · 6.006",
+       "id": "d22-v-XB4MIexjvY0",
+       "note": "Trace relaxations with a min-heap. Change the path cost from sum to maximum edge for the second problem."
       },
       {
        "kind": "problem",
@@ -1227,12 +1230,13 @@
        "track": "cs",
        "title": "TCP, properly",
        "url": "https://www.youtube.com/watch?v=jE_FcgpQ7Co",
-       "mins": 20,
+       "mins": 45,
        "videoId": "jE_FcgpQ7Co",
        "videoTitle": "TCP vs UDP - Explaining Facts and Debunking Myths - TCP Masterclass",
        "channel": "Practical Networking",
        "duration": "20:24",
-       "id": "d22-v-jE_FcgpQ7Co"
+       "id": "d22-v-jE_FcgpQ7Co",
+       "note": "Draw a TCP connection from handshake to close. Explain what the sender does when one segment is lost."
       }
      ]
     },
@@ -1294,14 +1298,14 @@
       {
        "kind": "video",
        "track": "dsa",
-       "title": "Union Find Kruskal's Algorithm",
-       "url": "https://www.youtube.com/watch?v=JZBQLXgSGfs",
-       "mins": 5,
-       "videoId": "JZBQLXgSGfs",
-       "videoTitle": "Union Find Kruskal's Algorithm",
-       "channel": "WilliamFiset",
-       "duration": "6:15",
-       "id": "d24-v-JZBQLXgSGfs"
+       "title": "Greedy algorithms and minimum spanning trees",
+       "url": "https://www.youtube.com/watch?v=tKwnms5iRBU",
+       "mins": 95,
+       "videoId": "tKwnms5iRBU",
+       "videoTitle": "Greedy algorithms and minimum spanning trees",
+       "channel": "MIT OpenCourseWare · 6.046J",
+       "id": "d24-v-JZBQLXgSGfs",
+       "note": "Use the cut property to justify a safe edge. Compare Prim and Kruskal on the same five points, then solve the first problem."
       },
       {
        "kind": "problem",
@@ -1340,12 +1344,13 @@
        "track": "infra",
        "title": "AWS IAM: users, roles, policies",
        "url": "https://www.youtube.com/watch?v=_ZCTvmaPgao",
-       "mins": 20,
+       "mins": 45,
        "videoId": "_ZCTvmaPgao",
        "videoTitle": "AWS IAM Core Concepts You NEED to Know",
        "channel": "Be A Better Dev",
        "duration": "21:40",
-       "id": "d24-v-_ZCTvmaPgao"
+       "id": "d24-v-_ZCTvmaPgao",
+       "note": "Sketch the service role and the deployment role separately. List which actions each needs and which it can do without."
       }
      ]
     },
@@ -1392,12 +1397,13 @@
        "track": "infra",
        "title": "AWS VPC: subnets, routing, NAT, security groups",
        "url": "https://www.youtube.com/watch?v=QM63dyA_4Pc",
-       "mins": 20,
+       "mins": 40,
        "videoId": "QM63dyA_4Pc",
        "videoTitle": "AWS Networking Basics | AWS VPC & Subnets for Beginners | AWS Training | KodeKloud",
        "channel": "KodeKloud",
        "duration": "18:20",
-       "id": "d25-v-QM63dyA_4Pc"
+       "id": "d25-v-QM63dyA_4Pc",
+       "note": "Trace one request from a public load balancer to a private service and back. Show where outbound traffic needs NAT."
       }
      ]
     },
@@ -1521,10 +1527,10 @@
       {
        "kind": "practice",
        "track": "review",
-       "title": "Weekly review and 2 revisits",
+       "title": "Two revisits and career follow-up",
        "url": "/progress#revisit",
-       "mins": 45,
-       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list.",
+       "mins": 75,
+       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list. Verify five India-eligible remote openings and ask two engineers for feedback on your service.",
        "id": "d28-weekly-review-and-2-revisits"
       },
       {
@@ -1534,7 +1540,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d28-weekly-contest"
       }
      ]
@@ -1557,12 +1563,13 @@
        "track": "dsa",
        "title": "16 Binary Search on Answer Concept",
        "url": "https://www.youtube.com/watch?v=IZP_8-JZqhM",
-       "mins": 5,
+       "mins": 30,
        "videoId": "IZP_8-JZqhM",
        "videoTitle": "16 Binary Search on Answer Concept",
        "channel": "Aditya Verma",
        "duration": "6:52",
-       "id": "d29-v-IZP_8-JZqhM"
+       "id": "d29-v-IZP_8-JZqhM",
+       "note": "State which half of a rotated array is sorted at every step. Trace a two-element input before coding."
       },
       {
        "kind": "problem",
@@ -1599,13 +1606,14 @@
        "track": "cs",
        "title": "What happens when you type a URL",
        "url": "https://www.youtube.com/watch?v=AlkDbnbv7dk",
-       "mins": 5,
+       "mins": 30,
        "videoId": "AlkDbnbv7dk",
        "videoTitle": "What happens when you type a URL into your browser?",
        "channel": "ByteByteGo",
        "duration": "5:20",
        "extra": "https://hpbn.co/transport-layer-security-tls/",
-       "id": "d29-v-AlkDbnbv7dk"
+       "id": "d29-v-AlkDbnbv7dk",
+       "note": "Trace a cold browser request through DNS, TCP, TLS, HTTP and rendering. Repeat with a warm connection and a cached response."
       }
      ]
     },
@@ -1670,12 +1678,13 @@
        "track": "dsa",
        "title": "Coding Interview Patterns - Sliding Window | 10 different problems in a single video",
        "url": "https://www.youtube.com/watch?v=tk38CTSAYsg",
-       "mins": 25,
+       "mins": 50,
        "videoId": "tk38CTSAYsg",
        "videoTitle": "Coding Interview Patterns - Sliding Window | 10 different problems in a single video",
        "channel": "Nikhil Lohia",
        "duration": "25:36",
-       "id": "d31-v-tk38CTSAYsg"
+       "id": "d31-v-tk38CTSAYsg",
+       "note": "Define what makes a window valid. Walk through a string with repeated characters and show exactly when the left edge moves."
       },
       {
        "kind": "problem",
@@ -1713,12 +1722,13 @@
        "track": "infra",
        "title": "EC2, ECS, Lambda: choosing compute",
        "url": "https://www.youtube.com/watch?v=-L6g9J9_zB8",
-       "mins": 15,
+       "mins": 40,
        "videoId": "-L6g9J9_zB8",
        "videoTitle": "AWS EC2 vs ECS vs Lambda | Which is right for YOU?",
        "channel": "Be A Better Dev",
        "duration": "16:50",
-       "id": "d31-v--L6g9J9_zB8"
+       "id": "d31-v--L6g9J9_zB8",
+       "note": "Choose compute for a steady API and a bursty worker. Estimate idle cost and explain where cold starts matter."
       }
      ]
     },
@@ -1765,12 +1775,13 @@
        "track": "backend",
        "title": "Rate limiting algorithms",
        "url": "https://www.youtube.com/watch?v=YXkOdWBwqaA",
-       "mins": 10,
+       "mins": 30,
        "videoId": "YXkOdWBwqaA",
        "videoTitle": "Rate Limiter System Design: Token Bucket, Leaky Bucket, Scaling",
        "channel": "ByteByteGo",
        "duration": "7:46",
-       "id": "d32-v-YXkOdWBwqaA"
+       "id": "d32-v-YXkOdWBwqaA",
+       "note": "Trace ten requests across a fixed-window boundary. Compare with a token bucket and pick a burst allowance for your API."
       }
      ]
     },
@@ -1907,7 +1918,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d35-weekly-contest"
       }
      ]
@@ -1930,7 +1941,7 @@
        "track": "dsa",
        "title": "L1. Implement TRIE | INSERT | SEARCH | STARTSWITH",
        "url": "https://www.youtube.com/watch?v=dBGUmUQhjaM",
-       "mins": 30,
+       "mins": 35,
        "videoId": "dBGUmUQhjaM",
        "videoTitle": "L1. Implement TRIE | INSERT | SEARCH | STARTSWITH",
        "channel": "take U forward",
@@ -1987,7 +1998,7 @@
      "n": 37,
      "week": 6,
      "dow": 1,
-     "title": "Postgres MVCC",
+     "title": "Multi-version concurrency control",
      "tasks": [
       {
        "kind": "problem",
@@ -2024,15 +2035,14 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Postgres MVCC",
-       "url": "https://www.youtube.com/watch?v=TBmDBw1IIoY",
-       "mins": 15,
-       "videoId": "TBmDBw1IIoY",
-       "videoTitle": "PostgreSQL Internals in Action: MVCC",
-       "channel": "Denis Magda",
-       "duration": "16:06",
-       "extra": "https://www.postgresql.org/docs/current/mvcc-intro.html",
-       "id": "d37-v-TBmDBw1IIoY"
+       "title": "Multi-version concurrency control",
+       "url": "https://www.youtube.com/watch?v=wO0PfAFiK3U",
+       "mins": 95,
+       "videoId": "wO0PfAFiK3U",
+       "videoTitle": "Multi-version concurrency control",
+       "channel": "CMU Database Group · 15-445",
+       "id": "d37-v-TBmDBw1IIoY",
+       "note": "Draw two snapshots and a concurrent update. Predict which version each reader sees, then check with two Postgres sessions."
       }
      ]
     },
@@ -2047,12 +2057,13 @@
        "track": "dsa",
        "title": "Daily Temperatures - Monotonic Stack - Leetcode 739 - Python",
        "url": "https://www.youtube.com/watch?v=cTBiBSnjO3c",
-       "mins": 10,
+       "mins": 35,
        "videoId": "cTBiBSnjO3c",
        "videoTitle": "Daily Temperatures - Monotonic Stack - Leetcode 739 - Python",
        "channel": "NeetCode",
        "duration": "11:52",
-       "id": "d38-v-cTBiBSnjO3c"
+       "id": "d38-v-cTBiBSnjO3c",
+       "note": "Trace the stack on equal temperatures followed by a warmer day. Explain why each index is popped at most once."
       },
       {
        "kind": "problem",
@@ -2091,12 +2102,13 @@
        "track": "infra",
        "title": "S3, SQS, SNS, EventBridge",
        "url": "https://www.youtube.com/watch?v=RoKAEzdcr7k",
-       "mins": 25,
+       "mins": 45,
        "videoId": "RoKAEzdcr7k",
        "videoTitle": "AWS SQS vs SNS vs EventBridge - When to Use What?",
        "channel": "Be A Better Dev",
        "duration": "22:37",
-       "id": "d38-v-RoKAEzdcr7k"
+       "id": "d38-v-RoKAEzdcr7k",
+       "note": "Sketch a file upload with two independent consumers. Mark where retries happen and how to handle duplicate events."
       }
      ]
     },
@@ -2143,12 +2155,13 @@
        "track": "backend",
        "title": "WebSockets vs long polling vs SSE",
        "url": "https://www.youtube.com/watch?v=3Ud6Ds2abO8",
-       "mins": 10,
+       "mins": 35,
        "videoId": "3Ud6Ds2abO8",
        "videoTitle": "Long Polling vs SSE vs WebSockets vs QUIC | Simply Explained",
        "channel": "TechPrep",
        "duration": "10:42",
-       "id": "d39-v-3Ud6Ds2abO8"
+       "id": "d39-v-3Ud6Ds2abO8",
+       "note": "Choose a transport for chat, live order status and occasional notifications. Explain reconnection and missed events."
       }
      ]
     },
@@ -2280,7 +2293,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d42-weekly-contest"
       }
      ]
@@ -2301,14 +2314,14 @@
       {
        "kind": "video",
        "track": "dsa",
-       "title": "DP 1. Introduction to Dynamic Programming | Memoization | Tabulation | Space Optimization Techniques",
-       "url": "https://www.youtube.com/watch?v=tyB0ztf0DNY",
-       "mins": 35,
-       "videoId": "tyB0ztf0DNY",
-       "videoTitle": "DP 1. Introduction to Dynamic Programming | Memoization | Tabulation | Space Optimization Techniques",
-       "channel": "take U forward",
-       "duration": "33:51",
-       "id": "d43-v-tyB0ztf0DNY"
+       "title": "Dynamic programming from subproblems to shortest paths",
+       "url": "https://www.youtube.com/watch?v=OQ5jsbhAv_M",
+       "mins": 65,
+       "videoId": "OQ5jsbhAv_M",
+       "videoTitle": "Dynamic programming from subproblems to shortest paths",
+       "channel": "MIT OpenCourseWare · 6.006",
+       "id": "d43-v-tyB0ztf0DNY",
+       "note": "Draw the dependency graph for House Robber. Derive the recurrence, evaluation order and constant-space solution."
       },
       {
        "kind": "problem",
@@ -2345,13 +2358,14 @@
        "track": "hld",
        "title": "How to run a system design interview",
        "url": "https://www.youtube.com/watch?v=Ru54dxzCyD0",
-       "mins": 20,
+       "mins": 40,
        "videoId": "Ru54dxzCyD0",
        "videoTitle": "How to Prepare for System Design Interviews w/ Meta Staff Engineer",
        "channel": "Hello Interview",
        "duration": "18:27",
        "extra": "https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery",
-       "id": "d43-v-Ru54dxzCyD0"
+       "id": "d43-v-Ru54dxzCyD0",
+       "note": "Record a five-minute opening for a URL shortener. Clarify scope, list the endpoints and name the first scaling limit."
       }
      ]
     },
@@ -2397,12 +2411,13 @@
        "track": "hld",
        "title": "Back-of-the-envelope estimation",
        "url": "https://www.youtube.com/watch?v=UC5xf8FbdJc",
-       "mins": 10,
+       "mins": 30,
        "videoId": "UC5xf8FbdJc",
        "videoTitle": "Back-Of-The-Envelope Estimation / Capacity Planning",
        "channel": "ByteByteGo",
        "duration": "8:32",
-       "id": "d44-v-UC5xf8FbdJc"
+       "id": "d44-v-UC5xf8FbdJc",
+       "note": "Estimate daily storage, peak writes per second and outbound bandwidth for a photo feed. State every assumption aloud."
       }
      ]
     },
@@ -2417,12 +2432,13 @@
        "track": "dsa",
        "title": "DP 41. Longest Increasing Subsequence | Memoization",
        "url": "https://www.youtube.com/watch?v=ekcwMsSIzVc",
-       "mins": 25,
+       "mins": 45,
        "videoId": "ekcwMsSIzVc",
        "videoTitle": "DP 41. Longest Increasing Subsequence | Memoization",
        "channel": "take U forward",
        "duration": "24:35",
-       "id": "d45-v-ekcwMsSIzVc"
+       "id": "d45-v-ekcwMsSIzVc",
+       "note": "Trace the tails array on a sequence with duplicates. Explain why it gives the length but may not be a valid subsequence."
       },
       {
        "kind": "problem",
@@ -2461,12 +2477,13 @@
        "track": "hld",
        "title": "CAP theorem and consistency",
        "url": "https://www.youtube.com/watch?v=BHqjEjzAicA",
-       "mins": 5,
+       "mins": 30,
        "videoId": "BHqjEjzAicA",
        "videoTitle": "CAP Theorem Simplified",
        "channel": "ByteByteGo",
        "duration": "5:33",
-       "id": "d45-v-BHqjEjzAicA"
+       "id": "d45-v-BHqjEjzAicA",
+       "note": "During a network partition, decide which requests to accept for a bank balance and a like counter. Defend both choices."
       }
      ]
     },
@@ -2512,12 +2529,13 @@
        "track": "hld",
        "title": "Caching strategies",
        "url": "https://www.youtube.com/watch?v=wh98s0XhMmQ",
-       "mins": 5,
+       "mins": 30,
        "videoId": "wh98s0XhMmQ",
        "videoTitle": "Caching Pitfalls Every Developer Should Know",
        "channel": "ByteByteGo",
        "duration": "6:41",
-       "id": "d46-v-wh98s0XhMmQ"
+       "id": "d46-v-wh98s0XhMmQ",
+       "note": "Trace a stale cache entry after an order update. Pick a TTL and show how to avoid a burst of identical database reads."
       }
      ]
     },
@@ -2563,7 +2581,7 @@
        "track": "backend",
        "title": "DDIA: reliable, scalable and maintainable systems",
        "url": "https://www.youtube.com/watch?v=PdtlXdse7pw",
-       "mins": 10,
+       "mins": 30,
        "videoId": "PdtlXdse7pw",
        "videoTitle": "Chapter 1 - Reliable, Scalable and Maintainable - Designing Data Intensive applications book review",
        "channel": "Kunal Cholera",
@@ -2617,7 +2635,7 @@
        "track": "infra",
        "title": "Kubernetes, from zero",
        "url": "https://www.youtube.com/watch?v=s_o8dwzRlu4",
-       "mins": 70,
+       "mins": 75,
        "videoId": "s_o8dwzRlu4",
        "videoTitle": "Kubernetes Crash Course for Absolute Beginners [NEW]",
        "channel": "TechWorld with Nana",
@@ -2668,7 +2686,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d49-weekly-contest"
       }
      ]
@@ -2684,7 +2702,7 @@
      "n": 50,
      "week": 8,
      "dow": 0,
-     "title": "Replication and sharding",
+     "title": "Distributed databases, replication and sharding",
      "tasks": [
       {
        "kind": "video",
@@ -2733,14 +2751,14 @@
       {
        "kind": "video",
        "track": "hld",
-       "title": "Replication and sharding",
-       "url": "https://www.youtube.com/watch?v=_1IKwnbscQU",
-       "mins": 10,
-       "videoId": "_1IKwnbscQU",
-       "videoTitle": "7 Must-know Strategies to Scale Your Database",
-       "channel": "ByteByteGo",
-       "duration": "8:42",
-       "id": "d50-v-_1IKwnbscQU"
+       "title": "Distributed databases, replication and sharding",
+       "url": "https://www.youtube.com/watch?v=fyDeu_5svbg",
+       "mins": 95,
+       "videoId": "fyDeu_5svbg",
+       "videoTitle": "Distributed databases, replication and sharding",
+       "channel": "CMU Database Group · 15-445",
+       "id": "d50-v-_1IKwnbscQU",
+       "note": "Partition an orders table, then replicate each shard. Draw separate paths for a hot key and a replica failure."
       }
      ]
     },
@@ -2786,12 +2804,13 @@
        "track": "hld",
        "title": "Consistent hashing",
        "url": "https://www.youtube.com/watch?v=zaRkONvyGr8",
-       "mins": 10,
+       "mins": 35,
        "videoId": "zaRkONvyGr8",
        "videoTitle": "What is CONSISTENT HASHING and Where is it used?",
        "channel": "Gaurav Sen",
        "duration": "10:50",
-       "id": "d51-v-zaRkONvyGr8"
+       "id": "d51-v-zaRkONvyGr8",
+       "note": "Draw a ring with four nodes and eight keys. Add a node and count how many keys move. Repeat with virtual nodes."
       }
      ]
     },
@@ -2806,7 +2825,7 @@
        "track": "dsa",
        "title": "Dp 25. Longest Common Subsequence | Top Down | Bottom-Up | Space Optimised | DP on Strings",
        "url": "https://www.youtube.com/watch?v=NPZn9jBrX8U",
-       "mins": 45,
+       "mins": 50,
        "videoId": "NPZn9jBrX8U",
        "videoTitle": "Dp 25. Longest Common Subsequence | Top Down | Bottom-Up | Space Optimised | DP on Strings",
        "channel": "take U forward",
@@ -2850,13 +2869,14 @@
        "track": "infra",
        "title": "Kubernetes: probes, requests and limits",
        "url": "https://www.youtube.com/watch?v=x2e6pIBLKzw",
-       "mins": 30,
+       "mins": 50,
        "videoId": "x2e6pIBLKzw",
        "videoTitle": "Day 18/40 - Kubernetes Health Probes Explained | Liveness vs Readiness Probes",
        "channel": "Tech Tutorials with Piyush",
        "duration": "28:52",
        "extra": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
-       "id": "d52-v-x2e6pIBLKzw"
+       "id": "d52-v-x2e6pIBLKzw",
+       "note": "Explain what happens when a slow-starting pod fails each probe. Choose resource requests from a measured baseline."
       }
      ]
     },
@@ -2901,12 +2921,13 @@
        "track": "hld",
        "title": "Choosing a database: SQL vs NoSQL",
        "url": "https://www.youtube.com/watch?v=kkeFE6iRfMM",
-       "mins": 5,
+       "mins": 30,
        "videoId": "kkeFE6iRfMM",
        "videoTitle": "How To Choose The Right Database?",
        "channel": "ByteByteGo",
        "duration": "6:58",
-       "id": "d53-v-kkeFE6iRfMM"
+       "id": "d53-v-kkeFE6iRfMM",
+       "note": "Choose storage for inventory and for browsing history. Write the two busiest queries and explain the consistency requirements."
       }
      ]
     },
@@ -2914,7 +2935,7 @@
      "n": 54,
      "week": 8,
      "dow": 4,
-     "title": "DDIA: data models and query languages",
+     "title": "Data models and relational algebra",
      "tasks": [
       {
        "kind": "problem",
@@ -2949,15 +2970,13 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "DDIA: data models and query languages",
-       "url": "https://www.youtube.com/watch?v=X-9R-DdDFrI",
-       "mins": 10,
-       "videoId": "X-9R-DdDFrI",
-       "videoTitle": "Chapter 2 - Data Models - Designing Data Intensive applications book review",
-       "channel": "Kunal Cholera",
-       "duration": "9:55",
-       "note": "A chapter walkthrough of Designing Data-Intensive Applications, the backend book people recommend most. Afterwards, write three things about data models and query languages you'd say in an interview.",
-       "extra": "https://dataintensive.net/",
+       "title": "Data models and relational algebra",
+       "url": "https://www.youtube.com/watch?v=XGMoq-D_mao",
+       "mins": 95,
+       "videoId": "XGMoq-D_mao",
+       "videoTitle": "Data models and relational algebra",
+       "channel": "CMU Database Group · 15-445",
+       "note": "Model a shopping cart with relations. Express one query as algebra and contrast it with an embedded document.",
        "id": "d54-v-X-9R-DdDFrI"
       }
      ]
@@ -3043,10 +3062,10 @@
       {
        "kind": "practice",
        "track": "review",
-       "title": "Weekly review and 2 revisits",
+       "title": "Two revisits and career follow-up",
        "url": "/progress#revisit",
-       "mins": 45,
-       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list.",
+       "mins": 75,
+       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list. Send three tailored applications to remote startups with the service repo. Log replies and next steps.",
        "id": "d56-weekly-review-and-2-revisits"
       },
       {
@@ -3056,7 +3075,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d56-weekly-contest"
       }
      ]
@@ -3077,14 +3096,14 @@
       {
        "kind": "video",
        "track": "dsa",
-       "title": "4.5 0/1 Knapsack - Two Methods - Dynamic Programming",
-       "url": "https://www.youtube.com/watch?v=nLmhmB6NzcM",
-       "mins": 30,
-       "videoId": "nLmhmB6NzcM",
-       "videoTitle": "4.5 0/1 Knapsack - Two Methods - Dynamic Programming",
-       "channel": "Abdul Bari",
-       "duration": "28:24",
-       "id": "d57-v-nLmhmB6NzcM"
+       "title": "Dynamic programming for knapsack and edit distance",
+       "url": "https://www.youtube.com/watch?v=ocZMDMZwhCY",
+       "mins": 65,
+       "videoId": "ocZMDMZwhCY",
+       "videoTitle": "Dynamic programming for knapsack and edit distance",
+       "channel": "MIT OpenCourseWare · 6.006",
+       "id": "d57-v-nLmhmB6NzcM",
+       "note": "Derive the take-or-skip recurrence. Reduce Target Sum to counting subsets, then explain why the capacity loop runs backwards."
       },
       {
        "kind": "problem",
@@ -3175,7 +3194,7 @@
        "track": "hld",
        "title": "Redis deep dive",
        "url": "https://www.youtube.com/watch?v=fmT5nlEkl3U",
-       "mins": 30,
+       "mins": 35,
        "videoId": "fmT5nlEkl3U",
        "videoTitle": "Redis Deep Dive w/ a Ex-Meta Senior Manager",
        "channel": "Hello Interview",
@@ -3195,12 +3214,13 @@
        "track": "dsa",
        "title": "DP 35. Best Time to Buy and Sell Stock | DP on Stocks 🔥",
        "url": "https://www.youtube.com/watch?v=excAOvwF_Wk",
-       "mins": 10,
+       "mins": 30,
        "videoId": "excAOvwF_Wk",
        "videoTitle": "DP 35. Best Time to Buy and Sell Stock | DP on Stocks 🔥",
        "channel": "take U forward",
        "duration": "9:11",
-       "id": "d59-v-excAOvwF_Wk"
+       "id": "d59-v-excAOvwF_Wk",
+       "note": "Name the holding and cash states. Apply the fee once and trace a price series where trading every rise loses money."
       },
       {
        "kind": "problem",
@@ -3238,13 +3258,14 @@
        "track": "infra",
        "title": "Helm and stateful workloads",
        "url": "https://www.youtube.com/watch?v=-ykwb1d0DXU",
-       "mins": 15,
+       "mins": 35,
        "videoId": "-ykwb1d0DXU",
        "videoTitle": "What is Helm in Kubernetes? Helm and Helm Charts explained  | Kubernetes Tutorial 23",
        "channel": "TechWorld with Nana",
        "duration": "14:16",
        "extra": "https://helm.sh/docs/intro/quickstart/",
-       "id": "d59-v--ykwb1d0DXU"
+       "id": "d59-v--ykwb1d0DXU",
+       "note": "Compare a Deployment and StatefulSet for Postgres. Identify what survives a pod restart and which values belong in the chart."
       }
      ]
     },
@@ -3289,13 +3310,14 @@
        "track": "backend",
        "title": "Idempotency and retries",
        "url": "https://www.youtube.com/watch?v=4OuaONkZw1I",
-       "mins": 10,
+       "mins": 30,
        "videoId": "4OuaONkZw1I",
        "videoTitle": "Why Idempotency is very critical in Backend Applications",
        "channel": "Hussein Nasser",
        "duration": "8:59",
        "extra": "https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/",
-       "id": "d60-v-4OuaONkZw1I"
+       "id": "d60-v-4OuaONkZw1I",
+       "note": "Trace an order retry after the first response is lost. Specify the idempotency key, persistence boundary and repeated response."
       }
      ]
     },
@@ -3303,7 +3325,7 @@
      "n": 61,
      "week": 9,
      "dow": 4,
-     "title": "DDIA: storage and retrieval",
+     "title": "Storage engines, pages and tuples",
      "tasks": [
       {
        "kind": "problem",
@@ -3339,15 +3361,13 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "DDIA: storage and retrieval",
-       "url": "https://www.youtube.com/watch?v=CLMfk_n8exA",
-       "mins": 15,
-       "videoId": "CLMfk_n8exA",
-       "videoTitle": "Chapter 3 - Storage & Retrieval - Designing Data Intensive applications book review",
-       "channel": "Kunal Cholera",
-       "duration": "14:24",
-       "note": "A chapter walkthrough of Designing Data-Intensive Applications, the backend book people recommend most. Afterwards, write three things about storage and retrieval you'd say in an interview.",
-       "extra": "https://dataintensive.net/",
+       "title": "Storage engines, pages and tuples",
+       "url": "https://www.youtube.com/watch?v=DJ5u5HrbcMk",
+       "mins": 95,
+       "videoId": "DJ5u5HrbcMk",
+       "videoTitle": "Storage engines, pages and tuples",
+       "channel": "CMU Database Group · 15-445",
+       "note": "Sketch a slotted page. Trace an update that grows a row and explain how a stable record ID helps.",
        "id": "d61-v-CLMfk_n8exA"
       }
      ]
@@ -3444,7 +3464,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d63-weekly-contest"
       }
      ]
@@ -3511,7 +3531,7 @@
        "track": "backend",
        "title": "Timeouts, retries and backoff with jitter",
        "url": "https://www.youtube.com/watch?v=yGO4Igb45V0",
-       "mins": 10,
+       "mins": 30,
        "videoId": "yGO4Igb45V0",
        "videoTitle": "Every engineer should know this (retries with jitter)",
        "channel": "Software Developer Diaries",
@@ -3565,13 +3585,14 @@
        "track": "infra",
        "title": "Terraform in practice",
        "url": "https://www.youtube.com/watch?v=l5k1ai_GBDE",
-       "mins": 20,
+       "mins": 40,
        "videoId": "l5k1ai_GBDE",
        "videoTitle": "Terraform explained in 15 mins | Terraform Tutorial for Beginners",
        "channel": "TechWorld with Nana",
        "duration": "18:15",
        "extra": "https://developer.hashicorp.com/terraform/tutorials/aws-get-started",
-       "id": "d65-v-l5k1ai_GBDE"
+       "id": "d65-v-l5k1ai_GBDE",
+       "note": "Sketch the dependency graph for the Day 70 stack. Predict what a subnet change might replace before reviewing a plan."
       }
      ]
     },
@@ -3584,14 +3605,14 @@
       {
        "kind": "video",
        "track": "dsa",
-       "title": "Dynamic Programming with Bitmasks",
-       "url": "https://www.youtube.com/watch?v=bjucBkxrMBs",
-       "mins": 15,
-       "videoId": "bjucBkxrMBs",
-       "videoTitle": "Dynamic Programming with Bitmasks",
-       "channel": "Gaurav Sen",
-       "duration": "16:43",
-       "id": "d66-v-bjucBkxrMBs"
+       "title": "Advanced dynamic programming",
+       "url": "https://www.youtube.com/watch?v=Tw1k46ywN6E",
+       "mins": 95,
+       "videoId": "Tw1k46ywN6E",
+       "videoTitle": "Advanced dynamic programming",
+       "channel": "MIT OpenCourseWare · 6.046J",
+       "id": "d66-v-bjucBkxrMBs",
+       "note": "Practice choosing the state before the recurrence. Use an interval and a final triangle to decompose the polygon problem."
       },
       {
        "kind": "problem",
@@ -3628,13 +3649,14 @@
        "track": "backend",
        "title": "Sagas and the outbox pattern",
        "url": "https://www.youtube.com/watch?v=d2z78guUR4g",
-       "mins": 15,
+       "mins": 40,
        "videoId": "d2z78guUR4g",
        "videoTitle": "Saga Pattern | Distributed Transactions | Microservices",
        "channel": "ByteMonk",
        "duration": "17:18",
        "extra": "https://microservices.io/patterns/data/transactional-outbox.html",
-       "id": "d66-v-d2z78guUR4g"
+       "id": "d66-v-d2z78guUR4g",
+       "note": "Trace a paid order whose inventory reservation fails. Mark the compensating action and the transaction that records the outbox event."
       }
      ]
     },
@@ -3681,7 +3703,7 @@
        "track": "hld",
        "title": "Design a notification system",
        "url": "https://www.youtube.com/watch?v=1E3oeYkJ1P8",
-       "mins": 20,
+       "mins": 45,
        "videoId": "1E3oeYkJ1P8",
        "videoTitle": "System Design - Part 14 | Design a Notification System | SMS , Email and Push",
        "channel": "Nikhil Lohia",
@@ -3732,7 +3754,7 @@
        "track": "backend",
        "title": "DDIA: encoding and evolution",
        "url": "https://www.youtube.com/watch?v=W5cWSNZY3l8",
-       "mins": 10,
+       "mins": 35,
        "videoId": "W5cWSNZY3l8",
        "videoTitle": "Chapter 4 - Agile code evolution, data encoding - Designing Data Intensive applications book review",
        "channel": "Kunal Cholera",
@@ -3836,7 +3858,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d70-weekly-contest"
       }
      ]
@@ -3859,12 +3881,13 @@
        "track": "dsa",
        "title": "Serialize and Deserialize Binary Tree - Preorder Traversal - Leetcode 297 - Python",
        "url": "https://www.youtube.com/watch?v=u4JAi2JJhI8",
-       "mins": 15,
+       "mins": 35,
        "videoId": "u4JAi2JJhI8",
        "videoTitle": "Serialize and Deserialize Binary Tree - Preorder Traversal - Leetcode 297 - Python",
        "channel": "NeetCode",
        "duration": "13:48",
-       "id": "d71-v-u4JAi2JJhI8"
+       "id": "d71-v-u4JAi2JJhI8",
+       "note": "Round-trip a skewed tree with repeated values. Explain why null markers matter."
       },
       {
        "kind": "problem",
@@ -3903,7 +3926,7 @@
        "track": "lld",
        "title": "Machine coding: BookMyShow",
        "url": "https://www.youtube.com/watch?v=dX5iHM2jlZw",
-       "mins": 85,
+       "mins": 90,
        "videoId": "dX5iHM2jlZw",
        "videoTitle": "Design [ANY] Booking System 🎟️ | LLD + Multithreading 🧵 | Movie Ticket Booking System 🎬",
        "channel": "codeWithAryan",
@@ -3916,7 +3939,7 @@
      "n": 72,
      "week": 11,
      "dow": 1,
-     "title": "Optimistic vs pessimistic locking",
+     "title": "Two-phase locking and deadlocks",
      "tasks": [
       {
        "kind": "problem",
@@ -3953,14 +3976,14 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Optimistic vs pessimistic locking",
-       "url": "https://www.youtube.com/watch?v=I8IlO0hCSgY",
-       "mins": 15,
-       "videoId": "I8IlO0hCSgY",
-       "videoTitle": "Pessimistic concurrency control vs Optimistic concurrency control in Database Systems Explained",
-       "channel": "Hussein Nasser",
-       "duration": "16:01",
-       "id": "d72-v-I8IlO0hCSgY"
+       "title": "Two-phase locking and deadlocks",
+       "url": "https://www.youtube.com/watch?v=9uvn9STdKvA",
+       "mins": 95,
+       "videoId": "9uvn9STdKvA",
+       "videoTitle": "Two-phase locking and deadlocks",
+       "channel": "CMU Database Group · 15-445",
+       "id": "d72-v-I8IlO0hCSgY",
+       "note": "Trace a lock upgrade for two transactions, draw the wait graph and contrast blocking with an optimistic retry."
       }
      ]
     },
@@ -3968,19 +3991,20 @@
      "n": 73,
      "week": 11,
      "dow": 2,
-     "title": "CI/CD and deployment strategies",
+     "title": "Build systems, dependencies and continuous integration",
      "tasks": [
       {
        "kind": "video",
        "track": "dsa",
        "title": "L37. Morris Traversal | Preorder | Inorder | C++ | Java",
        "url": "https://www.youtube.com/watch?v=80Zug6D1_r4",
-       "mins": 25,
+       "mins": 45,
        "videoId": "80Zug6D1_r4",
        "videoTitle": "L37. Morris Traversal | Preorder | Inorder | C++ | Java",
        "channel": "take U forward",
        "duration": "23:50",
-       "id": "d73-v-80Zug6D1_r4"
+       "id": "d73-v-80Zug6D1_r4",
+       "note": "Trace each temporary link on a three-level tree. Verify that the original structure is restored when traversal ends."
       },
       {
        "kind": "problem",
@@ -4017,15 +4041,14 @@
       {
        "kind": "video",
        "track": "infra",
-       "title": "CI/CD and deployment strategies",
-       "url": "https://www.youtube.com/watch?v=AWVTKBUnoIg",
-       "mins": 10,
-       "videoId": "AWVTKBUnoIg",
-       "videoTitle": "Top 5 Most-Used Deployment Strategies",
-       "channel": "ByteByteGo",
-       "duration": "10:00",
-       "extra": "https://docs.github.com/en/actions/writing-workflows/quickstart",
-       "id": "d73-v-AWVTKBUnoIg"
+       "title": "Build systems, dependencies and continuous integration",
+       "url": "https://www.youtube.com/watch?v=_Ms1Z4xfqv4",
+       "mins": 75,
+       "videoId": "_Ms1Z4xfqv4",
+       "videoTitle": "Build systems, dependencies and continuous integration",
+       "channel": "MIT · The Missing Semester",
+       "id": "d73-v-AWVTKBUnoIg",
+       "note": "Draw the test, build and release dependency graph for the service. Decide what should prevent a deployment on Day 77."
       }
      ]
     },
@@ -4072,12 +4095,13 @@
        "track": "hld",
        "title": "Design a news feed",
        "url": "https://www.youtube.com/watch?v=Qj4-GruzyDU",
-       "mins": 25,
+       "mins": 50,
        "videoId": "Qj4-GruzyDU",
        "videoTitle": "Design FB News Feed System Design Interview w/ ex: Meta Senior Manager",
        "channel": "Hello Interview",
        "duration": "26:12",
-       "id": "d74-v-Qj4-GruzyDU"
+       "id": "d74-v-Qj4-GruzyDU",
+       "note": "Compare fan-out on read and write for a celebrity account. Estimate the backlog if a single post reaches ten million followers."
       }
      ]
     },
@@ -4124,7 +4148,7 @@
        "track": "backend",
        "title": "DDIA: replication",
        "url": "https://www.youtube.com/watch?v=8-dJt2t1vH4",
-       "mins": 20,
+       "mins": 40,
        "videoId": "8-dJt2t1vH4",
        "videoTitle": "Chapter 5 - Replication - Designing Data Intensive applications book review",
        "channel": "Kunal Cholera",
@@ -4229,7 +4253,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d77-weekly-contest"
       }
      ]
@@ -4252,12 +4276,13 @@
        "track": "dsa",
        "title": "L10. Subset Sum I | Recursion | C++ | Java",
        "url": "https://www.youtube.com/watch?v=rYkfBRtMJr8",
-       "mins": 25,
+       "mins": 45,
        "videoId": "rYkfBRtMJr8",
        "videoTitle": "L10. Subset Sum I | Recursion | C++ | Java",
        "channel": "take U forward",
        "duration": "24:25",
-       "id": "d78-v-rYkfBRtMJr8"
+       "id": "d78-v-rYkfBRtMJr8",
+       "note": "Draw the include and exclude branches for three numbers. State when a partial sum can safely be pruned."
       },
       {
        "kind": "problem",
@@ -4356,7 +4381,7 @@
      "n": 80,
      "week": 12,
      "dow": 2,
-     "title": "Observability: metrics, logs, traces, SLOs",
+     "title": "Debugging and profiling a slow service",
      "tasks": [
       {
        "kind": "video",
@@ -4404,15 +4429,14 @@
       {
        "kind": "video",
        "track": "infra",
-       "title": "Observability: metrics, logs, traces, SLOs",
-       "url": "https://www.youtube.com/watch?v=GsW0-uiCwqQ",
-       "mins": 15,
-       "videoId": "GsW0-uiCwqQ",
-       "videoTitle": "Logs, Metrics and Traces - 3 pillars of Observability",
-       "channel": "Tech Tutorials with Piyush",
-       "duration": "15:47",
-       "extra": "https://sre.google/sre-book/service-level-objectives/",
-       "id": "d80-v-GsW0-uiCwqQ"
+       "title": "Debugging and profiling a slow service",
+       "url": "https://www.youtube.com/watch?v=l812pUnKxME",
+       "mins": 75,
+       "videoId": "l812pUnKxME",
+       "videoTitle": "Debugging and profiling a slow service",
+       "channel": "MIT · The Missing Semester",
+       "id": "d80-v-GsW0-uiCwqQ",
+       "note": "Capture a CPU profile for one request. Identify the slowest function and choose a latency metric for the Day 84 dashboard."
       }
      ]
     },
@@ -4459,12 +4483,13 @@
        "track": "backend",
        "title": "Kafka: partitions and consumer groups",
        "url": "https://www.youtube.com/watch?v=y9BStKvVzSs",
-       "mins": 5,
+       "mins": 25,
        "videoId": "y9BStKvVzSs",
        "videoTitle": "Apache Kafka 101: Partitioning (2023)",
        "channel": "Confluent, an IBM Company",
        "duration": "4:23",
-       "id": "d81-v-y9BStKvVzSs"
+       "id": "d81-v-y9BStKvVzSs",
+       "note": "Assign six partitions to three consumers. Remove one consumer and trace a duplicate delivery after a crash."
       }
      ]
     },
@@ -4510,7 +4535,7 @@
        "track": "backend",
        "title": "DDIA: partitioning",
        "url": "https://www.youtube.com/watch?v=YvRm6HVEJEE",
-       "mins": 15,
+       "mins": 35,
        "videoId": "YvRm6HVEJEE",
        "videoTitle": "Chapter 6 - Partitioning - Designing Data Intensive applications book review",
        "channel": "Kunal Cholera",
@@ -4601,10 +4626,10 @@
       {
        "kind": "practice",
        "track": "review",
-       "title": "Weekly review and 2 revisits",
+       "title": "Two revisits and career follow-up",
        "url": "/progress#revisit",
-       "mins": 45,
-       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list.",
+       "mins": 75,
+       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list. Apply to two Gurugram and two Noida roles. Include the monitoring dashboard and check office days.",
        "id": "d84-weekly-review-and-2-revisits"
       },
       {
@@ -4614,7 +4639,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d84-weekly-contest"
       }
      ]
@@ -4637,12 +4662,13 @@
        "track": "dsa",
        "title": "Segment Tree: Build and Query | Live Coding..",
        "url": "https://www.youtube.com/watch?v=-dUiRtJ8ot0",
-       "mins": 20,
+       "mins": 45,
        "videoId": "-dUiRtJ8ot0",
        "videoTitle": "Segment Tree: Build and Query | Live Coding..",
        "channel": "take U forward",
        "duration": "20:20",
-       "id": "d85-v--dUiRtJ8ot0"
+       "id": "d85-v--dUiRtJ8ot0",
+       "note": "Build a sum tree over five values. Trace one point update and a query crossing the midpoint."
       },
       {
        "kind": "problem",
@@ -4681,12 +4707,13 @@
        "track": "hld",
        "title": "Design a distributed key-value store",
        "url": "https://www.youtube.com/watch?v=Dwt8R0KPu7k",
-       "mins": 5,
+       "mins": 30,
        "videoId": "Dwt8R0KPu7k",
        "videoTitle": "How Key value Stores Work (Redis, DynamoDB, Memcached)?",
        "channel": "ByteByteGo",
        "duration": "6:00",
-       "id": "d85-v-Dwt8R0KPu7k"
+       "id": "d85-v-Dwt8R0KPu7k",
+       "note": "Choose a partition key, replication factor and read policy. Trace a stale read when one replica falls behind."
       }
      ]
     },
@@ -4733,7 +4760,7 @@
        "track": "backend",
        "title": "OAuth 2.0 and OpenID Connect",
        "url": "https://www.youtube.com/watch?v=996OiexHze0",
-       "mins": 40,
+       "mins": 65,
        "videoId": "996OiexHze0",
        "videoTitle": "OAuth 2.0 and OpenID Connect (in plain English)",
        "channel": "OktaDev",
@@ -4754,12 +4781,13 @@
        "track": "dsa",
        "title": "Fenwick Tree range queries",
        "url": "https://www.youtube.com/watch?v=RgITNht_f4Q",
-       "mins": 15,
+       "mins": 35,
        "videoId": "RgITNht_f4Q",
        "videoTitle": "Fenwick Tree range queries",
        "channel": "WilliamFiset",
        "duration": "13:45",
-       "id": "d87-v-RgITNht_f4Q"
+       "id": "d87-v-RgITNht_f4Q",
+       "note": "Trace the low bit for indexes 1 through 8. Rebuild the range query from two prefix sums and compare with Day 85."
       },
       {
        "kind": "problem",
@@ -4798,13 +4826,14 @@
        "track": "infra",
        "title": "Kubernetes on AWS: EKS",
        "url": "https://www.youtube.com/watch?v=p6xDCz00TxU",
-       "mins": 15,
+       "mins": 40,
        "videoId": "p6xDCz00TxU",
        "videoTitle": "AWS EKS - Create Kubernetes cluster on Amazon EKS | the easy way",
        "channel": "TechWorld with Nana",
        "duration": "16:27",
        "extra": "https://www.eksworkshop.com/",
-       "id": "d87-v-p6xDCz00TxU"
+       "id": "d87-v-p6xDCz00TxU",
+       "note": "Draw the managed control plane and worker nodes. Estimate the cost of leaving the cluster running overnight."
       }
      ]
     },
@@ -4860,7 +4889,7 @@
      "n": 89,
      "week": 13,
      "dow": 4,
-     "title": "DDIA: transactions",
+     "title": "Distributed transactions and OLTP",
      "tasks": [
       {
        "kind": "problem",
@@ -4897,15 +4926,13 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "DDIA: transactions",
-       "url": "https://www.youtube.com/watch?v=MCx2j2lHxFk",
-       "mins": 15,
-       "videoId": "MCx2j2lHxFk",
-       "videoTitle": "Chapter 7 - Transactions - Designing Data Intensive applications book review",
-       "channel": "Kunal Cholera",
-       "duration": "14:55",
-       "note": "A chapter walkthrough of Designing Data-Intensive Applications, the backend book people recommend most. Afterwards, write three things about transactions you'd say in an interview.",
-       "extra": "https://dataintensive.net/",
+       "title": "Distributed transactions and OLTP",
+       "url": "https://www.youtube.com/watch?v=QRJs_57Pung",
+       "mins": 95,
+       "videoId": "QRJs_57Pung",
+       "videoTitle": "Distributed transactions and OLTP",
+       "channel": "CMU Database Group · 15-445",
+       "note": "Trace a two-shard payment through prepare and commit. Explain what each participant knows if the coordinator disappears.",
        "id": "d89-v-MCx2j2lHxFk"
       }
      ]
@@ -4999,7 +5026,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d91-weekly-contest"
       }
      ]
@@ -5020,14 +5047,14 @@
       {
        "kind": "video",
        "track": "dsa",
-       "title": "Greedy Algorithms Explained",
-       "url": "https://www.youtube.com/watch?v=lfQvPHGtu6Q",
-       "mins": 20,
-       "videoId": "lfQvPHGtu6Q",
-       "videoTitle": "Greedy Algorithms Explained",
-       "channel": "Tech With Tim",
-       "duration": "17:48",
-       "id": "d92-v-lfQvPHGtu6Q"
+       "title": "Greedy choices and interval scheduling",
+       "url": "https://www.youtube.com/watch?v=2P-yW7LQr08",
+       "mins": 95,
+       "videoId": "2P-yW7LQr08",
+       "videoTitle": "Greedy choices and interval scheduling",
+       "channel": "MIT OpenCourseWare · 6.046J",
+       "id": "d92-v-lfQvPHGtu6Q",
+       "note": "Explain the earliest-finish exchange argument. Treat each letter as an interval and show why Partition Labels needs merging instead."
       },
       {
        "kind": "problem",
@@ -5137,12 +5164,13 @@
        "track": "dsa",
        "title": "9.1 Knuth-Morris-Pratt KMP String Matching Algorithm",
        "url": "https://www.youtube.com/watch?v=V5-7GzOfADQ",
-       "mins": 20,
+       "mins": 40,
        "videoId": "V5-7GzOfADQ",
        "videoTitle": "9.1 Knuth-Morris-Pratt KMP String Matching Algorithm",
        "channel": "Abdul Bari",
        "duration": "18:56",
-       "id": "d94-v-V5-7GzOfADQ"
+       "id": "d94-v-V5-7GzOfADQ",
+       "note": "Build the prefix table for ABABAC. Show how a mismatch avoids rescanning the text."
       },
       {
        "kind": "problem",
@@ -5181,7 +5209,7 @@
        "track": "career",
        "title": "Behavioral: STAR, 3 stories",
        "url": "https://www.youtube.com/watch?v=WdyiUe7_3cA",
-       "mins": 30,
+       "mins": 35,
        "videoId": "WdyiUe7_3cA",
        "videoTitle": "Answering behavioral interview questions is shockingly uncomplicated",
        "channel": "Matt Huang",
@@ -5234,12 +5262,13 @@
        "track": "backend",
        "title": "Connection pooling",
        "url": "https://www.youtube.com/watch?v=GTeCtIoV2Tw",
-       "mins": 10,
+       "mins": 35,
        "videoId": "GTeCtIoV2Tw",
        "videoTitle": "Connection Pooling in PostgresSQL with NodeJS (Performance Numbers)",
        "channel": "Hussein Nasser",
        "duration": "12:01",
-       "id": "d95-v-GTeCtIoV2Tw"
+       "id": "d95-v-GTeCtIoV2Tw",
+       "note": "Divide a database connection budget across four replicas. Double the replicas and explain how to protect the database."
       }
      ]
     },
@@ -5285,7 +5314,7 @@
        "track": "backend",
        "title": "DDIA: the trouble with distributed systems",
        "url": "https://www.youtube.com/watch?v=oWKe5LL_f1E",
-       "mins": 25,
+       "mins": 45,
        "videoId": "oWKe5LL_f1E",
        "videoTitle": "Chapter 8 - Troubles with Distributed System - Designing Data Intensive applications book review",
        "channel": "Kunal Cholera",
@@ -5300,7 +5329,7 @@
      "n": 97,
      "week": 14,
      "dow": 5,
-     "title": "Resume rewrite",
+     "title": "Resume and a remote demo",
      "tasks": [
       {
        "kind": "problem",
@@ -5337,14 +5366,14 @@
       {
        "kind": "video",
        "track": "career",
-       "title": "Resume rewrite",
+       "title": "Resume and a remote demo",
        "url": "https://www.youtube.com/watch?v=ck5nw7R1uEs",
-       "mins": 20,
+       "mins": 60,
        "videoId": "ck5nw7R1uEs",
        "videoTitle": "Ex-Google Recruiter Teaches Resume Masterclass to get FAANG Interviews",
        "channel": "Farah Sharghi",
        "duration": "18:57",
-       "note": "Then rewrite every bullet as action, scale, number. Keep two versions: backend/platform, and FDE (lead with client work, OpenAI integrations, shipping end to end).",
+       "note": "Rewrite each bullet around impact and scale. Make backend and FDE versions. Record a two-minute service demo with one failure, the fix and a metric.",
        "extra": "https://www.techinterviewhandbook.org/resume/",
        "id": "d97-v-ck5nw7R1uEs"
       },
@@ -5391,7 +5420,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d98-weekly-contest"
       }
      ]
@@ -5414,12 +5443,13 @@
        "track": "dsa",
        "title": "0 - 1 BFS ( Single Source Shortest Path in O(V+E) )",
        "url": "https://www.youtube.com/watch?v=cMP1IaWuFuM",
-       "mins": 5,
+       "mins": 30,
        "videoId": "cMP1IaWuFuM",
        "videoTitle": "0 - 1 BFS ( Single Source Shortest Path in O(V+E) )",
        "channel": "Go code",
        "duration": "7:06",
-       "id": "d99-v-cMP1IaWuFuM"
+       "id": "d99-v-cMP1IaWuFuM",
+       "note": "Trace a deque with zero-cost and unit-cost edges. Explain why ordinary BFS works for today’s lock problem but fails on weighted edges."
       },
       {
        "kind": "problem",
@@ -5458,7 +5488,7 @@
        "track": "hld",
        "title": "Design a web crawler",
        "url": "https://www.youtube.com/watch?v=krsuaUp__pM",
-       "mins": 65,
+       "mins": 70,
        "videoId": "krsuaUp__pM",
        "videoTitle": "Design a Web Crawler System Design Interview w/ a Ex-Meta Staff Engineer",
        "channel": "Hello Interview",
@@ -5471,7 +5501,7 @@
      "n": 100,
      "week": 15,
      "dow": 1,
-     "title": "Building effective agents",
+     "title": "Agents and tool selection with Harrison Chase",
      "tasks": [
       {
        "kind": "problem",
@@ -5508,15 +5538,13 @@
       {
        "kind": "video",
        "track": "fde",
-       "title": "Building effective agents",
-       "url": "https://www.youtube.com/watch?v=D7_ipDqhtwk",
-       "mins": 15,
-       "videoId": "D7_ipDqhtwk",
-       "videoTitle": "How We Build Effective Agents: Barry Zhang, Anthropic",
-       "channel": "AI Engineer",
-       "duration": "15:09",
-       "note": "Design rounds ask which steps go to the model and which stay deterministic. This is the clearest answer.",
-       "extra": "https://www.anthropic.com/engineering/building-effective-agents",
+       "title": "Agents and tool selection with Harrison Chase",
+       "url": "https://www.youtube.com/watch?v=DWUdGhRrv2c",
+       "mins": 65,
+       "videoId": "DWUdGhRrv2c",
+       "videoTitle": "Agents and tool selection with Harrison Chase",
+       "channel": "Full Stack Deep Learning",
+       "note": "Trace a tool call and its stopping condition. Identify one step that should stay deterministic. Focus on the design, as framework APIs have changed.",
        "id": "d100-v-D7_ipDqhtwk"
       }
      ]
@@ -5532,12 +5560,13 @@
        "track": "dsa",
        "title": "Eulerian Path/Circuit algorithm (Hierholzer's algorithm) | Graph Theory",
        "url": "https://www.youtube.com/watch?v=8MpoO2zA2l4",
-       "mins": 15,
+       "mins": 40,
        "videoId": "8MpoO2zA2l4",
        "videoTitle": "Eulerian Path/Circuit algorithm (Hierholzer's algorithm) | Graph Theory",
        "channel": "WilliamFiset",
        "duration": "15:34",
-       "id": "d101-v-8MpoO2zA2l4"
+       "id": "d101-v-8MpoO2zA2l4",
+       "note": "Trace a route with a dead end and a cycle. Explain why reversing the postorder produces a valid itinerary."
       },
       {
        "kind": "problem",
@@ -5576,12 +5605,13 @@
        "track": "hld",
        "title": "Design Google Docs",
        "url": "https://www.youtube.com/watch?v=EX5uZV3Tzss",
-       "mins": 15,
+       "mins": 40,
        "videoId": "EX5uZV3Tzss",
        "videoTitle": "Real-Time Collaboration Explained - System Design",
        "channel": "Hello Interview",
        "duration": "15:36",
-       "id": "d101-v-EX5uZV3Tzss"
+       "id": "d101-v-EX5uZV3Tzss",
+       "note": "Replay two concurrent edits in different orders. Describe the convergence rule and how a disconnected client rejoins."
       }
      ]
     },
@@ -5676,7 +5706,7 @@
        "track": "backend",
        "title": "DDIA: consistency and consensus",
        "url": "https://www.youtube.com/watch?v=yIvft09RTAg",
-       "mins": 20,
+       "mins": 45,
        "videoId": "yIvft09RTAg",
        "videoTitle": "Chapter 9 - Consistency and Consensus - Designing Data Intensive applications book review",
        "channel": "Kunal Cholera",
@@ -5777,7 +5807,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d105-weekly-contest"
       }
      ]
@@ -5800,12 +5830,13 @@
        "track": "dsa",
        "title": "Trapping Rain Water - Google Interview Question - Leetcode 42",
        "url": "https://www.youtube.com/watch?v=ZI2z5pq0TqA",
-       "mins": 25,
+       "mins": 45,
        "videoId": "ZI2z5pq0TqA",
        "videoTitle": "Trapping Rain Water - Google Interview Question - Leetcode 42",
        "channel": "NeetCode",
        "duration": "23:21",
-       "id": "d106-v-ZI2z5pq0TqA"
+       "id": "d106-v-ZI2z5pq0TqA",
+       "note": "Trace both pointers through a basin with equal walls. Explain why the lower boundary determines the next safe step."
       },
       {
        "kind": "problem",
@@ -5844,12 +5875,13 @@
        "track": "hld",
        "title": "Design a proximity service (Yelp)",
        "url": "https://www.youtube.com/watch?v=M4lR_Va97cQ",
-       "mins": 25,
+       "mins": 45,
        "videoId": "M4lR_Va97cQ",
        "videoTitle": "FAANG System Design Interview: Design A Location Based Service (Yelp, Google Places)",
        "channel": "ByteByteGo",
        "duration": "24:41",
-       "id": "d106-v-M4lR_Va97cQ"
+       "id": "d106-v-M4lR_Va97cQ",
+       "note": "Choose a spatial index and draw a query near a cell boundary. Account for duplicates and final distance sorting."
       }
      ]
     },
@@ -5896,12 +5928,12 @@
        "track": "fde",
        "title": "Evals: how you know an LLM system works",
        "url": "https://www.youtube.com/watch?v=uiza7wp1KrE",
-       "mins": 50,
+       "mins": 55,
        "videoId": "uiza7wp1KrE",
        "videoTitle": "AI Evaluations Clearly Explained in 50 Minutes (Real Example) | Hamel Husain",
        "channel": "Peter Yang",
        "duration": "52:30",
-       "note": "Apply it to last Sunday's RAG service: look at 30 real outputs and name the failure modes.",
+       "note": "Apply it to the Day 105 RAG service: look at 30 real outputs and name the failure modes.",
        "extra": "https://hamel.dev/blog/posts/evals/",
        "id": "d107-v-uiza7wp1KrE"
       }
@@ -5911,7 +5943,7 @@
      "n": 108,
      "week": 16,
      "dow": 2,
-     "title": "Reading query plans with EXPLAIN",
+     "title": "Query planning and optimization",
      "tasks": [
       {
        "kind": "problem",
@@ -5948,15 +5980,14 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Reading query plans with EXPLAIN",
-       "url": "https://www.youtube.com/watch?v=P7EUFtjeAmI",
-       "mins": 10,
-       "videoId": "P7EUFtjeAmI",
-       "videoTitle": "Postgres Explain Explained - How Databases Prepare Optimal Query Plans to Execute SQL",
-       "channel": "Hussein Nasser",
-       "duration": "10:17",
-       "extra": "https://www.postgresql.org/docs/current/using-explain.html",
-       "id": "d108-v-P7EUFtjeAmI"
+       "title": "Query planning and optimization",
+       "url": "https://www.youtube.com/watch?v=ePGPVJCyCAk",
+       "mins": 95,
+       "videoId": "ePGPVJCyCAk",
+       "videoTitle": "Query planning and optimization",
+       "channel": "CMU Database Group · 15-445",
+       "id": "d108-v-P7EUFtjeAmI",
+       "note": "Run EXPLAIN ANALYZE on a local join. Compare estimated and actual row counts, then change one index and explain the new plan."
       }
      ]
     },
@@ -6003,7 +6034,7 @@
        "track": "hld",
        "title": "Design top-K heavy hitters",
        "url": "https://www.youtube.com/watch?v=kx-XDoPjoHw",
-       "mins": 35,
+       "mins": 40,
        "videoId": "kx-XDoPjoHw",
        "videoTitle": "System Design Interview - Top K Problem (Heavy Hitters)",
        "channel": "System Design Interview",
@@ -6016,7 +6047,7 @@
      "n": 110,
      "week": 16,
      "dow": 4,
-     "title": "DDIA: batch processing",
+     "title": "Distributed analytics and batch processing",
      "tasks": [
       {
        "kind": "problem",
@@ -6053,15 +6084,13 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "DDIA: batch processing",
-       "url": "https://www.youtube.com/watch?v=zpDAqwQDrkY",
-       "mins": 25,
-       "videoId": "zpDAqwQDrkY",
-       "videoTitle": "Chapter 10 - Batch processing - Designing Data Intensive applications book review",
-       "channel": "Kunal Cholera",
-       "duration": "25:41",
-       "note": "A chapter walkthrough of Designing Data-Intensive Applications, the backend book people recommend most. Afterwards, write three things about batch processing you'd say in an interview.",
-       "extra": "https://dataintensive.net/",
+       "title": "Distributed analytics and batch processing",
+       "url": "https://www.youtube.com/watch?v=olpOmddAPhM",
+       "mins": 95,
+       "videoId": "olpOmddAPhM",
+       "videoTitle": "Distributed analytics and batch processing",
+       "channel": "CMU Database Group · 15-445",
+       "note": "Draw a distributed GROUP BY. Mark where rows cross the network and show how partial aggregation reduces traffic.",
        "id": "d110-v-zpDAqwQDrkY"
       }
      ]
@@ -6141,10 +6170,10 @@
       {
        "kind": "practice",
        "track": "review",
-       "title": "Weekly review and 2 revisits",
+       "title": "Two revisits and career follow-up",
        "url": "/progress#revisit",
-       "mins": 45,
-       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list.",
+       "mins": 75,
+       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list. Send your RAG demo to three relevant remote teams with a short explanation of the eval results.",
        "id": "d112-weekly-review-and-2-revisits"
       },
       {
@@ -6154,7 +6183,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d112-weekly-contest"
       }
      ]
@@ -6177,12 +6206,13 @@
        "track": "dsa",
        "title": "L21. Reverse Nodes in K Group Size of LinkedList",
        "url": "https://www.youtube.com/watch?v=lIar1skcQYI",
-       "mins": 25,
+       "mins": 45,
        "videoId": "lIar1skcQYI",
        "videoTitle": "L21. Reverse Nodes in K Group Size of LinkedList",
        "channel": "take U forward",
        "duration": "24:31",
-       "id": "d113-v-lIar1skcQYI"
+       "id": "d113-v-lIar1skcQYI",
+       "note": "Reverse two full groups and leave a short tail untouched. Draw the pointers before reconnecting each group."
       },
       {
        "kind": "problem",
@@ -6220,7 +6250,7 @@
        "track": "hld",
        "title": "Design e-commerce checkout and inventory",
        "url": "https://www.youtube.com/watch?v=RuGY_1pap74",
-       "mins": 70,
+       "mins": 75,
        "videoId": "RuGY_1pap74",
        "videoTitle": "Senior System Design Mock Interview: Design an e-commerce platform",
        "channel": "Hello Interview",
@@ -6319,12 +6349,13 @@
        "track": "backend",
        "title": "Distributed locks",
        "url": "https://www.youtube.com/watch?v=Lp8oITg0MiI",
-       "mins": 30,
+       "mins": 50,
        "videoId": "Lp8oITg0MiI",
        "videoTitle": "21: Distributed Locking | Systems Design Interview Questions With Ex-Google SWE",
        "channel": "Jordan has no life",
        "duration": "28:13",
-       "id": "d115-v-Lp8oITg0MiI"
+       "id": "d115-v-Lp8oITg0MiI",
+       "note": "Trace a worker that pauses past its lease. Show how a fencing token prevents a stale write after another worker takes over."
       }
      ]
     },
@@ -6332,7 +6363,7 @@
      "n": 116,
      "week": 17,
      "dow": 3,
-     "title": "Amazon leadership principles",
+     "title": "Startup ownership and async handoffs",
      "tasks": [
       {
        "kind": "problem",
@@ -6367,17 +6398,11 @@
        "id": "d116-p-design-browser-history"
       },
       {
-       "kind": "video",
+       "kind": "practice",
        "track": "career",
-       "title": "Amazon leadership principles",
-       "url": "https://www.youtube.com/watch?v=6p1m2nCE7jE",
-       "mins": 10,
-       "videoId": "6p1m2nCE7jE",
-       "videoTitle": "Amazon Behavioral Interview Questions | Leadership Principles Explained",
-       "channel": "Aced (formerly Exponent)",
-       "duration": "12:07",
-       "note": "Then map each of your stories to 2 principles and fill the gaps.",
-       "extra": "https://www.amazon.jobs/content/en/our-workplace/leadership-principles",
+       "title": "Startup ownership and async handoffs",
+       "mins": 60,
+       "note": "Record a three-minute handoff for a remote teammate. Explain the customer issue, the trade-off you owned, what shipped and how to verify the result. Repeat in 90 seconds.",
        "id": "d116-v-6p1m2nCE7jE"
       }
      ]
@@ -6423,7 +6448,7 @@
        "track": "backend",
        "title": "DDIA: stream processing",
        "url": "https://www.youtube.com/watch?v=XiQNLGRAzss",
-       "mins": 20,
+       "mins": 40,
        "videoId": "XiQNLGRAzss",
        "videoTitle": "Chapter 11 - Stream Processing - Designing Data Intensive applications book review",
        "channel": "Kunal Cholera",
@@ -6522,7 +6547,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d119-weekly-contest"
       }
      ]
@@ -6545,12 +6570,13 @@
        "track": "dsa",
        "title": "Maximum Profit in Job Scheduling - Leetcode 1235 - Python",
        "url": "https://www.youtube.com/watch?v=JLoWc3v0SiE",
-       "mins": 15,
+       "mins": 35,
        "videoId": "JLoWc3v0SiE",
        "videoTitle": "Maximum Profit in Job Scheduling - Leetcode 1235 - Python",
        "channel": "NeetCodeIO",
        "duration": "14:45",
-       "id": "d120-v-JLoWc3v0SiE"
+       "id": "d120-v-JLoWc3v0SiE",
+       "note": "Sort jobs by finish time and binary-search the predecessor. Give a counterexample to the unweighted greedy rule from Day 92."
       },
       {
        "kind": "problem",
@@ -6588,7 +6614,7 @@
        "track": "hld",
        "title": "Design a payment system",
        "url": "https://www.youtube.com/watch?v=olfaBgJrUBI",
-       "mins": 30,
+       "mins": 35,
        "videoId": "olfaBgJrUBI",
        "videoTitle": "Design a Payment System - System Design Interview",
        "channel": "Code with Lucian",
@@ -6641,7 +6667,7 @@
        "track": "hld",
        "title": "Design an ad click aggregator",
        "url": "https://www.youtube.com/watch?v=Zcv_899yqhI",
-       "mins": 60,
+       "mins": 65,
        "videoId": "Zcv_899yqhI",
        "videoTitle": "Design an Ad Click Aggregator w/ a Ex-Meta Staff Engineer System Design Interview",
        "channel": "Hello Interview",
@@ -6654,7 +6680,7 @@
      "n": 122,
      "week": 18,
      "dow": 2,
-     "title": "Designing LLM systems: retrieval, cost, failure",
+     "title": "LLMOps for a production application",
      "tasks": [
       {
        "kind": "problem",
@@ -6691,15 +6717,13 @@
       {
        "kind": "video",
        "track": "fde",
-       "title": "Designing LLM systems: retrieval, cost, failure",
-       "url": "https://www.youtube.com/watch?v=qBHfQT3YtyY",
-       "mins": 35,
-       "videoId": "qBHfQT3YtyY",
-       "videoTitle": "Lessons From A Year Building With LLMs",
-       "channel": "AI Engineer",
-       "duration": "35:21",
-       "note": "Then answer aloud: how would you batch 1M LLM calls, diagnose a latency spike, and survive 10x traffic?",
-       "extra": "https://applied-llms.org/",
+       "title": "LLMOps for a production application",
+       "url": "https://www.youtube.com/watch?v=Fquj2u7ay40",
+       "mins": 65,
+       "videoId": "Fquj2u7ay40",
+       "videoTitle": "LLMOps for a production application",
+       "channel": "Full Stack Deep Learning",
+       "note": "Use your RAG service. Specify a quality gate, cost per successful answer, a latency budget and a rollback condition.",
        "id": "d122-v-qBHfQT3YtyY"
       }
      ]
@@ -6794,7 +6818,7 @@
        "track": "backend",
        "title": "DDIA: the future of data systems",
        "url": "https://www.youtube.com/watch?v=wLj7A4A3OqQ",
-       "mins": 20,
+       "mins": 45,
        "videoId": "wLj7A4A3OqQ",
        "videoTitle": "Chapter 12 - Future of Data Systems - Designing Data Intensive applications book review.",
        "channel": "Kunal Cholera",
@@ -6894,7 +6918,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d126-weekly-contest"
       }
      ]
@@ -6997,7 +7021,7 @@
        "track": "backend",
        "title": "Consensus and Raft",
        "url": "https://www.youtube.com/watch?v=vYp4LYbnnW8",
-       "mins": 60,
+       "mins": 65,
        "videoId": "vYp4LYbnnW8",
        "videoTitle": "Designing for Understandability: The Raft Consensus Algorithm",
        "channel": "Diego Ongaro",
@@ -7012,7 +7036,7 @@
      "n": 129,
      "week": 19,
      "dow": 2,
-     "title": "LinkedIn and GitHub polish",
+     "title": "Make the service easy to evaluate",
      "tasks": [
       {
        "kind": "problem",
@@ -7049,9 +7073,9 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "LinkedIn and GitHub polish",
-       "mins": 45,
-       "note": "Headline, about, pinned repos with READMEs and screenshots. Pin the lab service.",
+       "title": "Make the service easy to evaluate",
+       "mins": 60,
+       "note": "Pin your service and demo. Add India and IST availability, remote preference and Gurugram or Noida hybrid options. Ask someone to run the project without a call.",
        "id": "d129-linkedin-and-github-polish"
       }
      ]
@@ -7060,7 +7084,7 @@
      "n": 130,
      "week": 19,
      "dow": 3,
-     "title": "Referral list",
+     "title": "Refresh the referral list",
      "tasks": [
       {
        "kind": "problem",
@@ -7097,9 +7121,9 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Referral list",
-       "mins": 45,
-       "note": "30 people across 15 target companies. NIT Jamshedpur alumni first.",
+       "title": "Refresh the referral list",
+       "mins": 60,
+       "note": "Find 30 people across 15 shortlisted teams. Start with NIT Jamshedpur alumni and engineers on relevant teams. Check remote eligibility and office expectations again.",
        "id": "d130-referral-list"
       }
      ]
@@ -7233,7 +7257,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d133-weekly-contest"
       }
      ]
@@ -7287,7 +7311,7 @@
        "track": "hld",
        "title": "Design a job scheduler",
        "url": "https://www.youtube.com/watch?v=pzDwYHRzEnk",
-       "mins": 30,
+       "mins": 35,
        "videoId": "pzDwYHRzEnk",
        "videoTitle": "20: Distributed Job Scheduler | Systems Design Interview Questions With Ex-Google SWE",
        "channel": "Jordan has no life",
@@ -7339,12 +7363,13 @@
        "track": "hld",
        "title": "Design a metrics and monitoring system",
        "url": "https://www.youtube.com/watch?v=T-8DgGQ7wUo",
-       "mins": 20,
+       "mins": 45,
        "videoId": "T-8DgGQ7wUo",
        "videoTitle": "Design Metrics Monitoring & Alerting System: System Design Interview (Stripe & Amazon Offers)",
        "channel": "TechPrep",
        "duration": "21:02",
-       "id": "d135-v-T-8DgGQ7wUo"
+       "id": "d135-v-T-8DgGQ7wUo",
+       "note": "Estimate sample volume per day. Choose a retention window and show how an unbounded label changes storage costs."
       }
      ]
     },
@@ -7551,10 +7576,10 @@
       {
        "kind": "practice",
        "track": "review",
-       "title": "Weekly review and 2 revisits",
+       "title": "Two revisits and career follow-up",
        "url": "/progress#revisit",
-       "mins": 45,
-       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list.",
+       "mins": 75,
+       "note": "Re-solve two flagged problems from a blank editor. Then in today's log: what clicked, what didn't, what moves to the revisit list. Review callback rates and shortlist ten fresh roles for the next interview sprint.",
        "id": "d140-weekly-review-and-2-revisits"
       },
       {
@@ -7564,7 +7589,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d140-weekly-contest"
       }
      ]
@@ -7619,12 +7644,13 @@
        "track": "lld",
        "title": "How machine coding rounds are graded",
        "url": "https://www.youtube.com/watch?v=f5-7f8G9OuM",
-       "mins": 10,
+       "mins": 35,
        "videoId": "f5-7f8G9OuM",
        "videoTitle": "How to prepare for Machine Coding Rounds? | Tips from Ex-@Google  SWE",
        "channel": "Sanket Singh",
        "duration": "11:45",
-       "id": "d141-v-f5-7f8G9OuM"
+       "id": "d141-v-f5-7f8G9OuM",
+       "note": "Record a five-minute code review of your last timed solution. Identify a missing test, a confusing interface and one extension."
       }
      ]
     },
@@ -7671,7 +7697,7 @@
        "track": "lld",
        "title": "Machine coding: meeting room scheduler",
        "url": "https://www.youtube.com/watch?v=MRx40JVmmF4",
-       "mins": 35,
+       "mins": 40,
        "videoId": "MRx40JVmmF4",
        "videoTitle": "Mock Low Level System Design Interview with Qualcomm Sr. Engineer - Design Meeting Scheduler",
        "channel": "Concept && Coding - by Shrayansh",
@@ -7731,7 +7757,7 @@
      "n": 144,
      "week": 21,
      "dow": 3,
-     "title": "Company research",
+     "title": "Research ten interview loops",
      "tasks": [
       {
        "kind": "problem",
@@ -7768,10 +7794,9 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Company research",
-       "mins": 45,
-       "url": "https://leetcode.com/discuss/interview-experience/",
-       "note": "Top 10 targets: rounds, bar, recent interview experiences. For FDE roles, study each company's product and how it's deployed at customers.",
+       "title": "Research ten interview loops",
+       "mins": 60,
+       "note": "Watch engineering talks or product demos from the top remote and NCR teams. For each, record a user problem, likely interview rounds and one question about ownership or on-call.",
        "id": "d144-company-research"
       }
      ]
@@ -7903,7 +7928,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d147-weekly-contest"
       }
      ]
@@ -8005,12 +8030,13 @@
        "track": "hld",
        "title": "Latency numbers to know",
        "url": "https://www.youtube.com/watch?v=FqR5vESuKe0",
-       "mins": 5,
+       "mins": 30,
        "videoId": "FqR5vESuKe0",
        "videoTitle": "Latency Numbers Programmer Should Know: Crash Course System Design #1",
        "channel": "ByteByteGo",
        "duration": "6:22",
-       "id": "d149-v-FqR5vESuKe0"
+       "id": "d149-v-FqR5vESuKe0",
+       "note": "Estimate a request budget across network, cache and database. Compare with a measured request and explain the largest discrepancy."
       }
      ]
     },
@@ -8057,7 +8083,7 @@
        "track": "cs",
        "title": "OS rapid revision",
        "url": "https://www.youtube.com/watch?v=h8J7X1cEG4E",
-       "mins": 50,
+       "mins": 55,
        "videoId": "h8J7X1cEG4E",
        "videoTitle": "Complete OS Interview Question in One Shot | Placement Revision | Operating System",
        "channel": "Gate Smashers",
@@ -8243,7 +8269,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d154-weekly-contest"
       }
      ]
@@ -8506,7 +8532,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d161-weekly-contest"
       }
      ]
@@ -8522,7 +8548,7 @@
      "n": 162,
      "week": 24,
      "dow": 0,
-     "title": "Interview experiences: target #1",
+     "title": "Remote startup interview rehearsal",
      "tasks": [
       {
        "kind": "problem",
@@ -8559,10 +8585,9 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Interview experiences: target #1",
-       "mins": 45,
-       "url": "https://leetcode.com/discuss/interview-experience/",
-       "note": "Read 5 recent ones. Solve any repeated questions you can't already do.",
+       "title": "Remote startup interview rehearsal",
+       "mins": 60,
+       "note": "Watch a founder or engineering demo from your top India-eligible remote startup. Record a five-minute design response and an async update on a failed rollout.",
        "id": "d162-interview-experiences-target-1"
       }
      ]
@@ -8571,7 +8596,7 @@
      "n": 163,
      "week": 24,
      "dow": 1,
-     "title": "Interview experiences: targets #2 and #3",
+     "title": "Gurugram and Noida interview rehearsals",
      "tasks": [
       {
        "kind": "problem",
@@ -8592,10 +8617,10 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Interview experiences: targets #2 and #3",
-       "mins": 45,
-       "url": "https://leetcode.com/discuss/interview-experience/",
-       "id": "d163-interview-experiences-targets-2-and-3"
+       "title": "Gurugram and Noida interview rehearsals",
+       "mins": 60,
+       "id": "d163-interview-experiences-targets-2-and-3",
+       "note": "Pick one company per city. Watch a product demo for each, confirm the office cadence and sketch one backend bottleneck per product."
       }
      ]
     },
@@ -8634,7 +8659,7 @@
      "n": 165,
      "week": 24,
      "dow": 3,
-     "title": "Send the first 10 referral messages",
+     "title": "Send ten targeted referral requests",
      "tasks": [
       {
        "kind": "problem",
@@ -8671,9 +8696,9 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Send the first 10 referral messages",
-       "mins": 45,
-       "note": "Short, specific, with resume and the job link. Follow up in 5 days.",
+       "title": "Send ten targeted referral requests",
+       "mins": 60,
+       "note": "Prioritize remote startups hiring in India. Include the role link and one relevant demo or result. Track replies and follow up once after five days.",
        "id": "d165-send-the-first-10-referral-messages"
       }
      ]
@@ -8773,7 +8798,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d168-weekly-contest"
       }
      ]
@@ -8874,7 +8899,7 @@
        "track": "hld",
        "title": "Design and infra cheat sheet",
        "mins": 45,
-       "note": "One page: building blocks, numbers, trade-offs you keep forgetting, plus the AWS and Kubernetes answers you fumbled last Sunday.",
+       "note": "One page: building blocks, numbers, trade-offs you keep forgetting, plus the AWS and Kubernetes answers you missed in the last lab.",
        "id": "d171-design-and-infra-cheat-sheet"
       }
      ]
@@ -8883,7 +8908,7 @@
      "n": 172,
      "week": 25,
      "dow": 3,
-     "title": "Send 10 more referral messages",
+     "title": "Reach out to ten NCR engineers",
      "tasks": [
       {
        "kind": "problem",
@@ -8904,9 +8929,10 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Send 10 more referral messages",
-       "mins": 45,
-       "id": "d172-send-10-more-referral-messages"
+       "title": "Reach out to ten NCR engineers",
+       "mins": 60,
+       "id": "d172-send-10-more-referral-messages",
+       "note": "Split outreach between Gurugram and Noida. Ask about the team and office schedule. Include one relevant project result."
       }
      ]
     },
@@ -9005,7 +9031,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d175-weekly-contest"
       }
      ]
@@ -9021,7 +9047,7 @@
      "n": 176,
      "week": 26,
      "dow": 0,
-     "title": "Apply: first 10 with referrals",
+     "title": "Apply to ten remote startup roles",
      "tasks": [
       {
        "kind": "problem",
@@ -9041,9 +9067,10 @@
       {
        "kind": "practice",
        "track": "career",
-       "title": "Apply: first 10 with referrals",
+       "title": "Apply to ten remote startup roles",
        "mins": 60,
-       "id": "d176-apply-first-10-with-referrals"
+       "id": "d176-apply-first-10-with-referrals",
+       "note": "Choose fresh openings that accept India-based hires. Check IST overlap and employment terms. Include referrals where available and log each application."
       }
      ]
     },
@@ -9072,8 +9099,8 @@
        "kind": "practice",
        "track": "career",
        "title": "Recruiter outreach",
-       "mins": 45,
-       "note": "10 short LinkedIn messages to recruiters at target companies.",
+       "mins": 60,
+       "note": "Contact ten recruiters for verified remote India, Gurugram or Noida roles. Mention one measurable result, the opening and your location preference.",
        "id": "d177-recruiter-outreach"
       }
      ]
@@ -9082,14 +9109,15 @@
      "n": 178,
      "week": 26,
      "dow": 2,
-     "title": "Apply: next 10",
+     "title": "Apply to ten Gurugram and Noida roles",
      "tasks": [
       {
        "kind": "practice",
        "track": "career",
-       "title": "Apply: next 10",
+       "title": "Apply to ten Gurugram and Noida roles",
        "mins": 60,
-       "id": "d178-apply-next-10"
+       "id": "d178-apply-next-10",
+       "note": "Aim for five per city. Check commute and required office days. Substitute qualified remote roles if needed. Consider Bengaluru only as a fallback."
       }
      ]
     },
@@ -9152,14 +9180,14 @@
      "n": 181,
      "week": 26,
      "dow": 5,
-     "title": "Interview tracker",
+     "title": "Review the interview tracker",
      "tasks": [
       {
        "kind": "practice",
        "track": "career",
-       "title": "Interview tracker",
-       "mins": 30,
-       "note": "One sheet: company, role, stage, next step, date. Review it every Sunday.",
+       "title": "Review the interview tracker",
+       "mins": 60,
+       "note": "Compare callbacks by remote, Gurugram and Noida. Log stage, next action and date. Adjust next week’s applications toward the strongest response rate.",
        "id": "d181-interview-tracker"
       },
       {
@@ -9204,7 +9232,7 @@
        "url": "https://leetcode.com/contest/",
        "mins": 90,
        "optional": true,
-       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the Saturday timed sets cover speed.",
+       "note": "Optional. Sunday 8:00 am IST. Skip it freely; the timed sets cover speed.",
        "id": "d182-weekly-contest"
       }
      ]

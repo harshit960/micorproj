@@ -1,7 +1,9 @@
+import { cache } from 'react'
+import { studyDay } from './schedule'
 import 'server-only'
 import { cols, type DayDoc, type SettingsDoc } from './db'
 import { todayIn, mondayOnOrAfter, diffDays, addDays } from './time'
-import { DAYS, TOTAL_DAYS, WEEKS, getDay, required, plan, type Track } from './plan'
+import { DAYS, WEEKS, getDay, required, plan, type Track } from './plan'
 import migrateV1 from '@/data/migrate-v1.json'
 import migrateV2 from '@/data/migrate-v2.json'
 
@@ -32,6 +34,7 @@ const V1_ID = /^d\d+-\d+$/
  * Carries checked tasks over when the plan's content changes, one version step at a time.
  * - v1 -> v2: v1 ids were positional (`d12-3`); each maps to the same task on the same day or is dropped.
  * - v2 -> v3: reading tasks became videos; their ids are renamed, every other id is unchanged.
+ * - v3 -> v4: task IDs stay stable even when the linked lecture changes.
  * Safe to run twice: each step only touches ids from the version it migrates from.
  */
 async function migrateProgress(from: number) {
@@ -40,7 +43,7 @@ async function migrateProgress(from: number) {
     { _id: 'me', $or: [{ planVersion: { $exists: false } }, { planVersion: { $lt: plan.version } }] },
     { $set: { planVersion: plan.version } },
   )
-  if (!claim.modifiedCount) return
+  if (!claim.modifiedCount || from >= 3) return
   const v1 = migrateV1 as Record<string, string>
   const v2 = migrateV2 as Record<string, string>
   const docs = await c.days.find({}).toArray()
@@ -56,44 +59,20 @@ async function migrateProgress(from: number) {
   }
 }
 
-/** Plan day number for a date (1-based, may be < 1 before the start or > TOTAL_DAYS after). */
-export function dayNumberFor(startDate: string, date: string) {
-  return diffDays(date, startDate) + 1
-}
-
-export function dateForDay(startDate: string, n: number) {
-  return addDays(startDate, n - 1)
-}
-
-export interface Clock {
-  today: string
-  todayN: number // clamped to 1..TOTAL_DAYS
-  rawN: number
-  started: boolean
-  finished: boolean
-}
-
-export function clock(s: SettingsDoc, now = new Date()): Clock {
-  const today = todayIn(s.tz, now)
-  const rawN = dayNumberFor(s.startDate, today)
-  return {
-    today,
-    rawN,
-    todayN: Math.min(Math.max(rawN, 1), TOTAL_DAYS),
-    started: rawN >= 1,
-    finished: rawN > TOTAL_DAYS,
-  }
-}
+// Read progress after any migration and share one snapshot across the page.
+export const getSchedule = cache(async () => {
+  const s = await getSettings()
+  const days = await getAllDays()
+  const today = todayIn(s.tz)
+  const rawN = diffDays(today, s.startDate) + 1
+  const position = studyDay(DAYS, days, rawN, at => todayIn(s.tz, at) === today)
+  return { s, days, c: { today, rawN, started: rawN >= 1, ...position } }
+})
 
 export async function getAllDays(): Promise<Map<number, DayDoc>> {
   const c = await cols()
   const docs = await c.days.find({}).toArray()
   return new Map(docs.map((d) => [d._id, d]))
-}
-
-export async function getDayDoc(n: number): Promise<DayDoc | null> {
-  const c = await cols()
-  return c.days.findOne({ _id: n })
 }
 
 export function dayFraction(n: number, doc: DayDoc | undefined | null) {
@@ -145,12 +124,11 @@ export interface Stats {
   daysComplete: number
   problemsDone: number
   problemsTotal: number
-  behind: number
   tracks: { id: Track; done: number; total: number }[]
   minutesLogged: number
 }
 
-export function computeStats(days: Map<number, DayDoc>, todayN: number, started: boolean): Stats {
+export function computeStats(days: Map<number, DayDoc>): Stats {
   const dayFractions = DAYS.map((d) => dayFraction(d.n, days.get(d.n)))
   const weekFractions = WEEKS.map((w) => {
     let total = 0
@@ -181,7 +159,6 @@ export function computeStats(days: Map<number, DayDoc>, todayN: number, started:
       }
     }
   }
-  const behind = started ? dayFractions.slice(0, todayN - 1).filter((f) => f < 0.5).length : 0
   let minutesLogged = 0
   for (const doc of days.values()) minutesLogged += doc.log?.minutes ?? 0
   return {
@@ -190,7 +167,6 @@ export function computeStats(days: Map<number, DayDoc>, todayN: number, started:
     daysComplete: dayFractions.filter((f) => f >= 1).length,
     problemsDone,
     problemsTotal,
-    behind,
     tracks: [...trackMap.entries()].map(([id, v]) => ({ id, ...v })),
     minutesLogged,
   }

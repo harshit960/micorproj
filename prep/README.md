@@ -1,7 +1,7 @@
 # Block 26
 
 A mobile-first PWA that runs a 26-week, day-by-day interview prep plan: switching from SDE-1 at a
-startup to product MNCs and unicorns. Progress, logs and materials live in MongoDB.
+startup to remote startups hiring in India or companies in Gurugram and Noida. Progress, logs and materials live in MongoDB.
 
 - **Today**: the day's problems (LeetCode links, difficulty), embedded YouTube lessons, readings and
   practice tasks. Check them off, flag problems to revisit, and log minutes and notes.
@@ -16,14 +16,14 @@ startup to product MNCs and unicorns. Progress, logs and materials live in Mongo
 
 ## The plan
 
-`src/data/plan.json` (version 3) holds 182 days aimed at backend/platform roles and forward deployed
+`src/data/plan.json` (version 4) holds 182 days aimed at backend/platform roles and forward deployed
 engineer (FDE) roles:
 
 - **DSA:** 290 free LeetCode problems (slugs and difficulty verified), weighted toward the starting
   gaps: graphs, union-find, tries, DP and about 80 hard problems. Contests are optional.
 - **Backend:** Postgres internals, isolation and locking, Kafka, Redis, idempotency, retries,
-  sagas, OAuth/OIDC, and a Friday chapter video of *Designing Data-Intensive Applications* (weeks 7–18).
-- **Infra:** a Sunday lab every week that grows one service: Docker, AWS (IAM, VPC, ECS Fargate,
+  sagas, OAuth/OIDC, and selected chapter videos from *Designing Data-Intensive Applications* (weeks 7–18).
+- **Infra:** a lab every study week that grows one service: Docker, AWS (IAM, VPC, ECS Fargate,
   RDS, SQS/Lambda), Kubernetes (kind, probes, Helm, EKS), Terraform, GitHub Actions with OIDC,
   Prometheus/Grafana, load testing and an incident drill.
 - **FDE:** what the role is, staged coding with changing requirements, decomposition practice, LLM
@@ -33,20 +33,23 @@ engineer (FDE) roles:
 - **Design and career:** Hello Interview, ByteByteGo and Gaurav Sen case studies, LLD machine
   coding, CS fundamentals, resume, STAR stories, mocks and referrals.
 
-Resources lean on what engineers recommend most in Hacker News and Reddit threads (DDIA, CMU
-15-445, MIT 6.824, Kubernetes the Hard Way, Cantrill, the Builders' Library, the SRE book, Hello
-Interview); the Library tab's reference shelf lists them by track.
+The 129 videos include full lectures from [MIT 6.006](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/video_galleries/lecture-videos/),
+[MIT 6.046J](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/video_galleries/lecture-videos/),
+[MIT 6.S081](https://pdos.csail.mit.edu/6.S081/2020/schedule.html),
+[CMU 15-445](https://15445.courses.cs.cmu.edu/fall2023/schedule.html),
+[The Missing Semester](https://missing.csail.mit.edu/2020/) and
+[Full Stack Deep Learning](https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/).
+Planned minutes include practice. Short clips cover specific drills and chapter recaps.
+Allow about 17 hours per study week, excluding optional contests. Start the shortlist on
+Day 6 and send the first applications on Day 56. Bengaluru is a fallback.
 
-Weekdays are about 1.5 to 2 hours: two problems plus one design, backend, infra or FDE item.
-Saturdays carry a deep dive or a timed mock; Sundays are the lab plus a weekly review. The plan
-always starts on a Monday. If you fall behind, Settings can push the whole plan back a week.
+Today stays on the first unfinished day, bounded by the calendar since the Monday start.
+Completing required tasks keeps the day open for logging until local midnight. Optional tasks
+never block progress. Work done ahead counts. Streaks use actual activity dates.
 
-When the plan's content changes, `plan.version` goes up and existing progress is migrated on the
-next load (`src/data/migrate-v1.json` maps v1 task ids to v2, `migrate-v2.json` maps v2 to v3), so
-checked tasks carry over.
-
-Learning items are videos wherever a good one exists (130 in all, each checked for embedding); the
-original article stays on the task as an optional "Also read" link.
+Version 4 preserves all v3 task IDs, including when a lecture changes. The videoId field selects
+the player independently. Older checks use migrate-v1.json and migrate-v2.json.
+Run `node --test tests/*.mjs` with Node 24 to check the schedule and plan.
 
 ## Run locally
 

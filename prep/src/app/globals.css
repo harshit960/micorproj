@@ -480,6 +480,8 @@ a.task-title:hover {
 .diff-Medium { color: var(--ink-2); font-weight: 600; }
 .diff-Hard { color: var(--ink); font-weight: 750; }
 
+details.task-note summary { cursor: pointer; }
+
 .task-note {
   margin: 8px 0 0;
   font-size: 14px;

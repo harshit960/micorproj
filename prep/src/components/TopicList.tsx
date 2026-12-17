@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useMemo, useState, useTransition } from 'react'
 import type { Task } from '@/lib/plan'
 import { toggleTask } from '@/app/actions'
+import { TaskGuidance } from './TaskGuidance'
 import { VideoEmbed } from './VideoEmbed'
 import { useHandheld, youtubeAppHref } from './handheld'
 
@@ -155,7 +156,7 @@ export function TopicList({ items, trackName }: { items: TopicItem[]; trackName:
                           <span className="tnum">{fmtMin(t.mins)}</span>
                         )}
                       </div>
-                      {t.note && <p className="task-note">{t.note}</p>}
+                      <TaskGuidance task={t} handheld={handheld} />
                     </div>
                     <div className="task-side">
                       {t.kind === 'video' && handheld && t.videoId && (

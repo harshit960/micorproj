@@ -10,25 +10,17 @@ export const metadata: Metadata = { title: 'Library' }
 // Community-recommended material: the resources that come up again and again in Hacker News and
 // Reddit threads, interview write-ups and backend/infra engineers' reading lists.
 const SHELF: { title: string; url: string; track: Track; why: string }[] = [
-  { title: 'MIT 6.006 lecture videos', url: 'https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/video_galleries/lecture-videos/', track: 'dsa', why: 'Start with 4 on heaps, 13–16 on graphs and 19–22 on dynamic programming.' },
-  { title: 'MIT 6.046J lecture videos', url: 'https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/video_galleries/lecture-videos/', track: 'dsa', why: 'Watch 1, 10 and 12 for scheduling, advanced DP and spanning trees.' },
-  { title: 'MIT 6.S081 operating systems videos', url: 'https://pdos.csail.mit.edu/6.S081/2020/schedule.html', track: 'cs', why: 'Use the video links for lectures 4, 10 and 11 to trace page tables, locks and context switches.' },
-  { title: 'CMU 15-445 database lectures', url: 'https://15445.courses.cs.cmu.edu/fall2023/schedule.html', track: 'backend', why: 'Use the video column for B+ trees, query planning, concurrency and distributed databases.' },
-  { title: 'MIT Missing Semester video series', url: 'https://missing.csail.mit.edu/2020/', track: 'infra', why: 'Follow the shell demos, then practice build automation and profiling on your service.' },
+  { title: 'NeetCode roadmap', url: 'https://neetcode.io/roadmap', track: 'dsa', why: 'Try the problem first, then watch the solution and explain the trade-offs from memory.' },
   { title: 'Full Stack Deep Learning · LLM Bootcamp videos', url: 'https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/', track: 'fde', why: 'Watch Agents, the askFSDL walkthrough and LLMOps alongside the retrieval project.' },
-  { title: 'NeetCode roadmap', url: 'https://neetcode.io/roadmap', track: 'dsa', why: 'The 150 core problems as a dependency graph, each with a video.' },
   { title: 'Grind 75', url: 'https://www.techinterviewhandbook.org/grind75/', track: 'dsa', why: 'A schedule-aware problem list from the Blind 75 author.' },
   { title: "Striver's A2Z DSA sheet", url: 'https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2', track: 'dsa', why: 'The most-used topic sheet in India, with video solutions.' },
   { title: 'CP-Algorithms', url: 'https://cp-algorithms.com/', track: 'dsa', why: 'Reference for segment trees, shortest paths and string algorithms.' },
   { title: 'Designing Data-Intensive Applications', url: 'https://dataintensive.net/', track: 'backend', why: 'The single most recommended backend book. Selected chapters have video recaps from week 7.' },
-  { title: 'CMU 15-445: database systems (Andy Pavlo)', url: 'https://15445.courses.cs.cmu.edu/', track: 'backend', why: 'Free lectures on storage, indexes, concurrency control and recovery.' },
-  { title: 'MIT 6.824 / 6.5840: distributed systems', url: 'https://pdos.csail.mit.edu/6.824/', track: 'backend', why: 'The standard distributed systems course: MapReduce, Raft, sharded KV labs.' },
   { title: "Amazon Builders' Library", url: 'https://aws.amazon.com/builders-library/', track: 'backend', why: 'How Amazon handles timeouts, retries, load shedding and deployments.' },
   { title: 'Use The Index, Luke', url: 'https://use-the-index-luke.com/', track: 'backend', why: 'SQL indexing for developers, free online.' },
   { title: 'Hussein Nasser: backend courses', url: 'https://courses.husseinnasser.com/', track: 'backend', why: 'OS, networking and backend fundamentals. His YouTube covers much of it free.' },
   { title: 'Gossip Glomers (Fly.io)', url: 'https://fly.io/dist-sys/', track: 'backend', why: 'Hands-on distributed systems challenges: broadcast, counters, Kafka-style logs.' },
   { title: 'roadmap.sh: backend', url: 'https://roadmap.sh/backend', track: 'backend', why: 'A checklist of backend topics to spot gaps.' },
-  { title: 'The Missing Semester (MIT)', url: 'https://missing.csail.mit.edu/', track: 'infra', why: 'Shell, git, debugging and tooling that courses skip.' },
   { title: 'Kubernetes the Hard Way', url: 'https://github.com/kelseyhightower/kubernetes-the-hard-way', track: 'infra', why: 'Build a cluster by hand to understand every component.' },
   { title: 'Killercoda Kubernetes scenarios', url: 'https://killercoda.com/', track: 'infra', why: 'Free in-browser clusters for practice and CKA-style drills.' },
   { title: "Adrian Cantrill's AWS courses", url: 'https://learn.cantrill.io/', track: 'infra', why: 'The AWS course engineers rate highest for real understanding, not just exams.' },
@@ -55,6 +47,12 @@ const SHELF: { title: string; url: string; track: Track; why: string }[] = [
   { title: "Beej's Guide to Network Programming", url: 'https://beej.us/guide/bgnet/', track: 'cs', why: 'Sockets from the ground up.' },
   { title: 'Tech Interview Handbook', url: 'https://www.techinterviewhandbook.org/', track: 'career', why: 'Resume, behavioral and negotiation guides.' },
   { title: 'interviewing.io', url: 'https://interviewing.io/', track: 'career', why: 'Anonymous mock interviews with engineers from target companies.' },
+  // Optional university courses for deeper study.
+  { title: 'MIT 6.006 lecture videos', url: 'https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/video_galleries/lecture-videos/', track: 'dsa', why: 'Start with 4 on heaps, 13–16 on graphs and 19–22 on dynamic programming.' },
+  { title: 'MIT 6.046J lecture videos', url: 'https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/video_galleries/lecture-videos/', track: 'dsa', why: 'Watch 1, 10 and 12 for scheduling, advanced DP and spanning trees.' },
+  { title: 'MIT 6.S081 operating systems videos', url: 'https://pdos.csail.mit.edu/6.S081/2020/schedule.html', track: 'cs', why: 'Use the video links for lectures 4, 10 and 11 to trace page tables, locks and context switches.' },
+  { title: 'CMU 15-445 database lectures', url: 'https://15445.courses.cs.cmu.edu/fall2023/schedule.html', track: 'backend', why: 'Use the video column for B+ trees, query planning, concurrency and distributed databases.' },
+  { title: 'MIT Missing Semester video series', url: 'https://missing.csail.mit.edu/2020/', track: 'infra', why: 'Follow the shell demos, then practice build automation and profiling on your service.' },
 ]
 
 export default async function LibraryPage(props: PageProps<'/library'>) {

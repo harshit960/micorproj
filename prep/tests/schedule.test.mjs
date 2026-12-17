@@ -52,3 +52,22 @@ test('every day has required work and video links match the player', () => {
     }
   })
 })
+
+test('DSA sessions put a timed attempt before the walkthrough and a follow-up after it', () => {
+  let sessions = 0
+  for (const { tasks } of days) {
+    for (const [i, t] of tasks.entries()) {
+      if (t.neetcodeId) {
+        assert.equal(t.kind, 'problem')
+        assert.match(t.neetcodeId, /^[\w-]{11}$/)
+      }
+      if (t.kind !== 'video' || t.track !== 'dsa') continue
+      sessions++
+      assert.equal(t.channel, 'NeetCode')
+      assert.equal(tasks[i - 1]?.kind, 'problem')
+      assert.equal(tasks[i + 1]?.kind, 'problem')
+      assert.ok(t.note)
+    }
+  }
+  assert.equal(sessions, 33)
+})

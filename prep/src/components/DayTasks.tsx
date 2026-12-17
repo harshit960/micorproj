@@ -5,6 +5,7 @@ import { useState, useTransition } from 'react'
 import type { Task } from '@/lib/plan'
 import { trackName } from '@/lib/plan'
 import { toggleTask, setRevisit } from '@/app/actions'
+import { TaskGuidance } from './TaskGuidance'
 import { VideoEmbed } from './VideoEmbed'
 import { useHandheld, youtubeAppHref } from './handheld'
 
@@ -14,7 +15,10 @@ export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number;
   const [done, setDone] = useState(() => new Set(initialDone))
   const [flags, setFlags] = useState(() => new Set(initialRevisit))
   const [open, setOpen] = useState<string | null>(
-    () => tasks.find((t) => t.kind === 'video' && !initialDone.includes(t.id))?.id ?? null,
+    () => {
+      const first = tasks.find(t => t.kind === 'video' && !initialDone.includes(t.id))
+      return first?.track === 'dsa' ? null : first?.id ?? null
+    },
   )
   const [error, setError] = useState('')
   const [, start] = useTransition()
@@ -149,7 +153,7 @@ export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number;
                     {t.kind !== 'video' && <span className="tnum">{fmtMin(t.mins)}</span>}
                     {t.optional && <span>Optional</span>}
                   </div>
-                  {t.note && <p className="task-note">{t.note}</p>}
+                  <TaskGuidance task={t} handheld={handheld} />
                   {t.extra && (
                     <a className="extra-link" href={t.extra} target="_blank" rel="noreferrer">
                       {/youtube\.com|youtu\.be/.test(t.extra) ? 'Also watch' : 'Optional reference'}: {new URL(t.extra).hostname.replace(/^www\./, '')}

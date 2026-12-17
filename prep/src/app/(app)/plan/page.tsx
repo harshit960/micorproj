@@ -48,7 +48,9 @@ export default async function PlanPage(props: PageProps<'/plan'>) {
       <>
         <h1 className="display">Plan</h1>
         <p className="lede">
-          {topic.name}, in plan order. Pick whatever fits your mood today; ticking it here counts on its day too.
+          {topic.id === 'dsa'
+            ? 'Try the first problem on the clock. Use the 55-minute NeetCode session to watch, recode and explain. Solve the follow-up independently.'
+            : `${topic.name}, in plan order. Checking off a task here also counts toward its study day.`}
         </p>
         {chips}
         <TopicList key={topic.id} items={items} trackName={topic.short} />

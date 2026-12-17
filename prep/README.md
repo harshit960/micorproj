@@ -16,7 +16,7 @@ startup to remote startups hiring in India or companies in Gurugram and Noida. P
 
 ## The plan
 
-`src/data/plan.json` (version 4) holds 182 days aimed at backend/platform roles and forward deployed
+`src/data/plan.json` (version 5) holds 182 days aimed at backend/platform roles and forward deployed
 engineer (FDE) roles:
 
 - **DSA:** 290 free LeetCode problems (slugs and difficulty verified), weighted toward the starting
@@ -33,13 +33,13 @@ engineer (FDE) roles:
 - **Design and career:** Hello Interview, ByteByteGo and Gaurav Sen case studies, LLD machine
   coding, CS fundamentals, resume, STAR stories, mocks and referrals.
 
-The 129 videos include full lectures from [MIT 6.006](https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-fall-2011/video_galleries/lecture-videos/),
-[MIT 6.046J](https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/video_galleries/lecture-videos/),
-[MIT 6.S081](https://pdos.csail.mit.edu/6.S081/2020/schedule.html),
-[CMU 15-445](https://15445.courses.cs.cmu.edu/fall2023/schedule.html),
-[The Missing Semester](https://missing.csail.mit.edu/2020/) and
-[Full Stack Deep Learning](https://fullstackdeeplearning.com/llm-bootcamp/spring-2023/).
-Planned minutes include practice. Short clips cover specific drills and chapter recaps.
+Each of the 33 DSA video sessions starts with a timed attempt. The 55-minute block includes
+a [NeetCode](https://neetcode.io/roadmap) walkthrough, recoding and an oral explanation.
+A second problem tests independent transfer. Day 31 uses Koko Eating Bananas as a related
+example. Other matched problems include optional video solutions that do not affect progress.
+Video IDs were matched to the LeetCode number and YouTube embed on NeetCode solution pages.
+MIT and CMU courses remain optional in the Library. Systems sessions pair a practical video
+with a design, debugging or trade-off question.
 Allow about 17 hours per study week, excluding optional contests. Start the shortlist on
 Day 6 and send the first applications on Day 56. Bengaluru is a fallback.
 
@@ -47,7 +47,7 @@ Today stays on the first unfinished day, bounded by the calendar since the Monda
 Completing required tasks keeps the day open for logging until local midnight. Optional tasks
 never block progress. Work done ahead counts. Streaks use actual activity dates.
 
-Version 4 preserves all v3 task IDs, including when a lecture changes. The videoId field selects
+Version 5 preserves all v3 task IDs, including when a lecture changes. The videoId field selects
 the player independently. Older checks use migrate-v1.json and migrate-v2.json.
 Run `node --test tests/*.mjs` with Node 24 to check the schedule and plan.
 

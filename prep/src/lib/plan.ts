@@ -14,6 +14,7 @@ export interface Task {
   note?: string
   extra?: string
   // problem
+  neetcodeId?: string
   slug?: string
   difficulty?: 'Easy' | 'Medium' | 'Hard'
   lcId?: number

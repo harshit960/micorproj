@@ -34,7 +34,7 @@ const V1_ID = /^d\d+-\d+$/
  * Carries checked tasks over when the plan's content changes, one version step at a time.
  * - v1 -> v2: v1 ids were positional (`d12-3`); each maps to the same task on the same day or is dropped.
  * - v2 -> v3: reading tasks became videos; their ids are renamed, every other id is unchanged.
- * - v3 -> v4: task IDs stay stable even when the linked lecture changes.
+ * - v3 -> v4 -> v5: task IDs stay stable even when the linked lecture changes.
  * Safe to run twice: each step only touches ids from the version it migrates from.
  */
 async function migrateProgress(from: number) {

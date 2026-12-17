@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "phases": [
   {
    "id": "base",
@@ -40,20 +40,8 @@
      "n": 1,
      "week": 1,
      "dow": 0,
-     "title": "Processes, threads and context switches",
+     "title": "Processes vs threads",
      "tasks": [
-      {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Heaps and heap sort",
-       "url": "https://www.youtube.com/watch?v=B7hVxCmfPtM",
-       "mins": 65,
-       "videoId": "B7hVxCmfPtM",
-       "videoTitle": "Heaps and heap sort",
-       "channel": "MIT OpenCourseWare · 6.006",
-       "id": "d1-v-pLIajuc31qk",
-       "note": "Trace bottom-up heap construction. Explain why building the heap takes linear time, then implement top-k with a bounded heap."
-      },
       {
        "kind": "problem",
        "track": "dsa",
@@ -67,7 +55,20 @@
         "Array",
         "Heap (Priority Queue)"
        ],
-       "id": "d1-p-last-stone-weight"
+       "id": "d1-p-last-stone-weight",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Last Stone Weight · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=B-QCq79-Vfw",
+       "mins": 55,
+       "videoId": "B-QCq79-Vfw",
+       "videoTitle": "Last Stone Weight · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d1-v-pLIajuc31qk",
+       "note": "Explain why a max-heap fits repeated collisions. Recode with equal weights and an empty result. For the stream problem, explain why the heap direction changes."
       },
       {
        "kind": "problem",
@@ -83,19 +84,22 @@
         "Design",
         "Binary Search Tree"
        ],
-       "id": "d1-p-kth-largest-element-in-a-stream"
+       "id": "d1-p-kth-largest-element-in-a-stream",
+       "neetcodeId": "hOjcdrqMoQ8",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "cs",
-       "title": "Processes, threads and context switches",
-       "url": "https://www.youtube.com/watch?v=vsgrTHY5tkg",
-       "mins": 90,
-       "videoId": "vsgrTHY5tkg",
-       "videoTitle": "Processes, threads and context switches",
-       "channel": "MIT · 6.S081",
+       "title": "Processes vs threads",
+       "url": "https://www.youtube.com/watch?v=4rLW7zg21gI",
+       "mins": 50,
+       "videoId": "4rLW7zg21gI",
+       "videoTitle": "FANG Interview Question | Process vs Thread",
+       "channel": "ByteByteGo",
        "id": "d1-v-4rLW7zg21gI",
-       "note": "Draw the state saved in a thread switch. Mark which memory two threads share and what changes across processes."
+       "note": "Compare a process and a thread in 90 seconds. Choose a worker model for an API that spends most of its time waiting on I/O.",
+       "duration": "3:51"
       }
      ]
     },
@@ -119,7 +123,8 @@
         "Divide and Conquer",
         "Sorting"
        ],
-       "id": "d2-p-kth-largest-element-in-an-array"
+       "id": "d2-p-kth-largest-element-in-an-array",
+       "neetcodeId": "XEmy13g1Qxc"
       },
       {
        "kind": "problem",
@@ -135,7 +140,8 @@
         "Math",
         "Divide and Conquer"
        ],
-       "id": "d2-p-k-closest-points-to-origin"
+       "id": "d2-p-k-closest-points-to-origin",
+       "neetcodeId": "rI2EBUEMfTk"
       },
       {
        "kind": "video",
@@ -155,21 +161,8 @@
      "n": 3,
      "week": 1,
      "dow": 2,
-     "title": "The shell, properly",
+     "title": "Linux shell interview drill",
      "tasks": [
-      {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Find Median from Data Stream - Heap & Priority Queue - Leetcode 295",
-       "url": "https://www.youtube.com/watch?v=itmhHWaHupI",
-       "mins": 45,
-       "videoId": "itmhHWaHupI",
-       "videoTitle": "Find Median from Data Stream - Heap & Priority Queue - Leetcode 295",
-       "channel": "NeetCode",
-       "duration": "23:35",
-       "id": "d3-v-itmhHWaHupI",
-       "note": "Balance two heaps after each insertion in [5, 1, 5, 9]. State the ordering invariant and report both even and odd medians."
-      },
       {
        "kind": "problem",
        "track": "dsa",
@@ -184,7 +177,20 @@
         "Hash Table",
         "Divide and Conquer"
        ],
-       "id": "d3-p-top-k-frequent-elements"
+       "id": "d3-p-top-k-frequent-elements",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Top K Frequent Elements · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=YPTqKIgVk-k",
+       "mins": 55,
+       "videoId": "YPTqKIgVk-k",
+       "videoTitle": "Top K Frequent Elements · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d3-v-itmhHWaHupI",
+       "note": "Compare a size-k heap with frequency buckets. Recode both and explain how k changes the time and memory costs."
       },
       {
        "kind": "problem",
@@ -200,20 +206,21 @@
         "Hash Table",
         "Greedy"
        ],
-       "id": "d3-p-task-scheduler"
+       "id": "d3-p-task-scheduler",
+       "neetcodeId": "s8p8ukTyA2I",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "infra",
-       "title": "The shell, properly",
-       "url": "https://www.youtube.com/watch?v=MSgoeuMqUmU",
-       "mins": 75,
-       "videoId": "MSgoeuMqUmU",
-       "videoTitle": "Lecture 1: Course Overview + Introduction to the Shell",
-       "channel": "Missing Semester",
-       "duration": "1:14:44",
-       "extra": "https://missing.csail.mit.edu/",
-       "id": "d3-v-MSgoeuMqUmU"
+       "title": "Linux shell interview drill",
+       "url": "https://www.youtube.com/watch?v=ZtqBQ68cfJc",
+       "mins": 65,
+       "videoId": "ZtqBQ68cfJc",
+       "videoTitle": "Linux shell interview drill",
+       "channel": "freeCodeCamp.org · Colt Steele",
+       "id": "d3-v-MSgoeuMqUmU",
+       "note": "Use the chapters on grep, pipes, redirection, sorting and counting. From a sample access log, find the five most frequent failing paths. Explain each command and repeat without notes."
       }
      ]
     },
@@ -237,7 +244,8 @@
         "String",
         "Greedy"
        ],
-       "id": "d4-p-reorganize-string"
+       "id": "d4-p-reorganize-string",
+       "neetcodeId": "2g_b1aYTHeg"
       },
       {
        "kind": "problem",
@@ -253,7 +261,8 @@
         "Math",
         "Dynamic Programming"
        ],
-       "id": "d4-p-ugly-number-ii"
+       "id": "d4-p-ugly-number-ii",
+       "neetcodeId": "1pj2a5bmziY"
       },
       {
        "kind": "video",
@@ -291,7 +300,8 @@
         "Sorting",
         "Heap (Priority Queue)"
        ],
-       "id": "d5-p-single-threaded-cpu"
+       "id": "d5-p-single-threaded-cpu",
+       "neetcodeId": "RR1n-d4oYqE"
       },
       {
        "kind": "problem",
@@ -307,7 +317,8 @@
         "Divide and Conquer",
         "Heap (Priority Queue)"
        ],
-       "id": "d5-p-merge-k-sorted-lists"
+       "id": "d5-p-merge-k-sorted-lists",
+       "neetcodeId": "q5a5OiGbT6Q"
       }
      ]
     },
@@ -331,7 +342,8 @@
         "Design",
         "Sorting"
        ],
-       "id": "d6-p-find-median-from-data-stream"
+       "id": "d6-p-find-median-from-data-stream",
+       "neetcodeId": "itmhHWaHupI"
       },
       {
        "kind": "problem",
@@ -347,7 +359,8 @@
         "Greedy",
         "Sorting"
        ],
-       "id": "d6-p-ipo"
+       "id": "d6-p-ipo",
+       "neetcodeId": "1IUzNJ6TPEM"
       },
       {
        "kind": "practice",
@@ -416,19 +429,36 @@
      "n": 8,
      "week": 2,
      "dow": 0,
-     "title": "Multiprocessors, locking and deadlock",
+     "title": "Deadlocks: conditions and prevention",
      "tasks": [
+      {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "Number of Islands",
+       "url": "https://leetcode.com/problems/number-of-islands/",
+       "mins": 35,
+       "slug": "number-of-islands",
+       "difficulty": "Medium",
+       "lcId": 200,
+       "tags": [
+        "Array",
+        "Depth-First Search",
+        "Breadth-First Search"
+       ],
+       "id": "d8-p-number-of-islands",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
       {
        "kind": "video",
        "track": "dsa",
-       "title": "Breadth-first search",
-       "url": "https://www.youtube.com/watch?v=s-CYnVz-uh4",
-       "mins": 65,
-       "videoId": "s-CYnVz-uh4",
-       "videoTitle": "Breadth-first search",
-       "channel": "MIT OpenCourseWare · 6.006",
+       "title": "Number of Islands · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=pV2kpPD66nE",
+       "mins": 55,
+       "videoId": "pV2kpPD66nE",
+       "videoTitle": "Number of Islands · Interview walkthrough",
+       "channel": "NeetCode",
        "id": "d8-v--tgVpUgsQ5k",
-       "note": "Trace a grid by layers. Explain why marking visited on enqueue matters before solving both grid problems."
+       "note": "Trace the visited cells on a narrow island. Recode iteratively and explain the worst-case queue size. Adapt the traversal to Flood Fill."
       },
       {
        "kind": "problem",
@@ -444,35 +474,21 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d8-p-flood-fill"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "Number of Islands",
-       "url": "https://leetcode.com/problems/number-of-islands/",
-       "mins": 35,
-       "slug": "number-of-islands",
-       "difficulty": "Medium",
-       "lcId": 200,
-       "tags": [
-        "Array",
-        "Depth-First Search",
-        "Breadth-First Search"
-       ],
-       "id": "d8-p-number-of-islands"
+       "id": "d8-p-flood-fill",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "cs",
-       "title": "Multiprocessors, locking and deadlock",
-       "url": "https://www.youtube.com/watch?v=NGXu3vN7yAk",
-       "mins": 90,
-       "videoId": "NGXu3vN7yAk",
-       "videoTitle": "Multiprocessors, locking and deadlock",
-       "channel": "MIT · 6.S081",
+       "title": "Deadlocks: conditions and prevention",
+       "url": "https://www.youtube.com/watch?v=rWFH6PLOIEI",
+       "mins": 50,
+       "videoId": "rWFH6PLOIEI",
+       "videoTitle": "L-4.1: DEADLOCK concept | Example | Necessary condition | Operating System",
+       "channel": "Gate Smashers",
        "id": "d8-v-rWFH6PLOIEI",
-       "note": "Trace two workers acquiring locks in opposite orders. Show how one shared lock order prevents the cycle."
+       "note": "Draw a two-worker deadlock. Name all four conditions and remove one by enforcing a consistent locking order.",
+       "duration": "12:21"
       }
      ]
     },
@@ -496,7 +512,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d9-p-clone-graph"
+       "id": "d9-p-clone-graph",
+       "neetcodeId": "mQeF6bN8hMk"
       },
       {
        "kind": "problem",
@@ -512,7 +529,8 @@
         "Breadth-First Search",
         "Matrix"
        ],
-       "id": "d9-p-rotting-oranges"
+       "id": "d9-p-rotting-oranges",
+       "neetcodeId": "y704fEOx0s0"
       },
       {
        "kind": "video",
@@ -536,19 +554,6 @@
      "title": "Docker, from zero",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Rotting Oranges - Leetcode 994 - Python",
-       "url": "https://www.youtube.com/watch?v=y704fEOx0s0",
-       "mins": 35,
-       "videoId": "y704fEOx0s0",
-       "videoTitle": "Rotting Oranges - Leetcode 994 - Python",
-       "channel": "NeetCode",
-       "duration": "12:19",
-       "id": "d10-v-y704fEOx0s0",
-       "note": "Seed the queue with every rotten orange. Trace one minute per layer and test a fresh orange that can never be reached."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Max Area of Island",
@@ -562,7 +567,20 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d10-p-max-area-of-island"
+       "id": "d10-p-max-area-of-island",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Max Area of Island · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=iJGr1OtmH0c",
+       "mins": 55,
+       "videoId": "iJGr1OtmH0c",
+       "videoTitle": "Max Area of Island · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d10-v-y704fEOx0s0",
+       "note": "Show how to count each cell once. Recode without mutating the input and compare the memory cost."
       },
       {
        "kind": "problem",
@@ -578,7 +596,8 @@
         "Dynamic Programming",
         "Breadth-First Search"
        ],
-       "id": "d10-p-01-matrix"
+       "id": "d10-p-01-matrix",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -599,7 +618,7 @@
      "n": 11,
      "week": 2,
      "dow": 3,
-     "title": "Virtual memory and page tables",
+     "title": "Paging and virtual memory",
      "tasks": [
       {
        "kind": "problem",
@@ -631,19 +650,21 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d11-p-surrounded-regions"
+       "id": "d11-p-surrounded-regions",
+       "neetcodeId": "9z2BunfoZ5Y"
       },
       {
        "kind": "video",
        "track": "cs",
-       "title": "Virtual memory and page tables",
-       "url": "https://www.youtube.com/watch?v=f1Hpjty3TT8",
-       "mins": 90,
-       "videoId": "f1Hpjty3TT8",
-       "videoTitle": "Virtual memory and page tables",
-       "channel": "MIT · 6.S081",
+       "title": "Paging and virtual memory",
+       "url": "https://www.youtube.com/watch?v=fGP6VHxqkIM",
+       "mins": 50,
+       "videoId": "fGP6VHxqkIM",
+       "videoTitle": "Virtual Memory Explained (including Paging)",
+       "channel": "BitLemon",
        "id": "d11-v-fGP6VHxqkIM",
-       "note": "Walk one virtual address through a three-level table. Explain what happens if the final entry is invalid."
+       "note": "Walk through a page fault. Explain why a service can have high virtual memory and low resident memory, then diagnose a latency spike.",
+       "duration": "7:54"
       }
      ]
     },
@@ -667,7 +688,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d12-p-pacific-atlantic-water-flow"
+       "id": "d12-p-pacific-atlantic-water-flow",
+       "neetcodeId": "s-VkcjHqkGI"
       },
       {
        "kind": "problem",
@@ -683,7 +705,8 @@
         "Breadth-First Search",
         "Union-Find"
        ],
-       "id": "d12-p-is-graph-bipartite"
+       "id": "d12-p-is-graph-bipartite",
+       "neetcodeId": "mev55LTubBY"
       }
      ]
     },
@@ -707,7 +730,8 @@
         "Breadth-First Search",
         "Matrix"
        ],
-       "id": "d13-p-shortest-path-in-binary-matrix"
+       "id": "d13-p-shortest-path-in-binary-matrix",
+       "neetcodeId": "YnxUdAO7TAo"
       },
       {
        "kind": "problem",
@@ -723,7 +747,8 @@
         "String",
         "Breadth-First Search"
        ],
-       "id": "d13-p-word-ladder"
+       "id": "d13-p-word-ladder",
+       "neetcodeId": "h9iTnkgv05E"
       },
       {
        "kind": "video",
@@ -798,20 +823,8 @@
      "n": 15,
      "week": 3,
      "dow": 0,
-     "title": "Database indexes and B+ trees",
+     "title": "Database indexing and B+ trees",
      "tasks": [
-      {
-       "kind": "video",
-       "track": "dsa",
-       "title": "DFS and topological sorting",
-       "url": "https://www.youtube.com/watch?v=AfSk24UTFS8",
-       "mins": 65,
-       "videoId": "AfSk24UTFS8",
-       "videoTitle": "DFS and topological sorting",
-       "channel": "MIT OpenCourseWare · 6.006",
-       "id": "d15-v-73sneFXuTEg",
-       "note": "Use finishing times to order courses. Add a back edge, detect the cycle and compare with an indegree queue."
-      },
       {
        "kind": "problem",
        "track": "dsa",
@@ -826,7 +839,20 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d15-p-course-schedule"
+       "id": "d15-p-course-schedule",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Course Schedule · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=EgI5nU9etnU",
+       "mins": 55,
+       "videoId": "EgI5nU9etnU",
+       "videoTitle": "Course Schedule · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d15-v-73sneFXuTEg",
+       "note": "Draw the prerequisite edges and detect a cycle. Explain how to return a valid course order instead of a boolean."
       },
       {
        "kind": "problem",
@@ -842,19 +868,22 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d15-p-course-schedule-ii"
+       "id": "d15-p-course-schedule-ii",
+       "neetcodeId": "Akt3glAwyfY",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "backend",
-       "title": "Database indexes and B+ trees",
-       "url": "https://www.youtube.com/watch?v=5gXn5fLkbM0",
-       "mins": 95,
-       "videoId": "5gXn5fLkbM0",
-       "videoTitle": "Database indexes and B+ trees",
-       "channel": "CMU Database Group · 15-445",
+       "title": "Database indexing and B+ trees",
+       "url": "https://www.youtube.com/watch?v=UzHl2VzyZS4",
+       "mins": 60,
+       "videoId": "UzHl2VzyZS4",
+       "videoTitle": "B-tree vs B+ tree in Database Systems",
+       "channel": "Hussein Nasser",
        "id": "d15-v-UzHl2VzyZS4",
-       "note": "Draw a leaf split, then trace a range scan. Pick a composite index for a customer order history query."
+       "note": "Design an index for recent orders by customer. Defend column order and explain the write overhead and when the planner might skip it.",
+       "duration": "31:50"
       }
      ]
     },
@@ -878,7 +907,8 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d16-p-find-eventual-safe-states"
+       "id": "d16-p-find-eventual-safe-states",
+       "neetcodeId": "Re_v0j0CRsg"
       },
       {
        "kind": "problem",
@@ -894,7 +924,8 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d16-p-minimum-height-trees"
+       "id": "d16-p-minimum-height-trees",
+       "neetcodeId": "wQGQnyv_9hI"
       },
       {
        "kind": "video",
@@ -916,19 +947,36 @@
      "n": 17,
      "week": 3,
      "dow": 2,
-     "title": "Transactions and concurrency control",
+     "title": "Transactions, ACID, isolation levels",
      "tasks": [
+      {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "Redundant Connection",
+       "url": "https://leetcode.com/problems/redundant-connection/",
+       "mins": 35,
+       "slug": "redundant-connection",
+       "difficulty": "Medium",
+       "lcId": 684,
+       "tags": [
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Union-Find"
+       ],
+       "id": "d17-p-redundant-connection",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
       {
        "kind": "video",
        "track": "dsa",
-       "title": "G-46. Disjoint Set | Union by Rank | Union by Size | Path Compression",
-       "url": "https://www.youtube.com/watch?v=aBxjDBC4M1U",
-       "mins": 45,
-       "videoId": "aBxjDBC4M1U",
-       "videoTitle": "G-46. Disjoint Set | Union by Rank | Union by Size | Path Compression",
-       "channel": "take U forward",
-       "duration": "42:15",
-       "id": "d17-v-aBxjDBC4M1U"
+       "title": "Redundant Connection · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=1lNK80tOTfc",
+       "mins": 55,
+       "videoId": "1lNK80tOTfc",
+       "videoTitle": "Redundant Connection · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d17-v-aBxjDBC4M1U",
+       "note": "Trace union-find on a triangle. Explain path compression and why directed prerequisite reachability needs a different approach."
       },
       {
        "kind": "problem",
@@ -944,35 +992,22 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d17-p-course-schedule-iv"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "Redundant Connection",
-       "url": "https://leetcode.com/problems/redundant-connection/",
-       "mins": 35,
-       "slug": "redundant-connection",
-       "difficulty": "Medium",
-       "lcId": 684,
-       "tags": [
-        "Depth-First Search",
-        "Breadth-First Search",
-        "Union-Find"
-       ],
-       "id": "d17-p-redundant-connection"
+       "id": "d17-p-course-schedule-iv",
+       "neetcodeId": "cEW05ofxhn0",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "backend",
-       "title": "Transactions and concurrency control",
-       "url": "https://www.youtube.com/watch?v=NJyisAkDJYI",
-       "mins": 95,
-       "videoId": "NJyisAkDJYI",
-       "videoTitle": "Transactions and concurrency control",
-       "channel": "CMU Database Group · 15-445",
+       "title": "Transactions, ACID, isolation levels",
+       "url": "https://www.youtube.com/watch?v=pomxJOFVcQs",
+       "mins": 75,
+       "videoId": "pomxJOFVcQs",
+       "videoTitle": "Relational Database ACID Transactions (Explained by Example)",
+       "channel": "Hussein Nasser",
        "id": "d17-v-pomxJOFVcQs",
-       "note": "Interleave two seat bookings. Draw the conflict graph and explain which history is serializable."
+       "note": "Simulate two users booking the last seat. Identify the anomaly and propose a transaction, constraint and retry strategy.",
+       "duration": "42:43"
       }
      ]
     },
@@ -1012,7 +1047,8 @@
         "Hash Table",
         "String"
        ],
-       "id": "d18-p-accounts-merge"
+       "id": "d18-p-accounts-merge",
+       "neetcodeId": "6st4IxEF-90"
       },
       {
        "kind": "video",
@@ -1089,7 +1125,8 @@
         "Dynamic Programming",
         "Depth-First Search"
        ],
-       "id": "d20-p-longest-increasing-path-in-a-matrix"
+       "id": "d20-p-longest-increasing-path-in-a-matrix",
+       "neetcodeId": "wCc_nd-GiEc"
       },
       {
        "kind": "problem",
@@ -1105,7 +1142,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d20-p-making-a-large-island"
+       "id": "d20-p-making-a-large-island",
+       "neetcodeId": "pq61VNqXGvA"
       },
       {
        "kind": "video",
@@ -1182,18 +1220,6 @@
      "title": "TCP, properly",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Dijkstra and shortest paths",
-       "url": "https://www.youtube.com/watch?v=2E7MmKv0Y24",
-       "mins": 65,
-       "videoId": "2E7MmKv0Y24",
-       "videoTitle": "Dijkstra and shortest paths",
-       "channel": "MIT OpenCourseWare · 6.006",
-       "id": "d22-v-XB4MIexjvY0",
-       "note": "Trace relaxations with a min-heap. Change the path cost from sum to maximum edge for the second problem."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Network Delay Time",
@@ -1207,7 +1233,20 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d22-p-network-delay-time"
+       "id": "d22-p-network-delay-time",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Network Delay Time · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=EaphyqKU4PQ",
+       "mins": 55,
+       "videoId": "EaphyqKU4PQ",
+       "videoTitle": "Network Delay Time · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d22-v-XB4MIexjvY0",
+       "note": "Explain when the shortest time becomes final. Adapt the priority queue and relaxation rule to maximize probability."
       },
       {
        "kind": "problem",
@@ -1223,7 +1262,9 @@
         "Graph Theory",
         "Heap (Priority Queue)"
        ],
-       "id": "d22-p-path-with-maximum-probability"
+       "id": "d22-p-path-with-maximum-probability",
+       "neetcodeId": "kPsDTGcrzGM",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -1260,7 +1301,8 @@
         "Binary Search",
         "Depth-First Search"
        ],
-       "id": "d23-p-path-with-minimum-effort"
+       "id": "d23-p-path-with-minimum-effort",
+       "neetcodeId": "XQlxCCx2vI4"
       },
       {
        "kind": "problem",
@@ -1276,7 +1318,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d23-p-cheapest-flights-within-k-stops"
+       "id": "d23-p-cheapest-flights-within-k-stops",
+       "neetcodeId": "5eIK3zUdYmE"
       },
       {
        "kind": "practice",
@@ -1296,18 +1339,6 @@
      "title": "AWS IAM: users, roles, policies",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Greedy algorithms and minimum spanning trees",
-       "url": "https://www.youtube.com/watch?v=tKwnms5iRBU",
-       "mins": 95,
-       "videoId": "tKwnms5iRBU",
-       "videoTitle": "Greedy algorithms and minimum spanning trees",
-       "channel": "MIT OpenCourseWare · 6.046J",
-       "id": "d24-v-JZBQLXgSGfs",
-       "note": "Use the cut property to justify a safe edge. Compare Prim and Kruskal on the same five points, then solve the first problem."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Min Cost to Connect All Points",
@@ -1321,7 +1352,20 @@
         "Union-Find",
         "Graph Theory"
        ],
-       "id": "d24-p-min-cost-to-connect-all-points"
+       "id": "d24-p-min-cost-to-connect-all-points",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Min Cost to Connect All Points · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=f7JOBJIC-NA",
+       "mins": 55,
+       "videoId": "f7JOBJIC-NA",
+       "videoTitle": "Min Cost to Connect All Points · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d24-v-JZBQLXgSGfs",
+       "note": "Trace the cheapest edge into each new point. Explain how to avoid storing the full graph and why shortest paths solve a different question."
       },
       {
        "kind": "problem",
@@ -1337,7 +1381,9 @@
         "Graph Theory",
         "Shortest Path"
        ],
-       "id": "d24-p-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance"
+       "id": "d24-p-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance",
+       "neetcodeId": "--wKPR3ByJc",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -1374,7 +1420,8 @@
         "Graph Theory",
         "Topological Sort"
        ],
-       "id": "d25-p-number-of-ways-to-arrive-at-destination"
+       "id": "d25-p-number-of-ways-to-arrive-at-destination",
+       "neetcodeId": "VFCzKOH1hnk"
       },
       {
        "kind": "problem",
@@ -1390,7 +1437,8 @@
         "String",
         "Depth-First Search"
        ],
-       "id": "d25-p-evaluate-division"
+       "id": "d25-p-evaluate-division",
+       "neetcodeId": "Uei1fwDoyKk"
       },
       {
        "kind": "video",
@@ -1427,7 +1475,8 @@
         "Binary Search",
         "Depth-First Search"
        ],
-       "id": "d26-p-swim-in-rising-water"
+       "id": "d26-p-swim-in-rising-water",
+       "neetcodeId": "amvrKlMLuGY"
       },
       {
        "kind": "problem",
@@ -1443,7 +1492,8 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d26-p-minimum-cost-to-make-at-least-one-valid-path-in-a-grid"
+       "id": "d26-p-minimum-cost-to-make-at-least-one-valid-path-in-a-grid",
+       "neetcodeId": "3DwA6AsQvDI"
       }
      ]
     },
@@ -1559,19 +1609,6 @@
      "title": "What happens when you type a URL",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "16 Binary Search on Answer Concept",
-       "url": "https://www.youtube.com/watch?v=IZP_8-JZqhM",
-       "mins": 30,
-       "videoId": "IZP_8-JZqhM",
-       "videoTitle": "16 Binary Search on Answer Concept",
-       "channel": "Aditya Verma",
-       "duration": "6:52",
-       "id": "d29-v-IZP_8-JZqhM",
-       "note": "State which half of a rotated array is sorted at every step. Trace a two-element input before coding."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Find Minimum in Rotated Sorted Array",
@@ -1584,7 +1621,20 @@
         "Array",
         "Binary Search"
        ],
-       "id": "d29-p-find-minimum-in-rotated-sorted-array"
+       "id": "d29-p-find-minimum-in-rotated-sorted-array",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Find Minimum in Rotated Sorted Array · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=nIVW4P8b1VA",
+       "mins": 55,
+       "videoId": "nIVW4P8b1VA",
+       "videoTitle": "Find Minimum in Rotated Sorted Array · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d29-v-IZP_8-JZqhM",
+       "note": "Identify which half still contains the minimum after every comparison. Test an unrotated array, then search for a target."
       },
       {
        "kind": "problem",
@@ -1599,7 +1649,9 @@
         "Array",
         "Binary Search"
        ],
-       "id": "d29-p-search-in-rotated-sorted-array"
+       "id": "d29-p-search-in-rotated-sorted-array",
+       "neetcodeId": "U8XENwh8Oy8",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -1636,7 +1688,8 @@
         "Array",
         "Binary Search"
        ],
-       "id": "d30-p-koko-eating-bananas"
+       "id": "d30-p-koko-eating-bananas",
+       "neetcodeId": "U2SozAs9RzA"
       },
       {
        "kind": "problem",
@@ -1651,7 +1704,8 @@
         "Array",
         "Binary Search"
        ],
-       "id": "d30-p-capacity-to-ship-packages-within-d-days"
+       "id": "d30-p-capacity-to-ship-packages-within-d-days",
+       "neetcodeId": "ER_oLmdc-nw"
       },
       {
        "kind": "video",
@@ -1674,19 +1728,6 @@
      "title": "EC2, ECS, Lambda: choosing compute",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Coding Interview Patterns - Sliding Window | 10 different problems in a single video",
-       "url": "https://www.youtube.com/watch?v=tk38CTSAYsg",
-       "mins": 50,
-       "videoId": "tk38CTSAYsg",
-       "videoTitle": "Coding Interview Patterns - Sliding Window | 10 different problems in a single video",
-       "channel": "Nikhil Lohia",
-       "duration": "25:36",
-       "id": "d31-v-tk38CTSAYsg",
-       "note": "Define what makes a window valid. Walk through a string with repeated characters and show exactly when the left edge moves."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Minimum Number of Days to Make m Bouquets",
@@ -1699,7 +1740,20 @@
         "Array",
         "Binary Search"
        ],
-       "id": "d31-p-minimum-number-of-days-to-make-m-bouquets"
+       "id": "d31-p-minimum-number-of-days-to-make-m-bouquets",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Koko Eating Bananas · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=U2SozAs9RzA",
+       "mins": 55,
+       "videoId": "U2SozAs9RzA",
+       "videoTitle": "Koko Eating Bananas · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d31-v-tk38CTSAYsg",
+       "note": "Use Koko as a worked example. Define the monotone feasibility check, bounds and first valid answer for bouquets. Reverse the search direction for magnetic force."
       },
       {
        "kind": "problem",
@@ -1715,7 +1769,8 @@
         "Binary Search",
         "Sorting"
        ],
-       "id": "d31-p-magnetic-force-between-two-balls"
+       "id": "d31-p-magnetic-force-between-two-balls",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -1752,7 +1807,8 @@
         "String",
         "Sliding Window"
        ],
-       "id": "d32-p-longest-repeating-character-replacement"
+       "id": "d32-p-longest-repeating-character-replacement",
+       "neetcodeId": "gqXU1UyA8pk"
       },
       {
        "kind": "problem",
@@ -1768,7 +1824,8 @@
         "Binary Search",
         "Dynamic Programming"
        ],
-       "id": "d32-p-split-array-largest-sum"
+       "id": "d32-p-split-array-largest-sum",
+       "neetcodeId": "YUF3_eBdzsk"
       },
       {
        "kind": "video",
@@ -1805,7 +1862,8 @@
         "String",
         "Sliding Window"
        ],
-       "id": "d33-p-minimum-window-substring"
+       "id": "d33-p-minimum-window-substring",
+       "neetcodeId": "jSto0O4AJbM"
       },
       {
        "kind": "problem",
@@ -1821,7 +1879,8 @@
         "Queue",
         "Sliding Window"
        ],
-       "id": "d33-p-sliding-window-maximum"
+       "id": "d33-p-sliding-window-maximum",
+       "neetcodeId": "DfljaUwZsOk"
       }
      ]
     },
@@ -1845,7 +1904,8 @@
         "Hash Table",
         "Sliding Window"
        ],
-       "id": "d34-p-subarrays-with-k-different-integers"
+       "id": "d34-p-subarrays-with-k-different-integers",
+       "neetcodeId": "etI6HqWVa8U"
       },
       {
        "kind": "problem",
@@ -1861,7 +1921,8 @@
         "Binary Search",
         "Divide and Conquer"
        ],
-       "id": "d34-p-median-of-two-sorted-arrays"
+       "id": "d34-p-median-of-two-sorted-arrays",
+       "neetcodeId": "q6IEA26hvXc"
       },
       {
        "kind": "video",
@@ -1937,18 +1998,6 @@
      "title": "Load balancers: L4 vs L7",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "L1. Implement TRIE | INSERT | SEARCH | STARTSWITH",
-       "url": "https://www.youtube.com/watch?v=dBGUmUQhjaM",
-       "mins": 35,
-       "videoId": "dBGUmUQhjaM",
-       "videoTitle": "L1. Implement TRIE | INSERT | SEARCH | STARTSWITH",
-       "channel": "take U forward",
-       "duration": "31:25",
-       "id": "d36-v-dBGUmUQhjaM"
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Implement Trie (Prefix Tree)",
@@ -1962,7 +2011,20 @@
         "String",
         "Design"
        ],
-       "id": "d36-p-implement-trie-prefix-tree"
+       "id": "d36-p-implement-trie-prefix-tree",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Implement Trie (Prefix Tree) · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=oobqoCJlHA0",
+       "mins": 55,
+       "videoId": "oobqoCJlHA0",
+       "videoTitle": "Implement Trie (Prefix Tree) · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d36-v-dBGUmUQhjaM",
+       "note": "Draw shared prefixes and show why a terminal marker matters. Extend the search to handle one wildcard."
       },
       {
        "kind": "problem",
@@ -1978,7 +2040,9 @@
         "Depth-First Search",
         "Design"
        ],
-       "id": "d36-p-design-add-and-search-words-data-structure"
+       "id": "d36-p-design-add-and-search-words-data-structure",
+       "neetcodeId": "BTf05gs_8iU",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -1998,7 +2062,7 @@
      "n": 37,
      "week": 6,
      "dow": 1,
-     "title": "Multi-version concurrency control",
+     "title": "Postgres MVCC",
      "tasks": [
       {
        "kind": "problem",
@@ -2014,7 +2078,8 @@
         "String",
         "Binary Search"
        ],
-       "id": "d37-p-search-suggestions-system"
+       "id": "d37-p-search-suggestions-system",
+       "neetcodeId": "D4T2N0yAr20"
       },
       {
        "kind": "problem",
@@ -2035,14 +2100,15 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Multi-version concurrency control",
-       "url": "https://www.youtube.com/watch?v=wO0PfAFiK3U",
-       "mins": 95,
-       "videoId": "wO0PfAFiK3U",
-       "videoTitle": "Multi-version concurrency control",
-       "channel": "CMU Database Group · 15-445",
+       "title": "Postgres MVCC",
+       "url": "https://www.youtube.com/watch?v=TBmDBw1IIoY",
+       "mins": 50,
+       "videoId": "TBmDBw1IIoY",
+       "videoTitle": "PostgreSQL Internals in Action: MVCC",
+       "channel": "Denis Magda",
        "id": "d37-v-TBmDBw1IIoY",
-       "note": "Draw two snapshots and a concurrent update. Predict which version each reader sees, then check with two Postgres sessions."
+       "note": "Draw which row version two readers see during a concurrent update. Explain why a long-running transaction can delay cleanup.",
+       "duration": "16:06"
       }
      ]
     },
@@ -2052,19 +2118,6 @@
      "dow": 2,
      "title": "S3, SQS, SNS, EventBridge",
      "tasks": [
-      {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Daily Temperatures - Monotonic Stack - Leetcode 739 - Python",
-       "url": "https://www.youtube.com/watch?v=cTBiBSnjO3c",
-       "mins": 35,
-       "videoId": "cTBiBSnjO3c",
-       "videoTitle": "Daily Temperatures - Monotonic Stack - Leetcode 739 - Python",
-       "channel": "NeetCode",
-       "duration": "11:52",
-       "id": "d38-v-cTBiBSnjO3c",
-       "note": "Trace the stack on equal temperatures followed by a warmer day. Explain why each index is popped at most once."
-      },
       {
        "kind": "problem",
        "track": "dsa",
@@ -2079,7 +2132,20 @@
         "Stack",
         "Monotonic Stack"
        ],
-       "id": "d38-p-daily-temperatures"
+       "id": "d38-p-daily-temperatures",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Daily Temperatures · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=cTBiBSnjO3c",
+       "mins": 55,
+       "videoId": "cTBiBSnjO3c",
+       "videoTitle": "Daily Temperatures · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d38-v-cTBiBSnjO3c",
+       "note": "Trace a decreasing stack with duplicate temperatures. Explain amortized linear time and adapt the stack to stock spans."
       },
       {
        "kind": "problem",
@@ -2095,7 +2161,9 @@
         "Design",
         "Monotonic Stack"
        ],
-       "id": "d38-p-online-stock-span"
+       "id": "d38-p-online-stock-span",
+       "neetcodeId": "slYh0ZNEqSw",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -2132,7 +2200,8 @@
         "Dynamic Programming",
         "Stack"
        ],
-       "id": "d39-p-sum-of-subarray-minimums"
+       "id": "d39-p-sum-of-subarray-minimums",
+       "neetcodeId": "aX1F2-DrBkQ"
       },
       {
        "kind": "problem",
@@ -2148,7 +2217,8 @@
         "Sorting",
         "Quicksort"
        ],
-       "id": "d39-p-merge-intervals"
+       "id": "d39-p-merge-intervals",
+       "neetcodeId": "44H3cEC2fFM"
       },
       {
        "kind": "video",
@@ -2185,7 +2255,8 @@
         "Dynamic Programming",
         "Greedy"
        ],
-       "id": "d40-p-non-overlapping-intervals"
+       "id": "d40-p-non-overlapping-intervals",
+       "neetcodeId": "nONCGxWoUfM"
       },
       {
        "kind": "problem",
@@ -2201,7 +2272,8 @@
         "Greedy",
         "Sorting"
        ],
-       "id": "d40-p-minimum-number-of-arrows-to-burst-balloons"
+       "id": "d40-p-minimum-number-of-arrows-to-burst-balloons",
+       "neetcodeId": "lPmkKnvNPrw"
       }
      ]
     },
@@ -2225,7 +2297,8 @@
         "Stack",
         "Monotonic Stack"
        ],
-       "id": "d41-p-largest-rectangle-in-histogram"
+       "id": "d41-p-largest-rectangle-in-histogram",
+       "neetcodeId": "zx5Sw9130L0"
       },
       {
        "kind": "problem",
@@ -2241,7 +2314,8 @@
         "String",
         "Backtracking"
        ],
-       "id": "d41-p-word-search-ii"
+       "id": "d41-p-word-search-ii",
+       "neetcodeId": "asbcE9mZz_U"
       },
       {
        "kind": "practice",
@@ -2312,18 +2386,6 @@
      "title": "How to run a system design interview",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Dynamic programming from subproblems to shortest paths",
-       "url": "https://www.youtube.com/watch?v=OQ5jsbhAv_M",
-       "mins": 65,
-       "videoId": "OQ5jsbhAv_M",
-       "videoTitle": "Dynamic programming from subproblems to shortest paths",
-       "channel": "MIT OpenCourseWare · 6.006",
-       "id": "d43-v-tyB0ztf0DNY",
-       "note": "Draw the dependency graph for House Robber. Derive the recurrence, evaluation order and constant-space solution."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "House Robber",
@@ -2336,7 +2398,20 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d43-p-house-robber"
+       "id": "d43-p-house-robber",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "House Robber · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=73r3KWiEvyk",
+       "mins": 55,
+       "videoId": "73r3KWiEvyk",
+       "videoTitle": "House Robber · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d43-v-tyB0ztf0DNY",
+       "note": "Derive the take-or-skip recurrence aloud. Recode with two variables, then handle a circular street without double counting."
       },
       {
        "kind": "problem",
@@ -2351,7 +2426,9 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d43-p-house-robber-ii"
+       "id": "d43-p-house-robber-ii",
+       "neetcodeId": "rWAJCfYYOvM",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -2388,7 +2465,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d44-p-decode-ways"
+       "id": "d44-p-decode-ways",
+       "neetcodeId": "6aEyTjOwlJU"
       },
       {
        "kind": "problem",
@@ -2404,7 +2482,8 @@
         "Dynamic Programming",
         "Breadth-First Search"
        ],
-       "id": "d44-p-coin-change"
+       "id": "d44-p-coin-change",
+       "neetcodeId": "H9bfqozjoqs"
       },
       {
        "kind": "video",
@@ -2428,19 +2507,6 @@
      "title": "CAP theorem and consistency",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "DP 41. Longest Increasing Subsequence | Memoization",
-       "url": "https://www.youtube.com/watch?v=ekcwMsSIzVc",
-       "mins": 45,
-       "videoId": "ekcwMsSIzVc",
-       "videoTitle": "DP 41. Longest Increasing Subsequence | Memoization",
-       "channel": "take U forward",
-       "duration": "24:35",
-       "id": "d45-v-ekcwMsSIzVc",
-       "note": "Trace the tails array on a sequence with duplicates. Explain why it gives the length but may not be a valid subsequence."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Coin Change II",
@@ -2454,7 +2520,20 @@
         "Dynamic Programming",
         "Knapsack Problem"
        ],
-       "id": "d45-p-coin-change-ii"
+       "id": "d45-p-coin-change-ii",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Coin Change II · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=Mjy4hd2xgrs",
+       "mins": 55,
+       "videoId": "Mjy4hd2xgrs",
+       "videoTitle": "Coin Change II · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d45-v-ekcwMsSIzVc",
+       "note": "Explain why reversing the loop order can count permutations. Trace a small amount with two coins and handle zero."
       },
       {
        "kind": "problem",
@@ -2470,7 +2549,9 @@
         "Hash Table",
         "String"
        ],
-       "id": "d45-p-word-break"
+       "id": "d45-p-word-break",
+       "neetcodeId": "Sx9NNgInc3A",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -2506,7 +2587,8 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d46-p-combination-sum-iv"
+       "id": "d46-p-combination-sum-iv",
+       "neetcodeId": "dw2nMCxG0ik"
       },
       {
        "kind": "problem",
@@ -2522,7 +2604,8 @@
         "Dynamic Programming",
         "Breadth-First Search"
        ],
-       "id": "d46-p-perfect-squares"
+       "id": "d46-p-perfect-squares",
+       "neetcodeId": "HLZLwjzIVGo"
       },
       {
        "kind": "video",
@@ -2558,7 +2641,8 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d47-p-maximum-product-subarray"
+       "id": "d47-p-maximum-product-subarray",
+       "neetcodeId": "lXVy6YWFcRM"
       },
       {
        "kind": "problem",
@@ -2574,7 +2658,8 @@
         "Dynamic Programming",
         "Knapsack Problem"
        ],
-       "id": "d47-p-partition-equal-subset-sum"
+       "id": "d47-p-partition-equal-subset-sum",
+       "neetcodeId": "IsvocB5BJhw"
       },
       {
        "kind": "video",
@@ -2612,7 +2697,8 @@
         "Binary Search",
         "Dynamic Programming"
        ],
-       "id": "d48-p-longest-increasing-subsequence"
+       "id": "d48-p-longest-increasing-subsequence",
+       "neetcodeId": "cjWnW0hdF1Y"
       },
       {
        "kind": "problem",
@@ -2628,7 +2714,8 @@
         "Dynamic Programming",
         "Binary Indexed Tree"
        ],
-       "id": "d48-p-number-of-longest-increasing-subsequence"
+       "id": "d48-p-number-of-longest-increasing-subsequence",
+       "neetcodeId": "Tuc-rjJbsXU"
       },
       {
        "kind": "video",
@@ -2702,20 +2789,8 @@
      "n": 50,
      "week": 8,
      "dow": 0,
-     "title": "Distributed databases, replication and sharding",
+     "title": "Replication and sharding",
      "tasks": [
-      {
-       "kind": "video",
-       "track": "dsa",
-       "title": "DP 8. Grid Unique Paths | Learn Everything about DP on Grids | ALL TECHNIQUES 🔥",
-       "url": "https://www.youtube.com/watch?v=sdE0A2Oxofw",
-       "mins": 50,
-       "videoId": "sdE0A2Oxofw",
-       "videoTitle": "DP 8. Grid Unique Paths | Learn Everything about DP on Grids | ALL TECHNIQUES 🔥",
-       "channel": "take U forward",
-       "duration": "48:29",
-       "id": "d50-v-sdE0A2Oxofw"
-      },
       {
        "kind": "problem",
        "track": "dsa",
@@ -2730,7 +2805,20 @@
         "Dynamic Programming",
         "Matrix"
        ],
-       "id": "d50-p-unique-paths-ii"
+       "id": "d50-p-unique-paths-ii",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Unique Paths II · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=d3UOz7zdE4I",
+       "mins": 55,
+       "videoId": "d3UOz7zdE4I",
+       "videoTitle": "Unique Paths II · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d50-v-sdE0A2Oxofw",
+       "note": "Trace the first row after an obstacle. Recode with one row of memory, then change the transition to minimize path cost."
       },
       {
        "kind": "problem",
@@ -2746,19 +2834,22 @@
         "Dynamic Programming",
         "Matrix"
        ],
-       "id": "d50-p-minimum-path-sum"
+       "id": "d50-p-minimum-path-sum",
+       "neetcodeId": "pGMsrvt0fpk",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "hld",
-       "title": "Distributed databases, replication and sharding",
-       "url": "https://www.youtube.com/watch?v=fyDeu_5svbg",
-       "mins": 95,
-       "videoId": "fyDeu_5svbg",
-       "videoTitle": "Distributed databases, replication and sharding",
-       "channel": "CMU Database Group · 15-445",
+       "title": "Replication and sharding",
+       "url": "https://www.youtube.com/watch?v=_1IKwnbscQU",
+       "mins": 50,
+       "videoId": "_1IKwnbscQU",
+       "videoTitle": "7 Must-know Strategies to Scale Your Database",
+       "channel": "ByteByteGo",
        "id": "d50-v-_1IKwnbscQU",
-       "note": "Partition an orders table, then replicate each shard. Draw separate paths for a hot key and a replica failure."
+       "note": "Sketch an orders service with replicas and shards. Handle a stale read after checkout and a single merchant receiving most writes.",
+       "duration": "8:42"
       }
      ]
     },
@@ -2781,7 +2872,8 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d51-p-triangle"
+       "id": "d51-p-triangle",
+       "neetcodeId": "OM1MTokvxs4"
       },
       {
        "kind": "problem",
@@ -2797,7 +2889,8 @@
         "Dynamic Programming",
         "Matrix"
        ],
-       "id": "d51-p-minimum-falling-path-sum"
+       "id": "d51-p-minimum-falling-path-sum",
+       "neetcodeId": "b_F3mz9l-uQ"
       },
       {
        "kind": "video",
@@ -2821,16 +2914,33 @@
      "title": "Kubernetes: probes, requests and limits",
      "tasks": [
       {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "Longest Common Subsequence",
+       "url": "https://leetcode.com/problems/longest-common-subsequence/",
+       "mins": 35,
+       "slug": "longest-common-subsequence",
+       "difficulty": "Medium",
+       "lcId": 1143,
+       "tags": [
+        "String",
+        "Dynamic Programming",
+        "Longest Common Subsequence"
+       ],
+       "id": "d52-p-longest-common-subsequence",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
        "kind": "video",
        "track": "dsa",
-       "title": "Dp 25. Longest Common Subsequence | Top Down | Bottom-Up | Space Optimised | DP on Strings",
-       "url": "https://www.youtube.com/watch?v=NPZn9jBrX8U",
-       "mins": 50,
-       "videoId": "NPZn9jBrX8U",
-       "videoTitle": "Dp 25. Longest Common Subsequence | Top Down | Bottom-Up | Space Optimised | DP on Strings",
-       "channel": "take U forward",
-       "duration": "47:09",
-       "id": "d52-v-NPZn9jBrX8U"
+       "title": "Longest Common Subsequence · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=Ua0GhsJSlWM",
+       "mins": 55,
+       "videoId": "Ua0GhsJSlWM",
+       "videoTitle": "Longest Common Subsequence · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d52-v-NPZn9jBrX8U",
+       "note": "Draw the DP table for two short strings. Explain a mismatch and reduce the space to one row."
       },
       {
        "kind": "problem",
@@ -2846,23 +2956,9 @@
         "Dynamic Programming",
         "Matrix"
        ],
-       "id": "d52-p-maximal-square"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "Longest Common Subsequence",
-       "url": "https://leetcode.com/problems/longest-common-subsequence/",
-       "mins": 35,
-       "slug": "longest-common-subsequence",
-       "difficulty": "Medium",
-       "lcId": 1143,
-       "tags": [
-        "String",
-        "Dynamic Programming",
-        "Longest Common Subsequence"
-       ],
-       "id": "d52-p-longest-common-subsequence"
+       "id": "d52-p-maximal-square",
+       "neetcodeId": "6X7Ha2PrDmM",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -2899,7 +2995,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d53-p-longest-palindromic-subsequence"
+       "id": "d53-p-longest-palindromic-subsequence",
+       "neetcodeId": "bUr8cNWI09Q"
       },
       {
        "kind": "problem",
@@ -2914,7 +3011,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d53-p-edit-distance"
+       "id": "d53-p-edit-distance",
+       "neetcodeId": "XYi2-LPrwm4"
       },
       {
        "kind": "video",
@@ -2935,7 +3033,7 @@
      "n": 54,
      "week": 8,
      "dow": 4,
-     "title": "Data models and relational algebra",
+     "title": "DDIA: data models and query languages",
      "tasks": [
       {
        "kind": "problem",
@@ -2950,7 +3048,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d54-p-interleaving-string"
+       "id": "d54-p-interleaving-string",
+       "neetcodeId": "3Rw3p9LrgvE"
       },
       {
        "kind": "problem",
@@ -2965,19 +3064,21 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d54-p-distinct-subsequences"
+       "id": "d54-p-distinct-subsequences",
+       "neetcodeId": "-RDzMJ33nx8"
       },
       {
        "kind": "video",
        "track": "backend",
-       "title": "Data models and relational algebra",
-       "url": "https://www.youtube.com/watch?v=XGMoq-D_mao",
-       "mins": 95,
-       "videoId": "XGMoq-D_mao",
-       "videoTitle": "Data models and relational algebra",
-       "channel": "CMU Database Group · 15-445",
-       "note": "Model a shopping cart with relations. Express one query as algebra and contrast it with an embedded document.",
-       "id": "d54-v-X-9R-DdDFrI"
+       "title": "DDIA: data models and query languages",
+       "url": "https://www.youtube.com/watch?v=X-9R-DdDFrI",
+       "mins": 50,
+       "videoId": "X-9R-DdDFrI",
+       "videoTitle": "Chapter 2 - Data Models - Designing Data Intensive applications book review",
+       "channel": "Kunal Cholera",
+       "note": "Model a shopping cart as rows and as a document. Pick one using the busiest read and update paths, then defend the choice.",
+       "id": "d54-v-X-9R-DdDFrI",
+       "duration": "9:55"
       }
      ]
     },
@@ -3017,7 +3118,8 @@
         "Dynamic Programming",
         "Matrix"
        ],
-       "id": "d55-p-cherry-pickup-ii"
+       "id": "d55-p-cherry-pickup-ii",
+       "neetcodeId": "c1stwk2TbNk"
       },
       {
        "kind": "video",
@@ -3094,18 +3196,6 @@
      "title": "Kafka, properly",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Dynamic programming for knapsack and edit distance",
-       "url": "https://www.youtube.com/watch?v=ocZMDMZwhCY",
-       "mins": 65,
-       "videoId": "ocZMDMZwhCY",
-       "videoTitle": "Dynamic programming for knapsack and edit distance",
-       "channel": "MIT OpenCourseWare · 6.006",
-       "id": "d57-v-nLmhmB6NzcM",
-       "note": "Derive the take-or-skip recurrence. Reduce Target Sum to counting subsets, then explain why the capacity loop runs backwards."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Target Sum",
@@ -3119,7 +3209,20 @@
         "Dynamic Programming",
         "Backtracking"
        ],
-       "id": "d57-p-target-sum"
+       "id": "d57-p-target-sum",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Target Sum · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=dwMOrl85Xes",
+       "mins": 55,
+       "videoId": "dwMOrl85Xes",
+       "videoTitle": "Target Sum · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d57-v-nLmhmB6NzcM",
+       "note": "Draw the signed-sum decision tree. Memoize repeated states, test zeros and connect the idea to partitioning stones."
       },
       {
        "kind": "problem",
@@ -3135,7 +3238,9 @@
         "Dynamic Programming",
         "Knapsack Problem"
        ],
-       "id": "d57-p-last-stone-weight-ii"
+       "id": "d57-p-last-stone-weight-ii",
+       "neetcodeId": "gdXkkmzvR3c",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -3172,7 +3277,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d58-p-ones-and-zeroes"
+       "id": "d58-p-ones-and-zeroes",
+       "neetcodeId": "miZ3qV04b1g"
       },
       {
        "kind": "problem",
@@ -3187,7 +3293,8 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d58-p-best-time-to-buy-and-sell-stock-with-cooldown"
+       "id": "d58-p-best-time-to-buy-and-sell-stock-with-cooldown",
+       "neetcodeId": "I7j0F7AHpb8"
       },
       {
        "kind": "video",
@@ -3210,17 +3317,32 @@
      "title": "Helm and stateful workloads",
      "tasks": [
       {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "Partition Array for Maximum Sum",
+       "url": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
+       "mins": 35,
+       "slug": "partition-array-for-maximum-sum",
+       "difficulty": "Medium",
+       "lcId": 1043,
+       "tags": [
+        "Array",
+        "Dynamic Programming"
+       ],
+       "id": "d59-p-partition-array-for-maximum-sum",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
        "kind": "video",
        "track": "dsa",
-       "title": "DP 35. Best Time to Buy and Sell Stock | DP on Stocks 🔥",
-       "url": "https://www.youtube.com/watch?v=excAOvwF_Wk",
-       "mins": 30,
-       "videoId": "excAOvwF_Wk",
-       "videoTitle": "DP 35. Best Time to Buy and Sell Stock | DP on Stocks 🔥",
-       "channel": "take U forward",
-       "duration": "9:11",
+       "title": "Partition Array for Maximum Sum · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=kWhy4ZUBdOY",
+       "mins": 55,
+       "videoId": "kWhy4ZUBdOY",
+       "videoTitle": "Partition Array for Maximum Sum · Interview walkthrough",
+       "channel": "NeetCode",
        "id": "d59-v-excAOvwF_Wk",
-       "note": "Name the holding and cash states. Apply the fee once and trace a price series where trading every rise loses money."
+       "note": "Explain what each prefix state stores. Trace two different partition lengths and derive the time bound in terms of k."
       },
       {
        "kind": "problem",
@@ -3236,22 +3358,8 @@
         "Dynamic Programming",
         "Greedy"
        ],
-       "id": "d59-p-best-time-to-buy-and-sell-stock-with-transaction-fee"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "Partition Array for Maximum Sum",
-       "url": "https://leetcode.com/problems/partition-array-for-maximum-sum/",
-       "mins": 35,
-       "slug": "partition-array-for-maximum-sum",
-       "difficulty": "Medium",
-       "lcId": 1043,
-       "tags": [
-        "Array",
-        "Dynamic Programming"
-       ],
-       "id": "d59-p-partition-array-for-maximum-sum"
+       "id": "d59-p-best-time-to-buy-and-sell-stock-with-transaction-fee",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -3325,7 +3433,7 @@
      "n": 61,
      "week": 9,
      "dow": 4,
-     "title": "Storage engines, pages and tuples",
+     "title": "DDIA: storage and retrieval",
      "tasks": [
       {
        "kind": "problem",
@@ -3356,19 +3464,21 @@
         "Dynamic Programming",
         "Sorting"
        ],
-       "id": "d61-p-minimum-cost-to-cut-a-stick"
+       "id": "d61-p-minimum-cost-to-cut-a-stick",
+       "neetcodeId": "EVxTO5I0d7w"
       },
       {
        "kind": "video",
        "track": "backend",
-       "title": "Storage engines, pages and tuples",
-       "url": "https://www.youtube.com/watch?v=DJ5u5HrbcMk",
-       "mins": 95,
-       "videoId": "DJ5u5HrbcMk",
-       "videoTitle": "Storage engines, pages and tuples",
-       "channel": "CMU Database Group · 15-445",
-       "note": "Sketch a slotted page. Trace an update that grows a row and explain how a stable record ID helps.",
-       "id": "d61-v-CLMfk_n8exA"
+       "title": "DDIA: storage and retrieval",
+       "url": "https://www.youtube.com/watch?v=CLMfk_n8exA",
+       "mins": 50,
+       "videoId": "CLMfk_n8exA",
+       "videoTitle": "Chapter 3 - Storage & Retrieval - Designing Data Intensive applications book review",
+       "channel": "Kunal Cholera",
+       "note": "Choose a B+ tree or LSM tree for a write-heavy event store. Explain the read path, compaction cost and one reason to change your choice.",
+       "id": "d61-v-CLMfk_n8exA",
+       "duration": "14:24"
       }
      ]
     },
@@ -3391,7 +3501,8 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d62-p-burst-balloons"
+       "id": "d62-p-burst-balloons",
+       "neetcodeId": "VFskby7lUbw"
       },
       {
        "kind": "problem",
@@ -3483,18 +3594,6 @@
      "title": "Timeouts, retries and backoff with jitter",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "DP 48. Matrix Chain Multiplication | MCM | Partition DP Starts 🔥",
-       "url": "https://www.youtube.com/watch?v=vRVfmbCFW7Y",
-       "mins": 55,
-       "videoId": "vRVfmbCFW7Y",
-       "videoTitle": "DP 48. Matrix Chain Multiplication | MCM | Partition DP Starts 🔥",
-       "channel": "take U forward",
-       "duration": "53:41",
-       "id": "d64-v-vRVfmbCFW7Y"
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "House Robber III",
@@ -3508,7 +3607,20 @@
         "Tree",
         "Depth-First Search"
        ],
-       "id": "d64-p-house-robber-iii"
+       "id": "d64-p-house-robber-iii",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "House Robber III · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=nHR8ytpzz7c",
+       "mins": 55,
+       "videoId": "nHR8ytpzz7c",
+       "videoTitle": "House Robber III · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d64-v-vRVfmbCFW7Y",
+       "note": "Return two values per subtree. Explain why taking a parent changes the allowable child states and test a skewed tree."
       },
       {
        "kind": "problem",
@@ -3524,7 +3636,9 @@
         "Dynamic Programming",
         "Tree"
        ],
-       "id": "d64-p-unique-binary-search-trees"
+       "id": "d64-p-unique-binary-search-trees",
+       "neetcodeId": "Ox0TenN3Zpg",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -3562,7 +3676,8 @@
         "Hash Table",
         "Two Pointers"
        ],
-       "id": "d65-p-longest-string-chain"
+       "id": "d65-p-longest-string-chain",
+       "neetcodeId": "7b0V1gT_TIk"
       },
       {
        "kind": "problem",
@@ -3578,7 +3693,8 @@
         "Math",
         "Dynamic Programming"
        ],
-       "id": "d65-p-largest-divisible-subset"
+       "id": "d65-p-largest-divisible-subset",
+       "neetcodeId": "LeRU6irRoW0"
       },
       {
        "kind": "video",
@@ -3603,18 +3719,6 @@
      "title": "Sagas and the outbox pattern",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Advanced dynamic programming",
-       "url": "https://www.youtube.com/watch?v=Tw1k46ywN6E",
-       "mins": 95,
-       "videoId": "Tw1k46ywN6E",
-       "videoTitle": "Advanced dynamic programming",
-       "channel": "MIT OpenCourseWare · 6.046J",
-       "id": "d66-v-bjucBkxrMBs",
-       "note": "Practice choosing the state before the recurrence. Use an interval and a final triangle to decompose the polygon problem."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Number of Dice Rolls With Target Sum",
@@ -3626,7 +3730,20 @@
        "tags": [
         "Dynamic Programming"
        ],
-       "id": "d66-p-number-of-dice-rolls-with-target-sum"
+       "id": "d66-p-number-of-dice-rolls-with-target-sum",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Number of Dice Rolls With Target Sum · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=hfUxjdjVQN4",
+       "mins": 55,
+       "videoId": "hfUxjdjVQN4",
+       "videoTitle": "Number of Dice Rolls With Target Sum · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d66-v-bjucBkxrMBs",
+       "note": "Define the state using dice remaining and target. Bound the possible sums, then code a rolling table with modular arithmetic."
       },
       {
        "kind": "problem",
@@ -3642,7 +3759,8 @@
         "Dynamic Programming",
         "Triangulation"
        ],
-       "id": "d66-p-minimum-score-triangulation-of-polygon"
+       "id": "d66-p-minimum-score-triangulation-of-polygon",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -3680,7 +3798,8 @@
         "Dynamic Programming",
         "Backtracking"
        ],
-       "id": "d67-p-partition-to-k-equal-sum-subsets"
+       "id": "d67-p-partition-to-k-equal-sum-subsets",
+       "neetcodeId": "mBk4I0X46oI"
       },
       {
        "kind": "problem",
@@ -3696,7 +3815,8 @@
         "Tree",
         "Depth-First Search"
        ],
-       "id": "d67-p-binary-tree-maximum-path-sum"
+       "id": "d67-p-binary-tree-maximum-path-sum",
+       "neetcodeId": "Hr5cWUld4vU"
       },
       {
        "kind": "video",
@@ -3747,7 +3867,8 @@
        "tags": [
         "Dynamic Programming"
        ],
-       "id": "d68-p-count-vowels-permutation"
+       "id": "d68-p-count-vowels-permutation",
+       "neetcodeId": "VUVpTZVa7Ls"
       },
       {
        "kind": "video",
@@ -3785,7 +3906,8 @@
         "Dynamic Programming",
         "Recursion"
        ],
-       "id": "d69-p-regular-expression-matching"
+       "id": "d69-p-regular-expression-matching",
+       "neetcodeId": "HAA8mgxlov8"
       },
       {
        "kind": "problem",
@@ -3877,19 +3999,6 @@
      "title": "Machine coding: BookMyShow",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Serialize and Deserialize Binary Tree - Preorder Traversal - Leetcode 297 - Python",
-       "url": "https://www.youtube.com/watch?v=u4JAi2JJhI8",
-       "mins": 35,
-       "videoId": "u4JAi2JJhI8",
-       "videoTitle": "Serialize and Deserialize Binary Tree - Preorder Traversal - Leetcode 297 - Python",
-       "channel": "NeetCode",
-       "duration": "13:48",
-       "id": "d71-v-u4JAi2JJhI8",
-       "note": "Round-trip a skewed tree with repeated values. Explain why null markers matter."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Binary Tree Right Side View",
@@ -3903,7 +4012,20 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d71-p-binary-tree-right-side-view"
+       "id": "d71-p-binary-tree-right-side-view",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Binary Tree Right Side View · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=d4zLyf32e3I",
+       "mins": 55,
+       "videoId": "d4zLyf32e3I",
+       "videoTitle": "Binary Tree Right Side View · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d71-v-u4JAi2JJhI8",
+       "note": "Compare level-order traversal with right-first DFS. Explain the memory trade-off on a wide tree and a chain."
       },
       {
        "kind": "problem",
@@ -3919,7 +4041,9 @@
         "Depth-First Search",
         "Binary Search Tree"
        ],
-       "id": "d71-p-kth-smallest-element-in-a-bst"
+       "id": "d71-p-kth-smallest-element-in-a-bst",
+       "neetcodeId": "5LUXSvjmGCw",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -3939,7 +4063,7 @@
      "n": 72,
      "week": 11,
      "dow": 1,
-     "title": "Two-phase locking and deadlocks",
+     "title": "Optimistic vs pessimistic locking",
      "tasks": [
       {
        "kind": "problem",
@@ -3955,7 +4079,8 @@
         "Depth-First Search",
         "Binary Search Tree"
        ],
-       "id": "d72-p-validate-binary-search-tree"
+       "id": "d72-p-validate-binary-search-tree",
+       "neetcodeId": "s6ATEkipzow"
       },
       {
        "kind": "problem",
@@ -3976,14 +4101,15 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Two-phase locking and deadlocks",
-       "url": "https://www.youtube.com/watch?v=9uvn9STdKvA",
-       "mins": 95,
-       "videoId": "9uvn9STdKvA",
-       "videoTitle": "Two-phase locking and deadlocks",
-       "channel": "CMU Database Group · 15-445",
+       "title": "Optimistic vs pessimistic locking",
+       "url": "https://www.youtube.com/watch?v=I8IlO0hCSgY",
+       "mins": 50,
+       "videoId": "I8IlO0hCSgY",
+       "videoTitle": "Pessimistic concurrency control vs Optimistic concurrency control in Database Systems Explained",
+       "channel": "Hussein Nasser",
        "id": "d72-v-I8IlO0hCSgY",
-       "note": "Trace a lock upgrade for two transactions, draw the wait graph and contrast blocking with an optimistic retry."
+       "note": "Compare a version check and a row lock for competing inventory updates. Explain when retries become too expensive.",
+       "duration": "16:01"
       }
      ]
     },
@@ -3991,21 +4117,8 @@
      "n": 73,
      "week": 11,
      "dow": 2,
-     "title": "Build systems, dependencies and continuous integration",
+     "title": "CI/CD and deployment strategies",
      "tasks": [
-      {
-       "kind": "video",
-       "track": "dsa",
-       "title": "L37. Morris Traversal | Preorder | Inorder | C++ | Java",
-       "url": "https://www.youtube.com/watch?v=80Zug6D1_r4",
-       "mins": 45,
-       "videoId": "80Zug6D1_r4",
-       "videoTitle": "L37. Morris Traversal | Preorder | Inorder | C++ | Java",
-       "channel": "take U forward",
-       "duration": "23:50",
-       "id": "d73-v-80Zug6D1_r4",
-       "note": "Trace each temporary link on a three-level tree. Verify that the original structure is restored when traversal ends."
-      },
       {
        "kind": "problem",
        "track": "dsa",
@@ -4020,7 +4133,20 @@
         "Hash Table",
         "Divide and Conquer"
        ],
-       "id": "d73-p-construct-binary-tree-from-preorder-and-inorder-traversal"
+       "id": "d73-p-construct-binary-tree-from-preorder-and-inorder-traversal",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Construct Binary Tree from Preorder and Inorder Traversal · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=ihj4IQGZ2zc",
+       "mins": 55,
+       "videoId": "ihj4IQGZ2zc",
+       "videoTitle": "Construct Binary Tree from Preorder and Inorder Traversal · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d73-v-80Zug6D1_r4",
+       "note": "Trace the preorder root and split the inorder range. Rebuild without slicing and state the assumption about duplicate values."
       },
       {
        "kind": "problem",
@@ -4036,19 +4162,21 @@
         "Tree",
         "Depth-First Search"
        ],
-       "id": "d73-p-all-nodes-distance-k-in-binary-tree"
+       "id": "d73-p-all-nodes-distance-k-in-binary-tree",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "infra",
-       "title": "Build systems, dependencies and continuous integration",
-       "url": "https://www.youtube.com/watch?v=_Ms1Z4xfqv4",
-       "mins": 75,
-       "videoId": "_Ms1Z4xfqv4",
-       "videoTitle": "Build systems, dependencies and continuous integration",
-       "channel": "MIT · The Missing Semester",
+       "title": "CI/CD and deployment strategies",
+       "url": "https://www.youtube.com/watch?v=AWVTKBUnoIg",
+       "mins": 50,
+       "videoId": "AWVTKBUnoIg",
+       "videoTitle": "Top 5 Most-Used Deployment Strategies",
+       "channel": "ByteByteGo",
        "id": "d73-v-AWVTKBUnoIg",
-       "note": "Draw the test, build and release dependency graph for the service. Decide what should prevent a deployment on Day 77."
+       "note": "Whiteboard a pipeline from commit to production. Explain what blocks a bad release and how to roll back a schema change.",
+       "duration": "10:00"
       }
      ]
     },
@@ -4072,7 +4200,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d74-p-maximum-width-of-binary-tree"
+       "id": "d74-p-maximum-width-of-binary-tree",
+       "neetcodeId": "FPzLE2L7uHs"
       },
       {
        "kind": "problem",
@@ -4141,7 +4270,8 @@
         "Tree",
         "Depth-First Search"
        ],
-       "id": "d75-p-serialize-and-deserialize-binary-tree"
+       "id": "d75-p-serialize-and-deserialize-binary-tree",
+       "neetcodeId": "u4JAi2JJhI8"
       },
       {
        "kind": "video",
@@ -4272,19 +4402,6 @@
      "title": "Design YouTube",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "L10. Subset Sum I | Recursion | C++ | Java",
-       "url": "https://www.youtube.com/watch?v=rYkfBRtMJr8",
-       "mins": 45,
-       "videoId": "rYkfBRtMJr8",
-       "videoTitle": "L10. Subset Sum I | Recursion | C++ | Java",
-       "channel": "take U forward",
-       "duration": "24:25",
-       "id": "d78-v-rYkfBRtMJr8",
-       "note": "Draw the include and exclude branches for three numbers. State when a partial sum can safely be pruned."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Counting Bits",
@@ -4297,7 +4414,20 @@
         "Dynamic Programming",
         "Bit Manipulation"
        ],
-       "id": "d78-p-counting-bits"
+       "id": "d78-p-counting-bits",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Counting Bits · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=RyBM56RIWrM",
+       "mins": 55,
+       "videoId": "RyBM56RIWrM",
+       "videoTitle": "Counting Bits · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d78-v-rYkfBRtMJr8",
+       "note": "Derive a recurrence by removing one set bit. Check zero and powers of two and explain why the total work is linear."
       },
       {
        "kind": "problem",
@@ -4313,7 +4443,9 @@
         "String",
         "Backtracking"
        ],
-       "id": "d78-p-letter-combinations-of-a-phone-number"
+       "id": "d78-p-letter-combinations-of-a-phone-number",
+       "neetcodeId": "0snEunUacZY",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -4349,7 +4481,8 @@
         "Dynamic Programming",
         "Backtracking"
        ],
-       "id": "d79-p-generate-parentheses"
+       "id": "d79-p-generate-parentheses",
+       "neetcodeId": "s9fokUqJ76A"
       },
       {
        "kind": "problem",
@@ -4365,7 +4498,8 @@
         "Backtracking",
         "Bit Manipulation"
        ],
-       "id": "d79-p-subsets-ii"
+       "id": "d79-p-subsets-ii",
+       "neetcodeId": "Vn2v6ajA7U0"
       },
       {
        "kind": "practice",
@@ -4381,20 +4515,8 @@
      "n": 80,
      "week": 12,
      "dow": 2,
-     "title": "Debugging and profiling a slow service",
+     "title": "Observability: metrics, logs, traces, SLOs",
      "tasks": [
-      {
-       "kind": "video",
-       "track": "dsa",
-       "title": "L1. Introduction to Bit Manipulation | 1's 2's Compliment | Bit Operators",
-       "url": "https://www.youtube.com/watch?v=qQd-ViW7bfk",
-       "mins": 40,
-       "videoId": "qQd-ViW7bfk",
-       "videoTitle": "L1. Introduction to Bit Manipulation | 1's 2's Compliment | Bit Operators",
-       "channel": "take U forward",
-       "duration": "39:03",
-       "id": "d80-v-qQd-ViW7bfk"
-      },
       {
        "kind": "problem",
        "track": "dsa",
@@ -4409,7 +4531,20 @@
         "Backtracking",
         "Sorting"
        ],
-       "id": "d80-p-permutations-ii"
+       "id": "d80-p-permutations-ii",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Permutations II · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=qhBVWf0YafA",
+       "mins": 55,
+       "videoId": "qhBVWf0YafA",
+       "videoTitle": "Permutations II · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d80-v-qQd-ViW7bfk",
+       "note": "Trace duplicate choices at one recursion depth. Explain how to avoid repeated permutations without storing every finished result."
       },
       {
        "kind": "problem",
@@ -4424,19 +4559,22 @@
         "Array",
         "Backtracking"
        ],
-       "id": "d80-p-combination-sum-ii"
+       "id": "d80-p-combination-sum-ii",
+       "neetcodeId": "FOyRpNUSFeA",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
        "track": "infra",
-       "title": "Debugging and profiling a slow service",
-       "url": "https://www.youtube.com/watch?v=l812pUnKxME",
-       "mins": 75,
-       "videoId": "l812pUnKxME",
-       "videoTitle": "Debugging and profiling a slow service",
-       "channel": "MIT · The Missing Semester",
+       "title": "Observability: metrics, logs, traces, SLOs",
+       "url": "https://www.youtube.com/watch?v=GsW0-uiCwqQ",
+       "mins": 50,
+       "videoId": "GsW0-uiCwqQ",
+       "videoTitle": "Logs, Metrics and Traces - 3 pillars of Observability",
+       "channel": "Tech Tutorials with Piyush",
        "id": "d80-v-GsW0-uiCwqQ",
-       "note": "Capture a CPU profile for one request. Identify the slowest function and choose a latency metric for the Day 84 dashboard."
+       "note": "A deploy doubles p99 latency. Pick three signals, trace one slow request and explain when to roll back. Use the dashboard on Day 84.",
+       "duration": "15:47"
       }
      ]
     },
@@ -4460,7 +4598,8 @@
         "Dynamic Programming",
         "Backtracking"
        ],
-       "id": "d81-p-palindrome-partitioning"
+       "id": "d81-p-palindrome-partitioning",
+       "neetcodeId": "3jvWodd7ht0"
       },
       {
        "kind": "problem",
@@ -4476,7 +4615,8 @@
         "String",
         "Backtracking"
        ],
-       "id": "d81-p-word-search"
+       "id": "d81-p-word-search",
+       "neetcodeId": "pfiQ_PS1g8E"
       },
       {
        "kind": "video",
@@ -4513,7 +4653,8 @@
         "String",
         "Backtracking"
        ],
-       "id": "d82-p-maximum-length-of-a-concatenated-string-with-unique-characters"
+       "id": "d82-p-maximum-length-of-a-concatenated-string-with-unique-characters",
+       "neetcodeId": "d4SPuvkaeoo"
       },
       {
        "kind": "problem",
@@ -4528,7 +4669,8 @@
         "Array",
         "Bit Manipulation"
        ],
-       "id": "d82-p-single-number-iii"
+       "id": "d82-p-single-number-iii",
+       "neetcodeId": "faoVORjd-T8"
       },
       {
        "kind": "video",
@@ -4566,7 +4708,8 @@
         "Backtracking",
         "Algorithm X"
        ],
-       "id": "d83-p-n-queens"
+       "id": "d83-p-n-queens",
+       "neetcodeId": "Ph95IHmRp5M"
       },
       {
        "kind": "problem",
@@ -4658,17 +4801,33 @@
      "title": "Design a distributed key-value store",
      "tasks": [
       {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "My Calendar I",
+       "url": "https://leetcode.com/problems/my-calendar-i/",
+       "mins": 35,
+       "slug": "my-calendar-i",
+       "difficulty": "Medium",
+       "lcId": 729,
+       "tags": [
+        "Array",
+        "Binary Search",
+        "Design"
+       ],
+       "id": "d85-p-my-calendar-i",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
        "kind": "video",
        "track": "dsa",
-       "title": "Segment Tree: Build and Query | Live Coding..",
-       "url": "https://www.youtube.com/watch?v=-dUiRtJ8ot0",
-       "mins": 45,
-       "videoId": "-dUiRtJ8ot0",
-       "videoTitle": "Segment Tree: Build and Query | Live Coding..",
-       "channel": "take U forward",
-       "duration": "20:20",
+       "title": "My Calendar I · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=fIxck3tlId4",
+       "mins": 55,
+       "videoId": "fIxck3tlId4",
+       "videoTitle": "My Calendar I · Interview walkthrough",
+       "channel": "NeetCode",
        "id": "d85-v--dUiRtJ8ot0",
-       "note": "Build a sum tree over five values. Trace one point update and a query crossing the midpoint."
+       "note": "State exactly when two half-open intervals overlap. Test adjacent bookings and compare a sorted list with a balanced tree."
       },
       {
        "kind": "problem",
@@ -4684,23 +4843,8 @@
         "Divide and Conquer",
         "Design"
        ],
-       "id": "d85-p-range-sum-query-mutable"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "My Calendar I",
-       "url": "https://leetcode.com/problems/my-calendar-i/",
-       "mins": 35,
-       "slug": "my-calendar-i",
-       "difficulty": "Medium",
-       "lcId": 729,
-       "tags": [
-        "Array",
-        "Binary Search",
-        "Design"
-       ],
-       "id": "d85-p-my-calendar-i"
+       "id": "d85-p-range-sum-query-mutable",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -4737,7 +4881,8 @@
         "Binary Search",
         "Design"
        ],
-       "id": "d86-p-my-calendar-ii"
+       "id": "d86-p-my-calendar-ii",
+       "neetcodeId": "7utL5cTDcnA"
       },
       {
        "kind": "problem",
@@ -4753,7 +4898,8 @@
         "String",
         "Binary Search"
        ],
-       "id": "d86-p-time-based-key-value-store"
+       "id": "d86-p-time-based-key-value-store",
+       "neetcodeId": "fu2cD_6E8Hw"
       },
       {
        "kind": "video",
@@ -4777,17 +4923,33 @@
      "title": "Kubernetes on AWS: EKS",
      "tasks": [
       {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "LRU Cache",
+       "url": "https://leetcode.com/problems/lru-cache/",
+       "mins": 35,
+       "slug": "lru-cache",
+       "difficulty": "Medium",
+       "lcId": 146,
+       "tags": [
+        "Hash Table",
+        "Linked List",
+        "Design"
+       ],
+       "id": "d87-p-lru-cache",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
        "kind": "video",
        "track": "dsa",
-       "title": "Fenwick Tree range queries",
-       "url": "https://www.youtube.com/watch?v=RgITNht_f4Q",
-       "mins": 35,
-       "videoId": "RgITNht_f4Q",
-       "videoTitle": "Fenwick Tree range queries",
-       "channel": "WilliamFiset",
-       "duration": "13:45",
+       "title": "LRU Cache · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=7ABFKPK2hD4",
+       "mins": 55,
+       "videoId": "7ABFKPK2hD4",
+       "videoTitle": "LRU Cache · Interview walkthrough",
+       "channel": "NeetCode",
        "id": "d87-v-RgITNht_f4Q",
-       "note": "Trace the low bit for indexes 1 through 8. Rebuild the range query from two prefix sums and compare with Day 85."
+       "note": "Draw the map and list after each operation. Recode eviction, replacement and capacity one before explaining the constant-time guarantee."
       },
       {
        "kind": "problem",
@@ -4803,23 +4965,9 @@
         "Linked List",
         "Design"
        ],
-       "id": "d87-p-design-twitter"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "LRU Cache",
-       "url": "https://leetcode.com/problems/lru-cache/",
-       "mins": 35,
-       "slug": "lru-cache",
-       "difficulty": "Medium",
-       "lcId": 146,
-       "tags": [
-        "Hash Table",
-        "Linked List",
-        "Design"
-       ],
-       "id": "d87-p-lru-cache"
+       "id": "d87-p-design-twitter",
+       "neetcodeId": "pNichitDD2E",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -4889,7 +5037,7 @@
      "n": 89,
      "week": 13,
      "dow": 4,
-     "title": "Distributed transactions and OLTP",
+     "title": "DDIA: transactions",
      "tasks": [
       {
        "kind": "problem",
@@ -4926,14 +5074,15 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Distributed transactions and OLTP",
-       "url": "https://www.youtube.com/watch?v=QRJs_57Pung",
-       "mins": 95,
-       "videoId": "QRJs_57Pung",
-       "videoTitle": "Distributed transactions and OLTP",
-       "channel": "CMU Database Group · 15-445",
-       "note": "Trace a two-shard payment through prepare and commit. Explain what each participant knows if the coordinator disappears.",
-       "id": "d89-v-MCx2j2lHxFk"
+       "title": "DDIA: transactions",
+       "url": "https://www.youtube.com/watch?v=MCx2j2lHxFk",
+       "mins": 50,
+       "videoId": "MCx2j2lHxFk",
+       "videoTitle": "Chapter 7 - Transactions - Designing Data Intensive applications book review",
+       "channel": "Kunal Cholera",
+       "note": "Trace a payment that succeeds before inventory fails. Explain the boundary of a local transaction and design a safe compensation.",
+       "id": "d89-v-MCx2j2lHxFk",
+       "duration": "14:55"
       }
      ]
     },
@@ -4957,7 +5106,8 @@
         "Linked List",
         "Design"
        ],
-       "id": "d90-p-lfu-cache"
+       "id": "d90-p-lfu-cache",
+       "neetcodeId": "bLEIHn-DgoA"
       },
       {
        "kind": "problem",
@@ -5045,16 +5195,33 @@
      "title": "Design Ticketmaster",
      "tasks": [
       {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "Partition Labels",
+       "url": "https://leetcode.com/problems/partition-labels/",
+       "mins": 35,
+       "slug": "partition-labels",
+       "difficulty": "Medium",
+       "lcId": 763,
+       "tags": [
+        "Hash Table",
+        "Two Pointers",
+        "String"
+       ],
+       "id": "d92-p-partition-labels",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
        "kind": "video",
        "track": "dsa",
-       "title": "Greedy choices and interval scheduling",
-       "url": "https://www.youtube.com/watch?v=2P-yW7LQr08",
-       "mins": 95,
-       "videoId": "2P-yW7LQr08",
-       "videoTitle": "Greedy choices and interval scheduling",
-       "channel": "MIT OpenCourseWare · 6.046J",
+       "title": "Partition Labels · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=B7m8UmZE-vw",
+       "mins": 55,
+       "videoId": "B7m8UmZE-vw",
+       "videoTitle": "Partition Labels · Interview walkthrough",
+       "channel": "NeetCode",
        "id": "d92-v-lfQvPHGtu6Q",
-       "note": "Explain the earliest-finish exchange argument. Treat each letter as an interval and show why Partition Labels needs merging instead."
+       "note": "Trace the last occurrence of every character. Explain why cutting at the first valid boundary maximizes the number of pieces."
       },
       {
        "kind": "problem",
@@ -5070,23 +5237,9 @@
         "String",
         "String Matching"
        ],
-       "id": "d92-p-find-the-index-of-the-first-occurrence-in-a-string"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "Partition Labels",
-       "url": "https://leetcode.com/problems/partition-labels/",
-       "mins": 35,
-       "slug": "partition-labels",
-       "difficulty": "Medium",
-       "lcId": 763,
-       "tags": [
-        "Hash Table",
-        "Two Pointers",
-        "String"
-       ],
-       "id": "d92-p-partition-labels"
+       "id": "d92-p-find-the-index-of-the-first-occurrence-in-a-string",
+       "neetcodeId": "JoF0Z7nVSrA",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -5122,7 +5275,8 @@
         "Hash Table",
         "Greedy"
        ],
-       "id": "d93-p-hand-of-straights"
+       "id": "d93-p-hand-of-straights",
+       "neetcodeId": "amnrMCVd2YI"
       },
       {
        "kind": "problem",
@@ -5137,7 +5291,8 @@
         "Array",
         "Greedy"
        ],
-       "id": "d93-p-gas-station"
+       "id": "d93-p-gas-station",
+       "neetcodeId": "lJwbPZGo05A"
       },
       {
        "kind": "video",
@@ -5160,19 +5315,6 @@
      "title": "Behavioral: STAR, 3 stories",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "9.1 Knuth-Morris-Pratt KMP String Matching Algorithm",
-       "url": "https://www.youtube.com/watch?v=V5-7GzOfADQ",
-       "mins": 40,
-       "videoId": "V5-7GzOfADQ",
-       "videoTitle": "9.1 Knuth-Morris-Pratt KMP String Matching Algorithm",
-       "channel": "Abdul Bari",
-       "duration": "18:56",
-       "id": "d94-v-V5-7GzOfADQ",
-       "note": "Build the prefix table for ABABAC. Show how a mismatch avoids rescanning the text."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Jump Game II",
@@ -5186,7 +5328,20 @@
         "Dynamic Programming",
         "Greedy"
        ],
-       "id": "d94-p-jump-game-ii"
+       "id": "d94-p-jump-game-ii",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Jump Game II · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=dJ7sWiOoK7g",
+       "mins": 55,
+       "videoId": "dJ7sWiOoK7g",
+       "videoTitle": "Jump Game II · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d94-v-V5-7GzOfADQ",
+       "note": "Draw each reachable range as one BFS layer. Explain when to increment the jump count and test a one-element input."
       },
       {
        "kind": "problem",
@@ -5202,7 +5357,8 @@
         "String Matching",
         "Z Algorithm"
        ],
-       "id": "d94-p-repeated-string-match"
+       "id": "d94-p-repeated-string-match",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -5255,7 +5411,8 @@
         "Math",
         "Recursion"
        ],
-       "id": "d95-p-powx-n"
+       "id": "d95-p-powx-n",
+       "neetcodeId": "g9YQyYi4IQQ"
       },
       {
        "kind": "video",
@@ -5291,7 +5448,8 @@
         "Array",
         "Greedy"
        ],
-       "id": "d96-p-candy"
+       "id": "d96-p-candy",
+       "neetcodeId": "1IzCRCcK17A"
       },
       {
        "kind": "problem",
@@ -5345,7 +5503,8 @@
         "Rolling Hash",
         "String Matching"
        ],
-       "id": "d97-p-shortest-palindrome"
+       "id": "d97-p-shortest-palindrome",
+       "neetcodeId": "niOT-FK1RH8"
       },
       {
        "kind": "problem",
@@ -5439,19 +5598,6 @@
      "title": "Design a web crawler",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "0 - 1 BFS ( Single Source Shortest Path in O(V+E) )",
-       "url": "https://www.youtube.com/watch?v=cMP1IaWuFuM",
-       "mins": 30,
-       "videoId": "cMP1IaWuFuM",
-       "videoTitle": "0 - 1 BFS ( Single Source Shortest Path in O(V+E) )",
-       "channel": "Go code",
-       "duration": "7:06",
-       "id": "d99-v-cMP1IaWuFuM",
-       "note": "Trace a deque with zero-cost and unit-cost edges. Explain why ordinary BFS works for today’s lock problem but fails on weighted edges."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Open the Lock",
@@ -5465,7 +5611,20 @@
         "Hash Table",
         "String"
        ],
-       "id": "d99-p-open-the-lock"
+       "id": "d99-p-open-the-lock",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Open the Lock · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=Pzg3bCDY87w",
+       "mins": 55,
+       "videoId": "Pzg3bCDY87w",
+       "videoTitle": "Open the Lock · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d99-v-cMP1IaWuFuM",
+       "note": "Model lock states as graph nodes. Explain why the first visit gives the shortest path and handle a blocked start."
       },
       {
        "kind": "problem",
@@ -5481,7 +5640,9 @@
         "Breadth-First Search",
         "Matrix"
        ],
-       "id": "d99-p-snakes-and-ladders"
+       "id": "d99-p-snakes-and-ladders",
+       "neetcodeId": "6lH4nO3JfLk",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -5517,7 +5678,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d100-p-count-sub-islands"
+       "id": "d100-p-count-sub-islands",
+       "neetcodeId": "mLpW3qfbNJ8"
       },
       {
        "kind": "problem",
@@ -5533,7 +5695,8 @@
         "Math",
         "Depth-First Search"
        ],
-       "id": "d100-p-detonate-the-maximum-bombs"
+       "id": "d100-p-detonate-the-maximum-bombs",
+       "neetcodeId": "8NPbAvVXKR4"
       },
       {
        "kind": "video",
@@ -5556,19 +5719,6 @@
      "title": "Design Google Docs",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Eulerian Path/Circuit algorithm (Hierholzer's algorithm) | Graph Theory",
-       "url": "https://www.youtube.com/watch?v=8MpoO2zA2l4",
-       "mins": 40,
-       "videoId": "8MpoO2zA2l4",
-       "videoTitle": "Eulerian Path/Circuit algorithm (Hierholzer's algorithm) | Graph Theory",
-       "channel": "WilliamFiset",
-       "duration": "15:34",
-       "id": "d101-v-8MpoO2zA2l4",
-       "note": "Trace a route with a dead end and a cycle. Explain why reversing the postorder produces a valid itinerary."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Reconstruct Itinerary",
@@ -5582,7 +5732,20 @@
         "String",
         "Depth-First Search"
        ],
-       "id": "d101-p-reconstruct-itinerary"
+       "id": "d101-p-reconstruct-itinerary",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Reconstruct Itinerary · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=ZyB_gQ8vqGA",
+       "mins": 55,
+       "videoId": "ZyB_gQ8vqGA",
+       "videoTitle": "Reconstruct Itinerary · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d101-v-8MpoO2zA2l4",
+       "note": "Trace a dead end and explain why the itinerary is built in reverse. Test repeated tickets and lexical tie-breaking."
       },
       {
        "kind": "problem",
@@ -5598,7 +5761,9 @@
         "Breadth-First Search",
         "Graph Theory"
        ],
-       "id": "d101-p-minimum-obstacle-removal-to-reach-corner"
+       "id": "d101-p-minimum-obstacle-removal-to-reach-corner",
+       "neetcodeId": "VxeH7_QL-28",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -5651,7 +5816,8 @@
         "Dynamic Programming",
         "Backtracking"
        ],
-       "id": "d102-p-sliding-puzzle"
+       "id": "d102-p-sliding-puzzle",
+       "neetcodeId": "C8wonkVDWz8"
       },
       {
        "kind": "practice",
@@ -5699,7 +5865,8 @@
         "Breadth-First Search",
         "Union-Find"
        ],
-       "id": "d103-p-find-all-people-with-secret"
+       "id": "d103-p-find-all-people-with-secret",
+       "neetcodeId": "1XujGRSU1bQ"
       },
       {
        "kind": "video",
@@ -5737,7 +5904,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d104-p-largest-color-value-in-a-directed-graph"
+       "id": "d104-p-largest-color-value-in-a-directed-graph",
+       "neetcodeId": "xLoDjKczUSk"
       },
       {
        "kind": "problem",
@@ -5753,7 +5921,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d104-p-minimum-number-of-days-to-disconnect-island"
+       "id": "d104-p-minimum-number-of-days-to-disconnect-island",
+       "neetcodeId": "aO-QbJ5eZwU"
       },
       {
        "kind": "practice",
@@ -5826,19 +5995,6 @@
      "title": "Design a proximity service (Yelp)",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "Trapping Rain Water - Google Interview Question - Leetcode 42",
-       "url": "https://www.youtube.com/watch?v=ZI2z5pq0TqA",
-       "mins": 45,
-       "videoId": "ZI2z5pq0TqA",
-       "videoTitle": "Trapping Rain Water - Google Interview Question - Leetcode 42",
-       "channel": "NeetCode",
-       "duration": "23:21",
-       "id": "d106-v-ZI2z5pq0TqA",
-       "note": "Trace both pointers through a basin with equal walls. Explain why the lower boundary determines the next safe step."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Longest Consecutive Sequence",
@@ -5852,7 +6008,20 @@
         "Hash Table",
         "Union-Find"
        ],
-       "id": "d106-p-longest-consecutive-sequence"
+       "id": "d106-p-longest-consecutive-sequence",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Longest Consecutive Sequence · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=P6RZZMu_maU",
+       "mins": 55,
+       "videoId": "P6RZZMu_maU",
+       "videoTitle": "Longest Consecutive Sequence · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d106-v-ZI2z5pq0TqA",
+       "note": "Explain why starting only at the beginning of a run avoids repeated work. Recode with duplicates and negative numbers."
       },
       {
        "kind": "problem",
@@ -5868,7 +6037,8 @@
         "Hash Table",
         "Binary Search"
        ],
-       "id": "d106-p-snapshot-array"
+       "id": "d106-p-snapshot-array",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -5921,7 +6091,8 @@
         "Sliding Window",
         "Prefix Sum"
        ],
-       "id": "d107-p-maximum-points-you-can-obtain-from-cards"
+       "id": "d107-p-maximum-points-you-can-obtain-from-cards",
+       "neetcodeId": "TsA4vbtfCvo"
       },
       {
        "kind": "video",
@@ -5943,7 +6114,7 @@
      "n": 108,
      "week": 16,
      "dow": 2,
-     "title": "Query planning and optimization",
+     "title": "Reading query plans with EXPLAIN",
      "tasks": [
       {
        "kind": "problem",
@@ -5959,7 +6130,8 @@
         "Two Pointers",
         "Binary Search"
        ],
-       "id": "d108-p-find-k-closest-elements"
+       "id": "d108-p-find-k-closest-elements",
+       "neetcodeId": "o-YDQzHoaKM"
       },
       {
        "kind": "problem",
@@ -5980,14 +6152,15 @@
       {
        "kind": "video",
        "track": "backend",
-       "title": "Query planning and optimization",
-       "url": "https://www.youtube.com/watch?v=ePGPVJCyCAk",
-       "mins": 95,
-       "videoId": "ePGPVJCyCAk",
-       "videoTitle": "Query planning and optimization",
-       "channel": "CMU Database Group · 15-445",
+       "title": "Reading query plans with EXPLAIN",
+       "url": "https://www.youtube.com/watch?v=P7EUFtjeAmI",
+       "mins": 50,
+       "videoId": "P7EUFtjeAmI",
+       "videoTitle": "Postgres Explain Explained - How Databases Prepare Optimal Query Plans to Execute SQL",
+       "channel": "Hussein Nasser",
        "id": "d108-v-P7EUFtjeAmI",
-       "note": "Run EXPLAIN ANALYZE on a local join. Compare estimated and actual row counts, then change one index and explain the new plan."
+       "note": "Use EXPLAIN ANALYZE on a local join. Identify a row estimate error and justify an index using the before and after plans.",
+       "duration": "10:17"
       }
      ]
     },
@@ -6011,7 +6184,8 @@
         "Hash Table",
         "Math"
        ],
-       "id": "d109-p-insert-delete-getrandom-o1"
+       "id": "d109-p-insert-delete-getrandom-o1",
+       "neetcodeId": "j4KwhBziOpg"
       },
       {
        "kind": "problem",
@@ -6027,7 +6201,8 @@
         "Stack",
         "Simulation"
        ],
-       "id": "d109-p-asteroid-collision"
+       "id": "d109-p-asteroid-collision",
+       "neetcodeId": "LN7KjRszjk4"
       },
       {
        "kind": "video",
@@ -6047,7 +6222,7 @@
      "n": 110,
      "week": 16,
      "dow": 4,
-     "title": "Distributed analytics and batch processing",
+     "title": "DDIA: batch processing",
      "tasks": [
       {
        "kind": "problem",
@@ -6063,7 +6238,8 @@
         "Stack",
         "Recursion"
        ],
-       "id": "d110-p-decode-string"
+       "id": "d110-p-decode-string",
+       "neetcodeId": "qB0zZpBJlh8"
       },
       {
        "kind": "problem",
@@ -6079,19 +6255,21 @@
         "Two Pointers",
         "Dynamic Programming"
        ],
-       "id": "d110-p-trapping-rain-water"
+       "id": "d110-p-trapping-rain-water",
+       "neetcodeId": "ZI2z5pq0TqA"
       },
       {
        "kind": "video",
        "track": "backend",
-       "title": "Distributed analytics and batch processing",
-       "url": "https://www.youtube.com/watch?v=olpOmddAPhM",
-       "mins": 95,
-       "videoId": "olpOmddAPhM",
-       "videoTitle": "Distributed analytics and batch processing",
-       "channel": "CMU Database Group · 15-445",
-       "note": "Draw a distributed GROUP BY. Mark where rows cross the network and show how partial aggregation reduces traffic.",
-       "id": "d110-v-zpDAqwQDrkY"
+       "title": "DDIA: batch processing",
+       "url": "https://www.youtube.com/watch?v=zpDAqwQDrkY",
+       "mins": 55,
+       "videoId": "zpDAqwQDrkY",
+       "videoTitle": "Chapter 10 - Batch processing - Designing Data Intensive applications book review",
+       "channel": "Kunal Cholera",
+       "note": "Design a nightly sales aggregation. Explain partition skew, safe reruns and how late events change the output.",
+       "id": "d110-v-zpDAqwQDrkY",
+       "duration": "25:41"
       }
      ]
     },
@@ -6131,7 +6309,8 @@
         "String",
         "Simulation"
        ],
-       "id": "d111-p-text-justification"
+       "id": "d111-p-text-justification",
+       "neetcodeId": "TzMl4Z7pVh8"
       },
       {
        "kind": "practice",
@@ -6202,19 +6381,6 @@
      "title": "Design e-commerce checkout and inventory",
      "tasks": [
       {
-       "kind": "video",
-       "track": "dsa",
-       "title": "L21. Reverse Nodes in K Group Size of LinkedList",
-       "url": "https://www.youtube.com/watch?v=lIar1skcQYI",
-       "mins": 45,
-       "videoId": "lIar1skcQYI",
-       "videoTitle": "L21. Reverse Nodes in K Group Size of LinkedList",
-       "channel": "take U forward",
-       "duration": "24:31",
-       "id": "d113-v-lIar1skcQYI",
-       "note": "Reverse two full groups and leave a short tail untouched. Draw the pointers before reconnecting each group."
-      },
-      {
        "kind": "problem",
        "track": "dsa",
        "title": "Product of Array Except Self",
@@ -6227,7 +6393,20 @@
         "Array",
         "Prefix Sum"
        ],
-       "id": "d113-p-product-of-array-except-self"
+       "id": "d113-p-product-of-array-except-self",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
+       "kind": "video",
+       "track": "dsa",
+       "title": "Product of Array Except Self · Interview walkthrough",
+       "url": "https://www.youtube.com/watch?v=bNvIQI2wAjk",
+       "mins": 55,
+       "videoId": "bNvIQI2wAjk",
+       "videoTitle": "Product of Array Except Self · Interview walkthrough",
+       "channel": "NeetCode",
+       "id": "d113-v-lIar1skcQYI",
+       "note": "Trace prefix and suffix products with one zero and two zeros. Recode without division or a second result array."
       },
       {
        "kind": "problem",
@@ -6243,7 +6422,9 @@
         "Hash Table",
         "Prefix Sum"
        ],
-       "id": "d113-p-subarray-sum-equals-k"
+       "id": "d113-p-subarray-sum-equals-k",
+       "neetcodeId": "fFVZt-6sgyo",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -6279,7 +6460,8 @@
         "Hash Table",
         "Math"
        ],
-       "id": "d114-p-continuous-subarray-sum"
+       "id": "d114-p-continuous-subarray-sum",
+       "neetcodeId": "OKcrLfR-8mE"
       },
       {
        "kind": "problem",
@@ -6294,7 +6476,8 @@
         "Hash Table",
         "Linked List"
        ],
-       "id": "d114-p-copy-list-with-random-pointer"
+       "id": "d114-p-copy-list-with-random-pointer",
+       "neetcodeId": "5Y2EiZST97Y"
       },
       {
        "kind": "practice",
@@ -6326,7 +6509,8 @@
         "Two Pointers",
         "Stack"
        ],
-       "id": "d115-p-reorder-list"
+       "id": "d115-p-reorder-list",
+       "neetcodeId": "S5bfdUTrKLM"
       },
       {
        "kind": "problem",
@@ -6342,7 +6526,8 @@
         "Two Pointers",
         "Divide and Conquer"
        ],
-       "id": "d115-p-sort-list"
+       "id": "d115-p-sort-list",
+       "neetcodeId": "TGveA1oFhrc"
       },
       {
        "kind": "video",
@@ -6395,7 +6580,8 @@
         "Linked List",
         "Stack"
        ],
-       "id": "d116-p-design-browser-history"
+       "id": "d116-p-design-browser-history",
+       "neetcodeId": "i1G-kKnBu8k"
       },
       {
        "kind": "practice",
@@ -6426,7 +6612,8 @@
         "String",
         "Stack"
        ],
-       "id": "d117-p-minimum-remove-to-make-valid-parentheses"
+       "id": "d117-p-minimum-remove-to-make-valid-parentheses",
+       "neetcodeId": "mgQ4O9iUEbg"
       },
       {
        "kind": "problem",
@@ -6441,7 +6628,8 @@
         "Linked List",
         "Recursion"
        ],
-       "id": "d117-p-reverse-nodes-in-k-group"
+       "id": "d117-p-reverse-nodes-in-k-group",
+       "neetcodeId": "1UOPsfP85V4"
       },
       {
        "kind": "video",
@@ -6495,7 +6683,8 @@
         "Stack",
         "Design"
        ],
-       "id": "d118-p-maximum-frequency-stack"
+       "id": "d118-p-maximum-frequency-stack",
+       "neetcodeId": "Z6idIicFDOE"
       },
       {
        "kind": "practice",
@@ -6566,17 +6755,33 @@
      "title": "Design a payment system",
      "tasks": [
       {
+       "kind": "problem",
+       "track": "dsa",
+       "title": "Maximum Profit in Job Scheduling",
+       "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/",
+       "mins": 60,
+       "slug": "maximum-profit-in-job-scheduling",
+       "difficulty": "Hard",
+       "lcId": 1235,
+       "tags": [
+        "Array",
+        "Binary Search",
+        "Dynamic Programming"
+       ],
+       "id": "d120-p-maximum-profit-in-job-scheduling",
+       "note": "Try this on the clock before watching. Talk through your approach, code it and test an edge case."
+      },
+      {
        "kind": "video",
        "track": "dsa",
-       "title": "Maximum Profit in Job Scheduling - Leetcode 1235 - Python",
+       "title": "Maximum Profit in Job Scheduling · Interview walkthrough",
        "url": "https://www.youtube.com/watch?v=JLoWc3v0SiE",
-       "mins": 35,
+       "mins": 55,
        "videoId": "JLoWc3v0SiE",
-       "videoTitle": "Maximum Profit in Job Scheduling - Leetcode 1235 - Python",
-       "channel": "NeetCodeIO",
-       "duration": "14:45",
+       "videoTitle": "Maximum Profit in Job Scheduling · Interview walkthrough",
+       "channel": "NeetCode",
        "id": "d120-v-JLoWc3v0SiE",
-       "note": "Sort jobs by finish time and binary-search the predecessor. Give a counterexample to the unweighted greedy rule from Day 92."
+       "note": "Explain why earliest finish alone fails with profits. Recode the DP with binary search and test jobs that touch at an endpoint."
       },
       {
        "kind": "problem",
@@ -6591,23 +6796,9 @@
         "Array",
         "Hash Table"
        ],
-       "id": "d120-p-first-missing-positive"
-      },
-      {
-       "kind": "problem",
-       "track": "dsa",
-       "title": "Maximum Profit in Job Scheduling",
-       "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/",
-       "mins": 60,
-       "slug": "maximum-profit-in-job-scheduling",
-       "difficulty": "Hard",
-       "lcId": 1235,
-       "tags": [
-        "Array",
-        "Binary Search",
-        "Dynamic Programming"
-       ],
-       "id": "d120-p-maximum-profit-in-job-scheduling"
+       "id": "d120-p-first-missing-positive",
+       "neetcodeId": "8g78yfzMlao",
+       "note": "Solve independently. Finish by explaining time and space complexity aloud."
       },
       {
        "kind": "video",
@@ -6644,7 +6835,8 @@
         "Greedy",
         "Sorting"
        ],
-       "id": "d121-p-minimum-cost-to-hire-k-workers"
+       "id": "d121-p-minimum-cost-to-hire-k-workers",
+       "neetcodeId": "f879mUH6vJk"
       },
       {
        "kind": "problem",
@@ -6696,7 +6888,8 @@
         "Hash Table",
         "Greedy"
        ],
-       "id": "d122-p-smallest-range-covering-elements-from-k-lists"
+       "id": "d122-p-smallest-range-covering-elements-from-k-lists",
+       "neetcodeId": "L_0aPFMgGpU"
       },
       {
        "kind": "problem",
@@ -6763,7 +6956,8 @@
         "Breadth-First Search",
         "Heap (Priority Queue)"
        ],
-       "id": "d123-p-trapping-rain-water-ii"
+       "id": "d123-p-trapping-rain-water-ii",
+       "neetcodeId": "onA7_MaPGkM"
       },
       {
        "kind": "practice",
@@ -6811,7 +7005,8 @@
         "Hash Table",
         "Math"
        ],
-       "id": "d124-p-max-points-on-a-line"
+       "id": "d124-p-max-points-on-a-line",
+       "neetcodeId": "Bb9lOXUOnFw"
       },
       {
        "kind": "video",
@@ -6849,7 +7044,8 @@
         "Dynamic Programming",
         "Graph Theory"
        ],
-       "id": "d125-p-parallel-courses-iii"
+       "id": "d125-p-parallel-courses-iii",
+       "neetcodeId": "a_NlRPnqCrg"
       },
       {
        "kind": "problem",
@@ -6950,7 +7146,8 @@
         "Math",
         "Matrix"
        ],
-       "id": "d127-p-rotate-image"
+       "id": "d127-p-rotate-image",
+       "neetcodeId": "fMSJSS7eO1w"
       },
       {
        "kind": "problem",
@@ -6966,7 +7163,8 @@
         "Matrix",
         "Simulation"
        ],
-       "id": "d127-p-spiral-matrix"
+       "id": "d127-p-spiral-matrix",
+       "neetcodeId": "BJnMZNwUk1M"
       },
       {
        "kind": "practice",
@@ -6998,7 +7196,8 @@
         "Hash Table",
         "Matrix"
        ],
-       "id": "d128-p-set-matrix-zeroes"
+       "id": "d128-p-set-matrix-zeroes",
+       "neetcodeId": "T41rL0L3Pnw"
       },
       {
        "kind": "problem",
@@ -7026,7 +7225,7 @@
        "videoTitle": "Designing for Understandability: The Raft Consensus Algorithm",
        "channel": "Diego Ongaro",
        "duration": "1:00:28",
-       "note": "Click through the whole visualization. The MIT 6.824 Raft lectures are the deep version.",
+       "note": "Trace an election and a network partition. Explain why a minority cannot commit new entries and what happens when the old leader returns.",
        "extra": "https://thesecretlivesofdata.com/raft/",
        "id": "d128-v-vYp4LYbnnW8"
       }
@@ -7100,7 +7299,8 @@
         "Two Pointers",
         "Binary Search"
        ],
-       "id": "d130-p-find-the-duplicate-number"
+       "id": "d130-p-find-the-duplicate-number",
+       "neetcodeId": "wjYnzkAhcNk"
       },
       {
        "kind": "problem",
@@ -7116,7 +7316,8 @@
         "Math",
         "Stack"
        ],
-       "id": "d130-p-evaluate-reverse-polish-notation"
+       "id": "d130-p-evaluate-reverse-polish-notation",
+       "neetcodeId": "iu0082c4HDE"
       },
       {
        "kind": "practice",
@@ -7148,7 +7349,8 @@
         "Stack",
         "Sorting"
        ],
-       "id": "d131-p-car-fleet"
+       "id": "d131-p-car-fleet",
+       "neetcodeId": "Pr6T-3yB9RM"
       },
       {
        "kind": "problem",
@@ -7164,7 +7366,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d131-p-longest-palindromic-substring"
+       "id": "d131-p-longest-palindromic-substring",
+       "neetcodeId": "XYQecbcd6_c"
       }
      ]
     },
@@ -7188,7 +7391,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d132-p-palindromic-substrings"
+       "id": "d132-p-palindromic-substrings",
+       "neetcodeId": "4RACzI5-du8"
       },
       {
        "kind": "problem",
@@ -7204,7 +7408,8 @@
         "Binary Search",
         "Sweep Line"
        ],
-       "id": "d132-p-minimum-interval-to-include-each-query"
+       "id": "d132-p-minimum-interval-to-include-each-query",
+       "neetcodeId": "5hQ5WWW5awQ"
       },
       {
        "kind": "practice",
@@ -7288,7 +7493,8 @@
         "Math",
         "Dynamic Programming"
        ],
-       "id": "d134-p-integer-break"
+       "id": "d134-p-integer-break",
+       "neetcodeId": "in6QbUPMJ3I"
       },
       {
        "kind": "problem",
@@ -7340,7 +7546,8 @@
         "Math",
         "Dynamic Programming"
        ],
-       "id": "d135-p-stone-game-ii"
+       "id": "d135-p-stone-game-ii",
+       "neetcodeId": "I-z-u0zfQtg"
       },
       {
        "kind": "problem",
@@ -7356,7 +7563,8 @@
         "Dynamic Programming",
         "Matrix"
        ],
-       "id": "d135-p-count-square-submatrices-with-all-ones"
+       "id": "d135-p-count-square-submatrices-with-all-ones",
+       "neetcodeId": "5Li-cR5h_uw"
       },
       {
        "kind": "video",
@@ -7391,7 +7599,8 @@
        "tags": [
         "Dynamic Programming"
        ],
-       "id": "d136-p-out-of-boundary-paths"
+       "id": "d136-p-out-of-boundary-paths",
+       "neetcodeId": "Bg5CLRqtNmk"
       },
       {
        "kind": "problem",
@@ -7453,7 +7662,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d137-p-longest-ideal-subsequence"
+       "id": "d137-p-longest-ideal-subsequence",
+       "neetcodeId": "gR1E2oLQYSY"
       },
       {
        "kind": "practice",
@@ -7500,7 +7710,8 @@
         "Array",
         "Dynamic Programming"
        ],
-       "id": "d138-p-minimum-difficulty-of-a-job-schedule"
+       "id": "d138-p-minimum-difficulty-of-a-job-schedule",
+       "neetcodeId": "DAAULrZFeLI"
       }
      ]
     },
@@ -7522,7 +7733,8 @@
        "tags": [
         "Dynamic Programming"
        ],
-       "id": "d139-p-number-of-ways-to-stay-in-the-same-place-after-some-steps"
+       "id": "d139-p-number-of-ways-to-stay-in-the-same-place-after-some-steps",
+       "neetcodeId": "8YBGXG-8sRI"
       },
       {
        "kind": "problem",
@@ -7538,7 +7750,8 @@
         "Hash Table",
         "Tree"
        ],
-       "id": "d139-p-number-of-good-paths"
+       "id": "d139-p-number-of-good-paths",
+       "neetcodeId": "rv2GBYQm7xM"
       },
       {
        "kind": "practice",
@@ -7621,7 +7834,8 @@
         "Hash Table",
         "Linked List"
        ],
-       "id": "d141-p-design-hashmap"
+       "id": "d141-p-design-hashmap",
+       "neetcodeId": "cNWsgbKwwoU"
       },
       {
        "kind": "problem",
@@ -7637,7 +7851,8 @@
         "Linked List",
         "Design"
        ],
-       "id": "d141-p-design-circular-queue"
+       "id": "d141-p-design-circular-queue",
+       "neetcodeId": "aBbsfn863oA"
       },
       {
        "kind": "video",
@@ -7690,7 +7905,8 @@
         "String",
         "Design"
        ],
-       "id": "d142-p-design-underground-system"
+       "id": "d142-p-design-underground-system",
+       "neetcodeId": "W5QOLqXskZM"
       },
       {
        "kind": "video",
@@ -7725,7 +7941,8 @@
         "Design",
         "Heap (Priority Queue)"
        ],
-       "id": "d143-p-seat-reservation-manager"
+       "id": "d143-p-seat-reservation-manager",
+       "neetcodeId": "ahobllKXEEY"
       },
       {
        "kind": "problem",
@@ -7789,7 +8006,8 @@
         "Hash Table",
         "String"
        ],
-       "id": "d144-p-design-a-food-rating-system"
+       "id": "d144-p-design-a-food-rating-system",
+       "neetcodeId": "Ikp8SgbgbEo"
       },
       {
        "kind": "practice",
@@ -7960,7 +8178,8 @@
         "Two Pointers",
         "Sorting"
        ],
-       "id": "d148-p-3sum"
+       "id": "d148-p-3sum",
+       "neetcodeId": "jzZsG8n2R9A"
       },
       {
        "kind": "problem",
@@ -7976,7 +8195,8 @@
         "Two Pointers",
         "Greedy"
        ],
-       "id": "d148-p-container-with-most-water"
+       "id": "d148-p-container-with-most-water",
+       "neetcodeId": "UuiTKBwPgAo"
       },
       {
        "kind": "practice",
@@ -8007,7 +8227,8 @@
         "String",
         "Sliding Window"
        ],
-       "id": "d149-p-longest-substring-without-repeating-characters"
+       "id": "d149-p-longest-substring-without-repeating-characters",
+       "neetcodeId": "wiGpQwVHdE0"
       },
       {
        "kind": "problem",
@@ -8023,7 +8244,8 @@
         "Hash Table",
         "String"
        ],
-       "id": "d149-p-group-anagrams"
+       "id": "d149-p-group-anagrams",
+       "neetcodeId": "vzdNOK2oB2E"
       },
       {
        "kind": "video",
@@ -8060,7 +8282,8 @@
         "Hash Table",
         "Matrix"
        ],
-       "id": "d150-p-valid-sudoku"
+       "id": "d150-p-valid-sudoku",
+       "neetcodeId": "TjFXEUCMqI8"
       },
       {
        "kind": "problem",
@@ -8076,7 +8299,8 @@
         "Binary Search",
         "Sliding Window"
        ],
-       "id": "d150-p-minimum-size-subarray-sum"
+       "id": "d150-p-minimum-size-subarray-sum",
+       "neetcodeId": "aYqYMIqZx5s"
       },
       {
        "kind": "video",
@@ -8112,7 +8336,8 @@
         "Dynamic Programming",
         "Greedy"
        ],
-       "id": "d151-p-jump-game"
+       "id": "d151-p-jump-game",
+       "neetcodeId": "Yan0cv2cLy8"
       },
       {
        "kind": "problem",
@@ -8128,7 +8353,8 @@
         "Math",
         "Two Pointers"
        ],
-       "id": "d151-p-rotate-array"
+       "id": "d151-p-rotate-array",
+       "neetcodeId": "BHr381Guz3Y"
       },
       {
        "kind": "video",
@@ -8179,7 +8405,8 @@
         "Two Pointers",
         "Sorting"
        ],
-       "id": "d152-p-sort-colors"
+       "id": "d152-p-sort-colors",
+       "neetcodeId": "4xbWSRZHqac"
       }
      ]
     },
@@ -8203,7 +8430,8 @@
         "Hash Table",
         "Sorting"
        ],
-       "id": "d153-p-majority-element-ii"
+       "id": "d153-p-majority-element-ii",
+       "neetcodeId": "Eua-UrQ_ANo"
       },
       {
        "kind": "problem",
@@ -8218,7 +8446,8 @@
         "Array",
         "Binary Search"
        ],
-       "id": "d153-p-find-peak-element"
+       "id": "d153-p-find-peak-element",
+       "neetcodeId": "kMzJy9es7Hc"
       },
       {
        "kind": "practice",
@@ -8317,7 +8546,8 @@
         "Hash Table",
         "Sliding Window"
        ],
-       "id": "d155-p-fruit-into-baskets"
+       "id": "d155-p-fruit-into-baskets",
+       "neetcodeId": "yYtaV0G3mWQ"
       },
       {
        "kind": "practice",
@@ -8349,7 +8579,8 @@
         "Hash Table",
         "Sliding Window"
        ],
-       "id": "d156-p-binary-subarrays-with-sum"
+       "id": "d156-p-binary-subarrays-with-sum",
+       "neetcodeId": "j4JDr4-jvo4"
       },
       {
        "kind": "practice",
@@ -8380,7 +8611,8 @@
         "Hash Table",
         "Math"
        ],
-       "id": "d157-p-count-number-of-nice-subarrays"
+       "id": "d157-p-count-number-of-nice-subarrays",
+       "neetcodeId": "4zNK0rhFfcA"
       },
       {
        "kind": "practice",
@@ -8411,7 +8643,8 @@
         "Two Pointers",
         "Greedy"
        ],
-       "id": "d158-p-boats-to-save-people"
+       "id": "d158-p-boats-to-save-people",
+       "neetcodeId": "XbaxWuHIWUs"
       },
       {
        "kind": "problem",
@@ -8481,7 +8714,8 @@
         "Two Pointers",
         "Binary Search"
        ],
-       "id": "d160-p-number-of-subsequences-that-satisfy-the-given-sum-condition"
+       "id": "d160-p-number-of-subsequences-that-satisfy-the-given-sum-condition",
+       "neetcodeId": "xCsIkPLS4Ls"
       },
       {
        "kind": "practice",
@@ -8580,7 +8814,8 @@
         "Depth-First Search",
         "Breadth-First Search"
        ],
-       "id": "d162-p-shortest-bridge"
+       "id": "d162-p-shortest-bridge",
+       "neetcodeId": "gkINMhbbIbU"
       },
       {
        "kind": "practice",
@@ -8612,7 +8847,8 @@
         "Dynamic Programming",
         "Breadth-First Search"
        ],
-       "id": "d163-p-as-far-from-land-as-possible"
+       "id": "d163-p-as-far-from-land-as-possible",
+       "neetcodeId": "fjxb1hQfrZk"
       },
       {
        "kind": "practice",
@@ -8691,7 +8927,8 @@
         "Hash Table",
         "String"
        ],
-       "id": "d165-p-word-break-ii"
+       "id": "d165-p-word-break-ii",
+       "neetcodeId": "QgLKdluDo08"
       },
       {
        "kind": "practice",
@@ -8723,7 +8960,8 @@
         "String",
         "Dynamic Programming"
        ],
-       "id": "d166-p-concatenated-words"
+       "id": "d166-p-concatenated-words",
+       "neetcodeId": "iHp7fjw1R28"
       }
      ]
     },
@@ -8830,7 +9068,8 @@
         "Divide and Conquer",
         "Dynamic Programming"
        ],
-       "id": "d169-p-maximum-sum-circular-subarray"
+       "id": "d169-p-maximum-sum-circular-subarray",
+       "neetcodeId": "fxT9KjakYPM"
       },
       {
        "kind": "practice",
@@ -8861,7 +9100,8 @@
         "Dynamic Programming",
         "Sliding Window"
        ],
-       "id": "d170-p-longest-turbulent-subarray"
+       "id": "d170-p-longest-turbulent-subarray",
+       "neetcodeId": "V_iHUhR8Dek"
       },
       {
        "kind": "practice",
@@ -8924,7 +9164,8 @@
         "String",
         "Sliding Window"
        ],
-       "id": "d172-p-find-all-anagrams-in-a-string"
+       "id": "d172-p-find-all-anagrams-in-a-string",
+       "neetcodeId": "G8xtZy0fDKg"
       },
       {
        "kind": "practice",
@@ -8956,7 +9197,8 @@
         "Two Pointers",
         "String"
        ],
-       "id": "d173-p-permutation-in-string"
+       "id": "d173-p-permutation-in-string",
+       "neetcodeId": "UbyhOgBN834"
       }
      ]
     },
@@ -8980,7 +9222,8 @@
         "Design",
         "Matrix"
        ],
-       "id": "d174-p-range-sum-query-2d-immutable"
+       "id": "d174-p-range-sum-query-2d-immutable",
+       "neetcodeId": "KE8MQuwE2yA"
       },
       {
        "kind": "practice",

@@ -1,9 +1,11 @@
 import Link from 'next/link'
-import { getDay, phaseOf, TOTAL_DAYS, TOTAL_WEEKS, WEEKS } from '@/lib/plan'
+import { DAYS, getDay, phaseOf, TOTAL_DAYS, TOTAL_WEEKS, WEEKS } from '@/lib/plan'
 import { getSchedule, computeStats } from '@/lib/store'
 import { cols } from '@/lib/db'
 import { fmtDate } from '@/lib/time'
 import { BlockStrip } from './BlockStrip'
+import { QuickConcept } from './QuickConcept'
+import { quickConcepts } from '@/lib/quickConcept'
 import { DayTasks } from './DayTasks'
 import { DayLog } from './DayLog'
 
@@ -54,10 +56,13 @@ export async function DayView({ n, isToday }: { n: number; isToday: boolean }) {
         </p>
       )}
 
+      {isToday && <QuickConcept items={quickConcepts(DAYS, days, c.today)} />}
+
       <DayTasks
         key={n}
         n={n}
         tasks={day.tasks}
+        watched={doc?.watched ?? []}
         initialDone={doc?.done ?? []}
         initialRevisit={revisit.map((r) => r._id)}
       />

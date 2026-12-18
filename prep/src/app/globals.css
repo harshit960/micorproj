@@ -529,6 +529,41 @@ details.task-note summary { cursor: pointer; }
   color: var(--accent);
 }
 
+/* ---------- Quick Concept ---------- */
+.quick {
+  margin-top: 16px;
+  padding: 10px 16px 16px;
+  border-radius: var(--radius);
+  background: var(--accent-soft);
+}
+
+.quick-top, .quick-saved {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.quick h2 {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+.quick h3 {
+  margin: 4px 0;
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+.quick .row { margin-top: 14px; gap: 8px; }
+.quick .video { margin: 12px 0 0; }
+.quick .btn { font-size: 14px; padding-inline: 12px; }
+.quick .btn.quiet { padding-inline: 0; }
+.quick-saved { margin: 10px 0 -6px; border-top: 1px solid var(--line-2); }
+
 /* ---------- video facade ---------- */
 .video {
   margin: 0 0 14px 44px;

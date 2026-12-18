@@ -1,9 +1,18 @@
 'use client'
 
 import { useState } from 'react'
+import type { Task } from '@/lib/plan'
+import { remainingMinutes } from '@/lib/quickConcept'
+import { fmtMinutes } from '@/lib/time'
 
-export function VideoEmbed({ id, title, channel, duration }: { id: string; title: string; channel?: string; duration?: string }) {
-  const [on, setOn] = useState(false)
+export function VideoMeta({ task, watched, done }: { task: Task; watched: boolean; done: boolean }) {
+  const time = fmtMinutes(remainingMinutes(task, watched))
+  const progress = watched ? (done ? 'Watched' : `Watched · ${time} practice left`) : `${time} planned`
+  return <span>{[task.channel, task.duration, progress].filter(Boolean).join(' · ')}</span>
+}
+
+export function VideoEmbed({ id, title, channel, duration, autoplay = false }: { autoplay?: boolean; id: string; title: string; channel?: string; duration?: string }) {
+  const [on, setOn] = useState(autoplay)
   return (
     <div className="video">
       <div className="video-frame">
@@ -22,10 +31,12 @@ export function VideoEmbed({ id, title, channel, duration }: { id: string; title
           </>
         )}
       </div>
-      <div className="video-cap">
-        <span>{title}</span>
-        <span className="tnum">{channel}{duration ? `, ${duration}` : ''}</span>
-      </div>
+      {channel && (
+        <div className="video-cap">
+          <span>{title}</span>
+          <span className="tnum">{channel}{duration ? `, ${duration}` : ''}</span>
+        </div>
+      )}
     </div>
   )
 }

@@ -27,6 +27,7 @@ export interface SettingsDoc {
 export interface DayDoc {
   _id: number
   done: string[]
+  watched?: string[] // Only the video portion is complete. Store video IDs as task content can change.
   log?: { minutes: number; note: string; updatedAt: Date }
   completedAt?: Date
 }

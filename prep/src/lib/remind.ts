@@ -1,6 +1,7 @@
 import 'server-only'
 import { cols } from './db'
 import { getSettings, getSchedule, getActivityDates, streakFrom } from './store'
+import { hasWatched, remainingMinutes } from './quickConcept'
 import { getDay, required } from './plan'
 import { hourIn, fmtMinutes, todayIn } from './time'
 import { pushAll, type PushPayload } from './push'
@@ -22,7 +23,7 @@ export async function buildMessage(slot: Slot): Promise<PushPayload | null> {
 
   if (!left.length) return null
   if (slot === 'morning') {
-    const mins = left.reduce((a, t) => a + t.mins, 0)
+    const mins = left.reduce((a, t) => a + remainingMinutes(t, hasWatched(t, doc?.watched)), 0)
     const problems = left.filter((t) => t.kind === 'problem').map((t) => t.title)
     const body =
       `${left.length} tasks, about ${fmtMinutes(mins)}.` + (problems.length ? ` Problems: ${problems.join(', ')}.` : '')

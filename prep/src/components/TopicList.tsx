@@ -5,7 +5,7 @@ import { useMemo, useState, useTransition } from 'react'
 import type { Task } from '@/lib/plan'
 import { toggleTask } from '@/app/actions'
 import { TaskGuidance } from './TaskGuidance'
-import { VideoEmbed } from './VideoEmbed'
+import { VideoEmbed, VideoMeta } from './VideoEmbed'
 import { useHandheld, youtubeAppHref } from './handheld'
 
 export interface TopicItem {
@@ -13,6 +13,7 @@ export interface TopicItem {
   day: number
   week: number
   weekTheme: string
+  watched: boolean
   done: boolean
 }
 
@@ -149,9 +150,7 @@ export function TopicList({ items, trackName }: { items: TopicItem[]; trackName:
                         </Link>
                         {t.difficulty && <span className={`diff-${t.difficulty}`}>{t.difficulty}</span>}
                         {t.kind === 'video' ? (
-                          <span>
-                            {t.channel}{t.duration && ` · ${t.duration}`} · {fmtMin(t.mins)} planned
-                          </span>
+                          <VideoMeta task={t} watched={it.watched} done={isDone} />
                         ) : (
                           <span className="tnum">{fmtMin(t.mins)}</span>
                         )}

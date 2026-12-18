@@ -5,6 +5,10 @@ startup to remote startups hiring in India or companies in Gurugram and Noida. P
 
 - **Today**: the day's problems (LeetCode links, difficulty), embedded YouTube lessons, readings and
   practice tasks. Check them off, flag problems to revisit, and log minutes and notes.
+- **Quick Concept** on Today suggests one unfinished non-DSA video from the whole plan.
+  It prioritizes 15–20 minutes, then offers shorter clips. Marking a video watched counts
+  toward the activity streak and reduces the remaining estimate. The practice task stays
+  open until checked off on its study day or in the topic list.
 - **Plan**: four phases (Base, Build, Peak, Race) and 26 weekly themes, with every day's status.
 - **Progress**: streak, plan completion heatmap, per-track progress, live LeetCode stats against your
   starting point (237 solved, 4 hard, 1 contest), and the revisit list.

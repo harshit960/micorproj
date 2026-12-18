@@ -3,20 +3,21 @@
 import Link from 'next/link'
 import { useState, useTransition } from 'react'
 import type { Task } from '@/lib/plan'
+import { hasWatched, remainingMinutes } from '@/lib/quickConcept'
 import { trackName } from '@/lib/plan'
 import { toggleTask, setRevisit } from '@/app/actions'
 import { TaskGuidance } from './TaskGuidance'
-import { VideoEmbed } from './VideoEmbed'
+import { VideoEmbed, VideoMeta } from './VideoEmbed'
 import { useHandheld, youtubeAppHref } from './handheld'
 
 const fmtMin = (m: number) => (m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m % 60} min` : ''}`)
 
-export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number; tasks: Task[]; initialDone: string[]; initialRevisit: string[] }) {
+export function DayTasks({ n, tasks, watched, initialDone, initialRevisit }: { n: number; watched: string[]; tasks: Task[]; initialDone: string[]; initialRevisit: string[] }) {
   const [done, setDone] = useState(() => new Set(initialDone))
   const [flags, setFlags] = useState(() => new Set(initialRevisit))
   const [open, setOpen] = useState<string | null>(
     () => {
-      const first = tasks.find(t => t.kind === 'video' && !initialDone.includes(t.id))
+      const first = tasks.find(t => t.kind === 'video' && !initialDone.includes(t.id) && !hasWatched(t, watched))
       return first?.track === 'dsa' ? null : first?.id ?? null
     },
   )
@@ -28,7 +29,7 @@ export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number;
 
   const req = tasks.filter((t) => !t.optional)
   const doneCount = req.filter((t) => done.has(t.id)).length
-  const left = req.filter((t) => !done.has(t.id)).reduce((a, t) => a + t.mins, 0)
+  const left = req.filter((t) => !done.has(t.id)).reduce((a, t) => a + remainingMinutes(t, hasWatched(t, watched)), 0)
   const pct = req.length ? Math.round((doneCount / req.length) * 100) : 0
 
   function toggle(t: Task) {
@@ -91,6 +92,7 @@ export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number;
       <ul className="tasks section" style={{ marginTop: 18, borderTop: '1px solid var(--line)' }}>
         {tasks.map((t) => {
           const isDone = done.has(t.id)
+          const seen = hasWatched(t, watched)
           const external = t.url?.startsWith('http')
           const title = t.url ? (
             external ? (
@@ -146,9 +148,7 @@ export function DayTasks({ n, tasks, initialDone, initialRevisit }: { n: number;
                     </span>
                     {t.difficulty && <span className={`diff-${t.difficulty}`}>{t.difficulty}</span>}
                     {t.kind === 'video' && t.channel && (
-                      <span>
-                        {t.channel}{t.duration && ` · ${t.duration}`} · {fmtMin(t.mins)} planned
-                      </span>
+                      <VideoMeta task={t} watched={seen} done={isDone} />
                     )}
                     {t.kind !== 'video' && <span className="tnum">{fmtMin(t.mins)}</span>}
                     {t.optional && <span>Optional</span>}

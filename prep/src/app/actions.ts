@@ -10,6 +10,7 @@ import { COOKIE, MAX_AGE, checkPasscode, makeToken } from '@/lib/auth'
 import { getSettings, bumpActivity } from '@/lib/store'
 import { getDay, required, TOTAL_DAYS } from '@/lib/plan'
 import { addDays, isISODate, isValidTimeZone, mondayOnOrBefore } from '@/lib/time'
+import { isQuickConcept } from '@/lib/quickConcept'
 import { pushAll } from '@/lib/push'
 import { buildMessage } from '@/lib/remind'
 
@@ -55,6 +56,24 @@ export async function toggleTask(n: number, taskId: string, done: boolean) {
   if (done) await bumpActivity((await getSettings()).tz)
   revalidatePath('/', 'layout')
   return { done: [...set], complete }
+}
+
+export async function setConceptWatched(n: number, videoId: string, watched: boolean) {
+  await requireAuth()
+  const task = validDay(n) && getDay(n)?.tasks.find(t => t.videoId === videoId)
+  if (!task || !isQuickConcept(task) || typeof watched !== 'boolean') throw new Error('Invalid quick concept')
+  const { days } = await cols()
+  if (watched) {
+    const result = await days.updateOne(
+      { _id: n },
+      { $addToSet: { watched: videoId }, $setOnInsert: { done: [] } },
+      { upsert: true },
+    )
+    if (result.modifiedCount || result.upsertedCount) await bumpActivity((await getSettings()).tz)
+  } else {
+    await days.updateOne({ _id: n }, { $pull: { watched: videoId } })
+  }
+  revalidatePath('/', 'layout')
 }
 
 export async function saveLog(n: number, minutes: number, note: string) {

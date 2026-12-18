@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { plan, WEEKS, getDay, TRACKS, DAYS, type Track } from '@/lib/plan'
+import { hasWatched } from '@/lib/quickConcept'
 import { getSchedule, computeStats } from '@/lib/store'
 import { fmtDate } from '@/lib/time'
 import { TopicList, type TopicItem } from '@/components/TopicList'
@@ -42,6 +43,7 @@ export default async function PlanPage(props: PageProps<'/plan'>) {
           week: d.week,
           weekTheme: WEEKS[d.week - 1].theme,
           done: set.has(t.id),
+          watched: hasWatched(t, days.get(d.n)?.watched),
         }))
     })
     return (

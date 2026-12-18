@@ -156,6 +156,10 @@ export function TopicList({ items, trackName }: { items: TopicItem[]; trackName:
                         )}
                       </div>
                       <TaskGuidance task={t} handheld={handheld} />
+                      {t.videoId && (isDone || it.watched) && (
+                        <Link className="extra-link" href={`/notes?video=${t.videoId}`}>Review notes</Link>
+                      )}
+
                     </div>
                     <div className="task-side">
                       {t.kind === 'video' && handheld && t.videoId && (

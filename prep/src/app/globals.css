@@ -1232,3 +1232,87 @@ details.add > summary::-webkit-details-marker {
   color: var(--ink);
   box-shadow: 0 0 0 1px var(--line-2);
 }
+
+/* Activity and revision */
+.nav-tools {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 12px 0 auto;
+}
+
+.nav-tools a {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  font-size: 13px;
+  min-height: 44px;
+  text-decoration: none;
+  color: var(--ink-2);
+}
+
+.nav-tools a[aria-current='page'] { font-weight: 750; text-decoration: underline; }
+.nav-tools svg { width: 17px; height: 17px; }
+@media (max-width: 400px) {
+  .nav-tools svg { display: none; }
+  .nav-tools { gap: 10px; margin-right: 4px; }
+}
+
+.history-search { margin-top: 20px; }
+button.chip { cursor: pointer; white-space: nowrap; }
+.chip[aria-pressed='true'] { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+.history-list { padding: 0; margin: 0; list-style: none; }
+.history-list > li { border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.activity-entry { padding: 15px 0; }
+.activity-entry h3, .study-toggle strong {
+  display: block;
+  font-weight: 650;
+  font-size: 17px;
+  line-height: 1.35;
+  margin: 5px 0 0;
+}
+
+.history-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  align-items: center;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.history-meta span:first-child { color: var(--ink-2); font-weight: 600; }
+.history-meta time { margin-left: auto; }
+.history-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 18px;
+  font-size: 14px;
+  margin: 4px 0 -6px;
+}
+.history-links a { display: inline-flex; align-items: center; min-height: 36px; text-underline-offset: 3px; }
+.log-text { white-space: pre-wrap; margin: 8px 0; color: var(--ink-2); }
+.study-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  text-align: left;
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 18px 0;
+  cursor: pointer;
+}
+.study-toggle svg { flex: none; }
+.study-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
+.study-body { padding-bottom: 18px; line-height: 1.55; }
+.study-body p { margin: 8px 0 12px; }
+.study-body ul { padding-left: 19px; list-style: disc; }
+.study-body li + li { margin-top: 8px; }
+.study-body h3 { font-size: 16px; margin: 18px 0 0; }
+.recall { background: var(--accent-soft); border-radius: var(--radius); margin: 16px 0 10px; padding: 14px; }
+.recall summary { cursor: pointer; font-weight: 600; }
+.recall summary span { display: inline-block; width: calc(100% - 24px); margin-bottom: 6px; font-weight: 500; }
+.recall p { margin: 12px 0 0; }

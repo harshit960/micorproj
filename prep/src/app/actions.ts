@@ -39,11 +39,13 @@ export async function toggleTask(n: number, taskId: string, done: boolean) {
   await requireAuth()
   const day = getDay(n)
   const task = day?.tasks.find((t) => t.id === taskId)
-  if (!day || !task) throw new Error('Unknown task')
+  if (!day || !task || typeof done !== 'boolean') throw new Error('Unknown task')
   const c = await cols()
   const res = await c.days.findOneAndUpdate(
     { _id: n },
-    done ? { $addToSet: { done: taskId } } : { $pull: { done: taskId } },
+    done
+      ? { $addToSet: { done: taskId }, $set: { [`doneAt.${taskId}`]: new Date() } }
+      : { $pull: { done: taskId }, $unset: { [`doneAt.${taskId}`]: '' } },
     { upsert: true, returnDocument: 'after' },
   )
   const set = new Set(res?.done ?? [])
@@ -66,12 +68,16 @@ export async function setConceptWatched(n: number, videoId: string, watched: boo
   if (watched) {
     const result = await days.updateOne(
       { _id: n },
-      { $addToSet: { watched: videoId }, $setOnInsert: { done: [] } },
+      {
+        $addToSet: { watched: videoId },
+        $set: { [`watchedAt.${videoId}`]: new Date() },
+        $setOnInsert: { done: [] },
+      },
       { upsert: true },
     )
     if (result.modifiedCount || result.upsertedCount) await bumpActivity((await getSettings()).tz)
   } else {
-    await days.updateOne({ _id: n }, { $pull: { watched: videoId } })
+    await days.updateOne({ _id: n }, { $pull: { watched: videoId }, $unset: { [`watchedAt.${videoId}`]: '' } })
   }
   revalidatePath('/', 'layout')
 }

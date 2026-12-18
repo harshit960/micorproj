@@ -1,4 +1,5 @@
 import 'server-only'
+import type { VideoNote } from './notes'
 import { MongoClient, type Db, type ObjectId } from 'mongodb'
 
 const g = globalThis as unknown as { _mongo?: Promise<MongoClient> }
@@ -29,6 +30,8 @@ export interface DayDoc {
   done: string[]
   watched?: string[] // Only the video portion is complete. Store video IDs as task content can change.
   log?: { minutes: number; note: string; updatedAt: Date }
+  doneAt?: Record<string, Date>
+  watchedAt?: Record<string, Date>
   completedAt?: Date
 }
 export interface RevisitDoc {
@@ -70,6 +73,7 @@ export async function cols() {
   const d = await db()
   return {
     settings: d.collection<SettingsDoc>('settings'),
+    videoNotes: d.collection<VideoNote & { _id: string; createdAt: Date }>('video_notes'),
     days: d.collection<DayDoc>('days'),
     revisit: d.collection<RevisitDoc>('revisit'),
     materials: d.collection<MaterialDoc>('materials'),

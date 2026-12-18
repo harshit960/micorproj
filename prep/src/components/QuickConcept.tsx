@@ -105,7 +105,7 @@ export function QuickConcept({ items }: { items: Concept[] }) {
       )}
       {saved && (
         <div className="quick-saved small" role="status">
-          <span>Watched · Practice stays on <Link href={`/day/${saved.day}`}>Day {saved.day}</Link>.</span>
+          <span>Watched · Practice stays on <Link href={`/day/${saved.day}`}>Day {saved.day}</Link>. <Link href={`/notes?video=${saved.videoId}`}>Notes</Link></span>
           <button className="btn quiet" disabled={pending} onClick={() => save(saved, false)}>Undo</button>
         </div>
       )}

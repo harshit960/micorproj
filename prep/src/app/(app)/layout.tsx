@@ -10,6 +10,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
           <Link href="/" className="brand">
             Block 26
           </Link>
+          <Nav secondary />
           <ThemeToggle />
         </div>
         {children}

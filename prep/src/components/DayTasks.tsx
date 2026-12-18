@@ -154,6 +154,10 @@ export function DayTasks({ n, tasks, watched, initialDone, initialRevisit }: { n
                     {t.optional && <span>Optional</span>}
                   </div>
                   <TaskGuidance task={t} handheld={handheld} />
+                  {t.videoId && (isDone || seen) && (
+                    <Link className="extra-link" href={`/notes?video=${t.videoId}`}>Review notes</Link>
+                  )}
+
                   {t.extra && (
                     <a className="extra-link" href={t.extra} target="_blank" rel="noreferrer">
                       {/youtube\.com|youtu\.be/.test(t.extra) ? 'Also watch' : 'Optional reference'}: {new URL(t.extra).hostname.replace(/^www\./, '')}

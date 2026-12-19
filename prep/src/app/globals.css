@@ -1308,11 +1308,9 @@ button.chip { cursor: pointer; white-space: nowrap; }
 .study-toggle svg { flex: none; }
 .study-toggle[aria-expanded='true'] svg { transform: rotate(180deg); }
 .study-body { padding-bottom: 18px; line-height: 1.55; }
-.study-body p { margin: 8px 0 12px; }
-.study-body ul { padding-left: 19px; list-style: disc; }
-.study-body li + li { margin-top: 8px; }
-.study-body h3 { font-size: 16px; margin: 18px 0 0; }
+.study-body p { margin: 8px 0 12px; white-space: pre-wrap; }
+.worked-example { border-left: 3px solid var(--ink); padding-left: 14px; }
+.study-body h3 { font-size: 18px; margin: 24px 0 0; line-height: 1.3; }
 .recall { background: var(--accent-soft); border-radius: var(--radius); margin: 16px 0 10px; padding: 14px; }
 .recall summary { cursor: pointer; font-weight: 600; }
-.recall summary span { display: inline-block; width: calc(100% - 24px); margin-bottom: 6px; font-weight: 500; }
 .recall p { margin: 12px 0 0; }

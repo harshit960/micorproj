@@ -20,7 +20,7 @@ export async function GET(req: Request) {
   const { days, videoNotes } = await cols()
   const [docs, ids] = await Promise.all([
     days.find({}, { projection: { done: 1, watched: 1 } }).toArray(),
-    videoNotes.distinct('_id'),
+    videoNotes.distinct('_id', { sections: { $exists: true } }),
   ])
   const videos = lessons(DAYS, new Map(docs.map(d => [d._id, d])))
   return Response.json(noteQueue(videos, new Set(ids)), { headers: { 'Cache-Control': 'private, no-store' } })
@@ -38,6 +38,11 @@ export async function POST(req: Request) {
     { $setOnInsert: { ...note, createdAt: new Date() } },
     { upsert: true },
   )
-  if (result.upsertedCount) revalidatePath('/notes')
-  return Response.json({ videoId: note.videoId, created: !!result.upsertedCount })
+  // A previously generated short note can be expanded once. Existing guides are immutable.
+  const created = !!result.upsertedCount || !!(await videoNotes.updateOne(
+    { _id: note.videoId, sections: { $exists: false } },
+    { $set: note, $unset: { points: '', question: '', answer: '' } },
+  )).modifiedCount
+  if (created) revalidatePath('/notes')
+  return Response.json({ videoId: note.videoId, created })
 }

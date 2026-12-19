@@ -63,9 +63,9 @@ test('agent prioritizes every completed or watched video and only prepares upcom
 })
 
 test('agent accepts only course notes with bounded fields and valid timestamps', () => {
-  const note = { videoId: first.videoId, source: 'transcript', summary: 'Threads', points: ['Stack', 'Shared memory'], example: 'Worker pool', question: 'Why?', answer: 'Concurrency', cue: 95 }
+  const note = { videoId: first.videoId, source: 'transcript', summary: 'Threads', sections: ['Stack', 'Shared memory', 'Isolation', 'Switching'].map(heading => ({ heading, body: 'Content' })), example: 'Worker pool', questions: ['Why?', 'When?'].map(question => ({ question, answer: 'Concurrency' })), cue: 95 }
   assert.deepEqual(parseVideoNote({ ...note, arbitrary: 'drop me' }, videos), note)
-  for (const change of [{ videoId: 'unknown' }, { source: 'other' }, { source: 'study' }, { question: '  ' }, { points: ['one'] }, { cue: 9999 }, { cue: -1 }, { answer: 'a'.repeat(901) }]) {
+  for (const change of [{ videoId: 'unknown' }, { source: 'other' }, { source: 'study' }, { questions: [] }, { sections: ['one'] }, { cue: 9999 }, { cue: -1 }, { example: 'a'.repeat(2401) }]) {
     assert.equal(parseVideoNote({ ...note, ...change }, videos), null)
   }
 })

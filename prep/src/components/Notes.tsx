@@ -35,16 +35,21 @@ function StudyCard({ item, open, toggle }: { item: Lesson; open: boolean; toggle
             <>
               <div className="small muted">{channel} · {note.source === 'transcript' ? 'Based on the transcript' : 'Topic review · Transcript unavailable'}</div>
               <p>{note.summary}</p>
-              <ul>{note.points.map((point, i) => <li key={i}>{point}</li>)}</ul>
-              <h3>Example</h3>
-              <p>{note.example}</p>
-              <details className="recall">
-                <summary>
-                  <span className="small muted">Test yourself · Reveal answer</span>
-                  {note.question}
-                </summary>
-                <p>{note.answer}</p>
-              </details>
+              {note.sections.map(({ heading, body }) => (
+                <section key={heading}>
+                  <h3>{heading}</h3>
+                  <p>{body}</p>
+                </section>
+              ))}
+              <h3>Worked example</h3>
+              <p className="worked-example">{note.example}</p>
+              <h3>Interview practice</h3>
+              {note.questions.map(({ question, answer }) => (
+                <details className="recall" key={question}>
+                  <summary>{question}</summary>
+                  <p>{answer}</p>
+                </details>
+              ))}
             </>
           ) : (
             <p>This video is in the daily notes queue. You can rewatch it while the notes are being prepared.</p>
@@ -75,7 +80,7 @@ export function Notes({ videos, logs, focus }: { videos: Lesson[]; logs: Entry[]
   const matches = (fields: unknown[]) => fields.join(' ').toLowerCase().includes(query)
   const filtered = (tab === 'completed' ? completed : upcoming).filter(v => {
     const n = v.note
-    return matches([v.title, v.track, v.channel, 'Day ' + v.day, n?.summary, ...(n?.points ?? []), n?.example, n?.question, n?.answer])
+    return matches([v.title, v.track, v.channel, 'Day ' + v.day, n?.summary, ...(n?.sections.flatMap(s => [s.heading, s.body]) ?? []), n?.example, ...(n?.questions.flatMap(q => [q.question, q.answer]) ?? [])])
   })
   if (linked && filtered.includes(linked)) {
     filtered.splice(filtered.indexOf(linked), 1)
@@ -88,7 +93,7 @@ export function Notes({ videos, logs, focus }: { videos: Lesson[]; logs: Entry[]
   return (
     <>
       <h1 className="display">Notes</h1>
-      <p className="lede">Review a lesson, try the interview question, then reveal the answer.</p>
+      <p className="lede">Review the lesson and its worked example. Tap an interview question to reveal the answer.</p>
       <input className="input history-search" aria-label="Search notes" type="search" placeholder="Search notes by topic or keyword" value={search} onChange={e => setSearch(e.target.value)} />
       <div className="chips" role="group" aria-label="Notes collection">
         {Object.entries(tabs).map(([key, label]) => (
